@@ -1,0 +1,113 @@
+# Dedemin Deposu — iOS: Xcode projesini derle, imzala, TestFlight'a yükle.
+# Xcode projesi Unity'den (Windows) çıkarılıp xcode/NN_ad.tgz.part-NN olarak (90 MB parçalar) bu depoya konur.
+# Gerekli GitHub secrets (Settings > Secrets and variables > Actions):
+#   ASC_KEY_ID      App Store Connect API anahtar kimliği (Key ID, ör. ABC123DEFG)
+#   ASC_ISSUER_ID   Issuer ID (UUID)
+#   ASC_KEY_P8      .p8 dosyasının TÜM içeriği (-----BEGIN PRIVATE KEY----- ... dahil)
+name: TestFlight
+
+on:
+  push:
+    branches: [main]
+    paths: ["xcode/**", ".github/workflows/**"]
+  workflow_dispatch:
+
+jobs:
+  ios:
+    runs-on: macos-15   # Cay Ocagi'nda macos-26 kuyrugu dolu kaliyordu; Xcode 26 macos-15 imajinda da var
+    timeout-minutes: 90
+    env:
+      TEAM_ID: CCC3VNUUXP
+      KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Xcode seç (en yeni kararlı)
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - name: Xcode projesini aç
+        # xcode/ içinde 4 paket var, her biri 90 MB'lık parçalara bölünmüş:
+        #   01_source (Il2CppOutputProject/Source), 02_il2cpp (Il2CppOutputProject/IL2CPP),
+        #   03_frameworks (Frameworks), 04_rest (geri kalan her şey). Parçalar birleştirilip sırayla açılır.
+        run: |
+          mkdir -p "$RUNNER_TEMP/proj"
+          for pkg in $(ls xcode/*.tgz.part-* | sed 's/\.part-[0-9]*$//' | sort -u); do
+            echo "Açılıyor: $pkg"
+            cat "$pkg".part-* | tar -xzf - -C "$RUNNER_TEMP/proj"
+          done
+          cd "$RUNNER_TEMP/proj"
+          echo "Dosya sayısı: $(find . -type f | wc -l)"
+          test -f Unity-iPhone.xcodeproj/project.pbxproj
+          # Windows'tan gelen dosyalarda çalıştırma izni güvenli olsun
+          chmod +x *.sh usymtool usymtoolarm64 2>/dev/null || true
+          find Il2CppOutputProject/IL2CPP/build -type f ! -name "*.dll" ! -name "*.pdb" ! -name "*.json" ! -name "*.xml" -exec chmod +x {} + || true
+          ls
+
+      - name: API anahtarı
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/keys"
+          printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8"
+
+      - name: Build numarası (çalıştırma sayısı + 1)
+        working-directory: ${{ runner.temp }}/proj
+        run: |
+          BN=$(( ${{ github.run_number }} + 1 ))
+          echo "BN=$BN" >> "$GITHUB_ENV"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BN" Info.plist
+          /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" Info.plist
+
+      - name: CocoaPods (AdMob, UMP)
+        working-directory: ${{ runner.temp }}/proj
+        run: |
+          if [ -f Podfile ]; then pod install --repo-update; else echo "Podfile yok"; fi
+
+      - name: Arşivle
+        working-directory: ${{ runner.temp }}/proj
+        run: |
+          if [ -d Unity-iPhone.xcworkspace ]; then SRC="-workspace Unity-iPhone.xcworkspace"; else SRC="-project Unity-iPhone.xcodeproj"; fi
+          xcodebuild $SRC -scheme Unity-iPhone -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/DedeminDeposu.xcarchive" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8" \
+            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID" \
+            archive | tail -n 200
+          test -d "$RUNNER_TEMP/DedeminDeposu.xcarchive"
+
+      - name: TestFlight'a yükle
+        run: |
+          cat > "$RUNNER_TEMP/ExportOptions.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>$TEAM_ID</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>uploadSymbols</key><true/>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive \
+            -archivePath "$RUNNER_TEMP/DedeminDeposu.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" \
+            -exportPath "$RUNNER_TEMP/out" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8" \
+            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID"
+          echo "Yüklendi: build $BN — App Store Connect > TestFlight'ta 5-30 dk içinde işlenir."
+
+      - name: Hata günlükleri
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcode-logs
+          path: |
+            ~/Library/Logs/DiagnosticReports
+            ${{ runner.temp }}/out/*.log
+          if-no-files-found: ignore
