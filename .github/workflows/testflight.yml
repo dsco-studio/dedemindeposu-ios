@@ -14,7 +14,7 @@ on:
 
 jobs:
   ios:
-    runs-on: macos-15   # Cay Ocagi'nda macos-26 kuyrugu dolu kaliyordu; Xcode 26 macos-15 imajinda da var
+    runs-on: macos-15-intel   # macos-15 (arm64) kuyrugu dolu: 11.12.2026 is atanamadi; Cay Ocagi gibi Mac turu degistirildi
     timeout-minutes: 90
     env:
       TEAM_ID: CCC3VNUUXP
