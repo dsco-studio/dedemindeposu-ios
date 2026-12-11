@@ -14,7 +14,7 @@ on:
 
 jobs:
   ios:
-    runs-on: macos-15-intel   # macos-15 (arm64) kuyrugu dolu: 11.12.2026 is atanamadi; Cay Ocagi gibi Mac turu degistirildi
+    runs-on: macos-15   # arm64 (Cay Ocagi gibi). Intel (macos-15-intel) 11 Ara run #3: "Apple Development certificate for this machine... private key not installed" -> ayni makine kimligi cakismasi
     timeout-minutes: 90
     env:
       TEAM_ID: CCC3VNUUXP
