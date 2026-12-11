@@ -14,7 +14,7 @@ on:
 
 jobs:
   ios:
-    runs-on: macos-15   # arm64 (Cay Ocagi gibi). Intel (macos-15-intel) 11 Ara run #3: "Apple Development certificate for this machine... private key not installed" -> ayni makine kimligi cakismasi
+    runs-on: macos-26   # 11 Ara: macos-15 arm64 "job was not acquired" (15 dk); macos-15-intel gelistirme sertifikasi cakismasi
     timeout-minutes: 90
     env:
       TEAM_ID: CCC3VNUUXP
