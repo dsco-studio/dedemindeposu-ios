@@ -53,7 +53,7 @@ jobs:
           for k in GADApplicationIdentifier ITSAppUsesNonExemptEncryption NSUserTrackingUsageDescription SKAdNetworkItems; do
             /usr/libexec/PlistBuddy -c "Print :$k" Info.plist >/dev/null || { echo "::error::Info.plist'te $k YOK — Unity post-build calismamis, gonderme"; exit 1; }
           done
-          grep -q "Google-Mobile-Ads-SDK" Podfile || { echo "::error::Podfile'da Google-Mobile-Ads-SDK YOK"; exit 1; }
+          grep -q "swift-package-manager-google-mobile-ads" Unity-iPhone.xcodeproj/project.pbxproj || grep -q "Google-Mobile-Ads-SDK" Podfile || { echo "::error::AdMob iOS SDK (Swift paketi/pod) YOK"; exit 1; }
           echo "Info.plist + Podfile tamam"
 
       - name: API anahtarı
