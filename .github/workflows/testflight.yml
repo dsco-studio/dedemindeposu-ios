@@ -46,6 +46,16 @@ jobs:
           find Il2CppOutputProject/IL2CPP/build -type f ! -name "*.dll" ! -name "*.pdb" ! -name "*.json" ! -name "*.xml" -exec chmod +x {} + || true
           ls
 
+      - name: Info.plist denetimi (AdMob kimliği, şifreleme beyanı, ATT metni, AdMob pod)
+        working-directory: ${{ runner.temp }}/proj
+        run: |
+          set -e
+          for k in GADApplicationIdentifier ITSAppUsesNonExemptEncryption NSUserTrackingUsageDescription SKAdNetworkItems; do
+            /usr/libexec/PlistBuddy -c "Print :$k" Info.plist >/dev/null || { echo "::error::Info.plist'te $k YOK — Unity post-build calismamis, gonderme"; exit 1; }
+          done
+          grep -q "Google-Mobile-Ads-SDK" Podfile || { echo "::error::Podfile'da Google-Mobile-Ads-SDK YOK"; exit 1; }
+          echo "Info.plist + Podfile tamam"
+
       - name: API anahtarı
         env:
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
@@ -78,6 +88,39 @@ jobs:
             -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID" \
             archive | tail -n 200
           test -d "$RUNNER_TEMP/DedeminDeposu.xcarchive"
+
+      - name: Ad-hoc IPA (kayıtlı iPhone'a doğrudan kurulum — App Review ekran kaydı için)
+        continue-on-error: true
+        run: |
+          cat > "$RUNNER_TEMP/AdHoc.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>release-testing</string>
+            <key>destination</key><string>export</string>
+            <key>teamID</key><string>$TEAM_ID</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>compileBitcode</key><false/>
+            <key>thinning</key><string>&lt;none&gt;</string>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive \
+            -archivePath "$RUNNER_TEMP/DedeminDeposu.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/AdHoc.plist" \
+            -exportPath "$RUNNER_TEMP/adhoc" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8" \
+            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID"
+          ls -la "$RUNNER_TEMP/adhoc"
+
+      - name: Ad-hoc IPA'yı sakla
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: DedeminDeposu-adhoc-ipa
+          path: ${{ runner.temp }}/adhoc/*.ipa
+          if-no-files-found: warn
+          retention-days: 14
 
       - name: TestFlight'a yükle
         run: |
