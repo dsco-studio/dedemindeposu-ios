@@ -18,6 +18,7 @@ jobs:
     timeout-minutes: 90
     env:
       TEAM_ID: CCC3VNUUXP
+      APP_VERSION: "1.0.1"   # App Store surumu; her yeni magaza surumunde artir
       KEY_ID: ${{ secrets.ASC_KEY_ID }}
       ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
     steps:
@@ -69,6 +70,8 @@ jobs:
           BN=$(( ${{ github.run_number }} + 1 ))
           echo "BN=$BN" >> "$GITHUB_ENV"
           /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BN" Info.plist
+          # Magaza surumu (Unity yeniden derlenmeden yukseltilir)
+          /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $APP_VERSION" Info.plist
           /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" Info.plist
 
       - name: CocoaPods (AdMob, UMP)
