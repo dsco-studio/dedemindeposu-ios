@@ -127,9 +127,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           IPA=$(ls "$RUNNER_TEMP"/adhoc/*.ipa | head -1)
-          cp "$IPA" "$RUNNER_TEMP/CayOcagi.ipa"
+          cp "$IPA" "$RUNNER_TEMP/PirilHali.ipa"
           gh release delete adhoc --yes --cleanup-tag -R "$GITHUB_REPOSITORY" || true
-          gh release create adhoc "$RUNNER_TEMP/CayOcagi.ipa" -R "$GITHUB_REPOSITORY" \
+          gh release create adhoc "$RUNNER_TEMP/PirilHali.ipa" -R "$GITHUB_REPOSITORY" \
             --title "Ad-hoc $APP_VERSION ($(cat build_no 2>/dev/null || echo ${{ github.run_number }}))" \
             --notes "Kayıtlı iPhone'a doğrudan kurulum için. Kurulum: https://dsco-studio.github.io/pirilhali/indir/" --latest=false
 
