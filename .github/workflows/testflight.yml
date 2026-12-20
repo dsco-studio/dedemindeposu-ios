@@ -1,4 +1,4 @@
-# Dedemin Deposu — iOS: Xcode projesini derle, imzala, TestFlight'a yükle.
+# Pırıl Halı (eski Dedemin Deposu) — iOS: Xcode projesini derle, imzala, TestFlight'a yükle.
 # Xcode projesi Unity'den (Windows) çıkarılıp xcode/NN_ad.tgz.part-NN olarak (90 MB parçalar) bu depoya konur.
 # Gerekli GitHub secrets (Settings > Secrets and variables > Actions):
 #   ASC_KEY_ID      App Store Connect API anahtar kimliği (Key ID, ör. ABC123DEFG)
@@ -12,13 +12,16 @@ on:
     paths: ["xcode/**", ".github/workflows/**"]
   workflow_dispatch:
 
+permissions:
+  contents: write   # ad-hoc IPA'yi surum (release) olarak yayinlamak icin
+
 jobs:
   ios:
     runs-on: macos-15-intel   # 11 Ara: arm64 (macos-15, macos-26) kuyrugu 15-30 dk 'not acquired'. Intel'de gelistirme sertifikasi cakismasi -> arsiv IMZASIZ alinir, imza export'ta (dagitim)
     timeout-minutes: 90
     env:
       TEAM_ID: CCC3VNUUXP
-      APP_VERSION: "1.0.1"   # App Store surumu; her yeni magaza surumunde artir
+      APP_VERSION: "2.0.0"   # App Store surumu (2.0 = Piril Hali); her yeni magaza surumunde artir
       KEY_ID: ${{ secrets.ASC_KEY_ID }}
       ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
     steps:
@@ -116,6 +119,19 @@ jobs:
             -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8" \
             -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID"
           ls -la "$RUNNER_TEMP/adhoc"
+
+      - name: Ad-hoc IPA'yı indirilebilir yap (GitHub release; site sayfası buna bağlanır)
+        # Kurulum sayfası: https://dsco-studio.github.io/pirilhali/indir/ (manifest.plist bu adrese işaret eder)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          IPA=$(ls "$RUNNER_TEMP"/adhoc/*.ipa | head -1)
+          cp "$IPA" "$RUNNER_TEMP/CayOcagi.ipa"
+          gh release delete adhoc --yes --cleanup-tag -R "$GITHUB_REPOSITORY" || true
+          gh release create adhoc "$RUNNER_TEMP/CayOcagi.ipa" -R "$GITHUB_REPOSITORY" \
+            --title "Ad-hoc $APP_VERSION ($(cat build_no 2>/dev/null || echo ${{ github.run_number }}))" \
+            --notes "Kayıtlı iPhone'a doğrudan kurulum için. Kurulum: https://dsco-studio.github.io/pirilhali/indir/" --latest=false
 
       - name: Ad-hoc IPA'yı sakla
         if: always()
