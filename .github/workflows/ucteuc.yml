@@ -97,6 +97,27 @@ jobs:
             archive | tail -n 200
           test -d "$RUNNER_TEMP/UcteUc.xcarchive"
 
+      - name: Paket kimliğini Apple'a kaydet (com.dsco.ucteuc; varsa dokunmaz)
+        env:
+          P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          pip3 install --quiet --break-system-packages pyjwt cryptography requests || pip3 install --quiet pyjwt cryptography requests
+          python3 - <<'PY'
+          import os, time, sys, jwt, requests
+          API = "https://api.appstoreconnect.apple.com"; BID = "com.dsco.ucteuc"
+          now = int(time.time())
+          tok = jwt.encode({"iss": os.environ["ISSUER_ID"], "iat": now, "exp": now + 900, "aud": "appstoreconnect-v1"}, os.environ["P8"], algorithm="ES256", headers={"kid": os.environ["KEY_ID"], "typ": "JWT"})
+          H = {"Authorization": "Bearer " + tok}
+          r = requests.get(API + "/v1/bundleIds", headers=H, params={"filter[identifier]": BID}); r.raise_for_status()
+          d = [x for x in r.json()["data"] if x["attributes"]["identifier"] == BID]
+          if d: bid = d[0]["id"]; print("paket kimligi zaten kayitli")
+          else:
+              r = requests.post(API + "/v1/bundleIds", headers=H, json={"data": {"type": "bundleIds", "attributes": {"identifier": BID, "name": "Ucte Uc", "platform": "IOS"}}})
+              print("kayit", r.status_code, r.text[:300]); r.raise_for_status(); bid = r.json()["data"]["id"]
+          r = requests.post(API + "/v1/bundleIdCapabilities", headers=H, json={"data": {"type": "bundleIdCapabilities", "attributes": {"capabilityType": "PUSH_NOTIFICATIONS"}, "relationships": {"bundleId": {"data": {"type": "bundleIds", "id": bid}}}}})
+          print("bildirim yetenegi", r.status_code)
+          PY
+
       - name: Ad-hoc IPA (kayıtlı iPhone'a doğrudan kurulum)
         run: |
           cat > "$RUNNER_TEMP/AdHoc.plist" <<PLIST
