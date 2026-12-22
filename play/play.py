@@ -48,7 +48,7 @@ def durum(P, oyunlar):
 def firebase(oyunlar):
     """Dort oyunun Firebase ayar dosyalarini okur (yalniz goruntuleme yetkisi); dosyalar uygulamanin icinde acik gider, gizli degildir."""
     t = belirtec(["https://www.googleapis.com/auth/firebase.readonly", "https://www.googleapis.com/auth/cloud-platform.read-only"]); b = {"Authorization": "Bearer " + t}
-    F = "https://firebase.googleapis.com/v1beta1/"; pr = {"lokum": "dsco-lokum-ustasi", "ucteuc": "dsco-ucte-uc", "vizir": "dsco-vizir", "pati": "dsco-pati-vapuru"}
+    F = "https://firebase.googleapis.com/v1beta1/"; pr = {"lokum": "dsco-lokum-ustasi", "ucteuc": "dsco-ucte-uc", "vizir": "dsco-vizir", "pati": "dsco-yayin-robotu"}
     for o in oyunlar:
         for tur in ("iosApps", "androidApps"):
             for a in http(F + f"projects/{pr[o]}/{tur}", bas=b).get("apps", []):
