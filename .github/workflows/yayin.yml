@@ -1,0 +1,22 @@
+# App Store yayin araci: istek.json degisince calisir. Kaynak metin/gorsel/video, oyunun kendi deposundan alinir.
+name: Yayin
+on:
+  push:
+    branches: [yayin]
+    paths: [istek.json]
+permissions: { contents: read }
+jobs:
+  yayin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { repository: dsco-studio/ucteuc, ref: main, path: kaynak/ucteuc }
+      - uses: actions/checkout@v4
+        with: { repository: dsco-studio/ucteuc, ref: vizir, path: kaynak/vizir }
+      - run: pip install -q pyjwt cryptography requests
+      - env:
+          KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python3 -u yayin.py

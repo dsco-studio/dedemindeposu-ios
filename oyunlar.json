@@ -1,0 +1,198 @@
+{
+ "ucteuc": {
+  "paket": "com.dsco.ucteuc",
+  "surum": "1.0.0",
+  "kategori": [
+   "GAMES_PUZZLE",
+   "GAMES_CASUAL"
+  ],
+  "site": "https://dsco-studio.github.io/ucteuc-bilgi/",
+  "diller": {
+   "tr": {
+    "bolum": "TÜRKÇE",
+    "kisa": "tr",
+    "video": "tr",
+    "gizlilik": "gizlilik.html",
+    "destek": "destek.html"
+   },
+   "en-US": {
+    "bolum": "ENGLISH",
+    "kisa": "en",
+    "video": "en",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   },
+   "de-DE": {
+    "bolum": "DEUTSCH",
+    "kisa": "de",
+    "video": "en",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   }
+  },
+  "not": "No login needed. Rewarded and interstitial ads by Google AdMob.",
+  "urunler": [
+   {
+    "id": "noads",
+    "tip": "NON_CONSUMABLE",
+    "usd": "2.99",
+    "tr": [
+     "Reklamları kaldır",
+     "Bölüm arası reklamlar çıkmaz"
+    ],
+    "en": [
+     "Remove Ads",
+     "No ads between levels"
+    ]
+   },
+   {
+    "id": "master",
+    "tip": "NON_CONSUMABLE",
+    "usd": "4.99",
+    "tr": [
+     "Çarşı Ustası Paketi",
+     "Reklamsız, Akçe ve güçlendiriciler"
+    ],
+    "en": [
+     "Bazaar Master Pack",
+     "No ads, coins and boosters"
+    ]
+   },
+   {
+    "id": "akce_small",
+    "tip": "CONSUMABLE",
+    "usd": "0.99",
+    "tr": [
+     "Bir kese Akçe",
+     "Oyun içi para"
+    ],
+    "en": [
+     "Purse of Coins",
+     "In-game currency"
+    ]
+   },
+   {
+    "id": "akce_medium",
+    "tip": "CONSUMABLE",
+    "usd": "2.99",
+    "tr": [
+     "Bir sandık Akçe",
+     "Oyun içi para"
+    ],
+    "en": [
+     "Chest of Coins",
+     "In-game currency"
+    ]
+   },
+   {
+    "id": "akce_large",
+    "tip": "CONSUMABLE",
+    "usd": "6.99",
+    "tr": [
+     "Bir hazine Akçe",
+     "Oyun içi para"
+    ],
+    "en": [
+     "Treasure of Coins",
+     "In-game currency"
+    ]
+   }
+  ]
+ },
+ "vizir": {
+  "paket": "com.dsco.vizir",
+  "surum": "1.0.0",
+  "kategori": [
+   "GAMES_WORD",
+   "GAMES_PUZZLE"
+  ],
+  "site": "https://dsco-studio.github.io/vizir/",
+  "diller": {
+   "tr": {
+    "bolum": "Türkçe",
+    "kisa": "tr",
+    "video": "tr",
+    "gizlilik": "gizlilik.html",
+    "destek": "destek.html"
+   },
+   "en-US": {
+    "bolum": "English",
+    "kisa": "en",
+    "video": "en",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   }
+  },
+  "not": "No login needed. Rewarded and interstitial ads by Google AdMob.",
+  "urunler": [
+   {
+    "id": "noads",
+    "tip": "NON_CONSUMABLE",
+    "usd": "2.99",
+    "tr": [
+     "Reklamları kaldır",
+     "Bölüm arası reklamlar çıkmaz"
+    ],
+    "en": [
+     "Remove Ads",
+     "No ads between levels"
+    ]
+   },
+   {
+    "id": "master",
+    "tip": "NON_CONSUMABLE",
+    "usd": "4.99",
+    "tr": [
+     "Kraliçe Arı Paketi",
+     "Reklamsız, bal ve güçler"
+    ],
+    "en": [
+     "Queen Bee Pack",
+     "No ads, honey and powers"
+    ]
+   },
+   {
+    "id": "bal_small",
+    "tip": "CONSUMABLE",
+    "usd": "0.99",
+    "tr": [
+     "Üç kavanoz bal",
+     "1000 bal"
+    ],
+    "en": [
+     "Three Honey Jars",
+     "1000 honey"
+    ]
+   },
+   {
+    "id": "bal_medium",
+    "tip": "CONSUMABLE",
+    "usd": "2.99",
+    "tr": [
+     "Bir sepet bal",
+     "3500 bal"
+    ],
+    "en": [
+     "Basket of Honey",
+     "3500 honey"
+    ]
+   },
+   {
+    "id": "bal_large",
+    "tip": "CONSUMABLE",
+    "usd": "6.99",
+    "tr": [
+     "Bir fıçı bal",
+     "10000 bal"
+    ],
+    "en": [
+     "Barrel of Honey",
+     "10000 honey"
+    ]
+   }
+  ]
+ },
+ "cayocagi": {
+  "paket": "com.dsco.cayocagi"
+ }
+}
