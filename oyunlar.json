@@ -98,7 +98,7 @@
     ]
    }
   ],
-  "enaz_derleme": 7
+  "enaz_derleme": 8
  },
  "vizir": {
   "paket": "com.dsco.vizir",
@@ -192,7 +192,7 @@
     ]
    }
   ],
-  "enaz_derleme": 5
+  "enaz_derleme": 6
  },
  "cayocagi": {
   "paket": "com.dsco.cayocagi"
