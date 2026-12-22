@@ -113,7 +113,14 @@ def beyan(o):
     c=app(J['cayocagi']['paket']); a=app(o['paket']); k=yb(inf(c,lambda z:z=='READY_FOR_SALE'))['attributes']; h=yb(inf(a,lambda z:z!='READY_FOR_SALE'))
     yaz('ageRatingDeclarations',h['id'],{x:v for x,v in k.items() if v is not None and x in h['attributes'] and x!='ageRatingOverride'}); yaz('apps',a['id'],{'contentRightsDeclaration':c['attributes']['contentRightsDeclaration']}); beyanlar(app(o['paket']))
 def gonder(o):
-    a=app(o['paket']); v=duzenlenir(a); r=yeni('reviewSubmissions',{'platform':'IOS'},{'app':ref('apps',a['id'])})['data']['id']; yeni('reviewSubmissionItems',{},{'reviewSubmission':ref('reviewSubmissions',r),'appStoreVersion':ref('appStoreVersions',v['id'])}); yaz('reviewSubmissions',r,{'submitted':True}); print('  INCELEMEYE GONDERILDI')
+    """Surum + (ilk kez) uygulama ici urunler ayni gonderime eklenir, sonra incelemeye yollanir."""
+    a=app(o['paket']); v=duzenlenir(a)
+    ac=[x for x in call('GET','/v1/reviewSubmissions',params={'filter[app]':a['id'],'filter[platform]':'IOS','filter[state]':'READY_FOR_REVIEW'})['data']]
+    r=ac[0]['id'] if ac else yeni('reviewSubmissions',{'platform':'IOS'},{'app':ref('apps',a['id'])})['data']['id']; print('  gonderim',r)
+    var=call('GET',f'/v1/reviewSubmissions/{r}/items',params={'limit':50})['data']; print('  mevcut oge',len(var))
+    if not var: yeni('reviewSubmissionItems',{},{'reviewSubmission':ref('reviewSubmissions',r),'appStoreVersion':ref('appStoreVersions',v['id'])}); print('  surum eklendi')
+    if I.get('yalniz_ekle'): return
+    yaz('reviewSubmissions',r,{'submitted':True}); print('  INCELEMEYE GONDERILDI')
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
