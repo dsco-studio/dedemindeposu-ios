@@ -1,15 +1,15 @@
-# Üçte Üç — iOS: Xcode projesini derle, ad-hoc imzala, kayıtlı iPhone'a kurulabilir IPA yayınla (TestFlight YOK).
-# Bu iş akışı yalnızca `ucteuc` dalında durur; Pırıl Halı'nın main dalına dokunmaz. Aynı ASC anahtarlarını kullanır.
+# Pati Vapuru — iOS: Xcode projesini derle, ad-hoc imzala, kayıtlı iPhone'a kurulabilir IPA yayınla (App Store kaydı açılınca yükleme adımı vizir.yml'den eklenecek).
+# Bu iş akışı yalnızca `pati` dalında durur; Pırıl Halı'nın main dalına dokunmaz. Aynı ASC anahtarlarını kullanır.
 # Xcode projesi Unity'den (Windows) çıkarılıp xcode/NN_ad.tgz.part-NN olarak (90 MB parçalar) bu depoya konur.
 # Gerekli GitHub secrets (Settings > Secrets and variables > Actions):
 #   ASC_KEY_ID      App Store Connect API anahtar kimliği (Key ID, ör. ABC123DEFG)
 #   ASC_ISSUER_ID   Issuer ID (UUID)
 #   ASC_KEY_P8      .p8 dosyasının TÜM içeriği (-----BEGIN PRIVATE KEY----- ... dahil)
-name: Ucte Uc ad-hoc
+name: PatiVapuru ad-hoc
 
 on:
   push:
-    branches: [ucteuc]
+    branches: [pati]
     paths: ["xcode/**", ".github/workflows/**"]
   workflow_dispatch:
 
@@ -89,22 +89,22 @@ jobs:
           if [ -d Unity-iPhone.xcworkspace ]; then SRC="-workspace Unity-iPhone.xcworkspace"; else SRC="-project Unity-iPhone.xcodeproj"; fi
           xcodebuild $SRC -scheme Unity-iPhone -configuration Release \
             -destination 'generic/platform=iOS' \
-            -archivePath "$RUNNER_TEMP/UcteUc.xcarchive" \
+            -archivePath "$RUNNER_TEMP/PatiVapuru.xcarchive" \
             -allowProvisioningUpdates \
             -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8" \
             -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID" \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
             archive | tail -n 200
-          test -d "$RUNNER_TEMP/UcteUc.xcarchive"
+          test -d "$RUNNER_TEMP/PatiVapuru.xcarchive"
 
-      - name: Paket kimliğini Apple'a kaydet (com.dsco.ucteuc; varsa dokunmaz)
+      - name: Paket kimliğini Apple'a kaydet (com.dsco.pativapuru; varsa dokunmaz)
         env:
           P8: ${{ secrets.ASC_KEY_P8 }}
         run: |
           pip3 install --quiet --break-system-packages pyjwt cryptography requests || pip3 install --quiet pyjwt cryptography requests
           python3 - <<'PY'
           import os, time, sys, jwt, requests
-          API = "https://api.appstoreconnect.apple.com"; BID = "com.dsco.ucteuc"
+          API = "https://api.appstoreconnect.apple.com"; BID = "com.dsco.pativapuru"
           now = int(time.time())
           tok = jwt.encode({"iss": os.environ["ISSUER_ID"], "iat": now, "exp": now + 900, "aud": "appstoreconnect-v1"}, os.environ["P8"], algorithm="ES256", headers={"kid": os.environ["KEY_ID"], "typ": "JWT"})
           H = {"Authorization": "Bearer " + tok}
@@ -112,7 +112,7 @@ jobs:
           d = [x for x in r.json()["data"] if x["attributes"]["identifier"] == BID]
           if d: bid = d[0]["id"]; print("paket kimligi zaten kayitli")
           else:
-              r = requests.post(API + "/v1/bundleIds", headers=H, json={"data": {"type": "bundleIds", "attributes": {"identifier": BID, "name": "Ucte Uc", "platform": "IOS"}}})
+              r = requests.post(API + "/v1/bundleIds", headers=H, json={"data": {"type": "bundleIds", "attributes": {"identifier": BID, "name": "PatiVapuru", "platform": "IOS"}}})
               print("kayit", r.status_code, r.text[:300]); r.raise_for_status(); bid = r.json()["data"]["id"]
           r = requests.post(API + "/v1/bundleIdCapabilities", headers=H, json={"data": {"type": "bundleIdCapabilities", "attributes": {"capabilityType": "PUSH_NOTIFICATIONS"}, "relationships": {"bundleId": {"data": {"type": "bundleIds", "id": bid}}}}})
           print("bildirim yetenegi", r.status_code)
@@ -133,7 +133,7 @@ jobs:
           </dict></plist>
           PLIST
           xcodebuild -exportArchive \
-            -archivePath "$RUNNER_TEMP/UcteUc.xcarchive" \
+            -archivePath "$RUNNER_TEMP/PatiVapuru.xcarchive" \
             -exportOptionsPlist "$RUNNER_TEMP/AdHoc.plist" \
             -exportPath "$RUNNER_TEMP/adhoc" \
             -allowProvisioningUpdates \
@@ -142,23 +142,23 @@ jobs:
           ls -la "$RUNNER_TEMP/adhoc"
 
       - name: Ad-hoc IPA'yı indirilebilir yap (GitHub release; site sayfası buna bağlanır)
-        # Kurulum sayfası: https://dsco-studio.github.io/ucteuc/indir/ (manifest.plist bu adrese işaret eder)
+        # Kurulum sayfası: https://dsco-studio.github.io/pativapuru/indir/ (manifest.plist bu adrese işaret eder)
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           IPA=$(ls "$RUNNER_TEMP"/adhoc/*.ipa | head -1)
-          cp "$IPA" "$RUNNER_TEMP/UcteUc.ipa"
-          gh release delete adhoc-ucteuc --yes --cleanup-tag -R "$GITHUB_REPOSITORY" || true
-          gh release create adhoc-ucteuc "$RUNNER_TEMP/UcteUc.ipa" -R "$GITHUB_REPOSITORY" \
+          cp "$IPA" "$RUNNER_TEMP/PatiVapuru.ipa"
+          gh release delete adhoc-pati --yes --cleanup-tag -R "$GITHUB_REPOSITORY" || true
+          gh release create adhoc-pati "$RUNNER_TEMP/PatiVapuru.ipa" -R "$GITHUB_REPOSITORY" \
             --title "Ad-hoc $APP_VERSION ($(cat build_no 2>/dev/null || echo ${{ github.run_number }}))" \
-            --notes "Kayıtlı iPhone'a doğrudan kurulum için. Kurulum: https://dsco-studio.github.io/ucteuc/indir/" --latest=false --target ucteuc
+            --notes "Kayıtlı iPhone'a doğrudan kurulum için. Kurulum: https://dsco-studio.github.io/pativapuru/indir/" --latest=false --target pati
 
       - name: Ad-hoc IPA'yı sakla
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: UcteUc-adhoc-ipa
+          name: PatiVapuru-adhoc-ipa
           path: ${{ runner.temp }}/adhoc/*.ipa
           if-no-files-found: warn
           retention-days: 14
