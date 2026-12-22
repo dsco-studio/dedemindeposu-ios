@@ -160,3 +160,16 @@ jobs:
           path: ${{ runner.temp }}/adhoc/*.ipa
           if-no-files-found: warn
           retention-days: 14
+
+      - name: App Store Connect'e yükle (incelemeye GÖNDERMEZ; TestFlight + sürüme bağlanabilir derleme)
+        run: |
+          sed -e 's/release-testing/app-store-connect/' -e 's/<string>export</<string>upload</' -e '/thinning/d' -e '/compileBitcode/d' "$RUNNER_TEMP/AdHoc.plist" > "$RUNNER_TEMP/ExportOptions.plist"
+          cat "$RUNNER_TEMP/ExportOptions.plist"; plutil -lint "$RUNNER_TEMP/ExportOptions.plist"
+          xcodebuild -exportArchive \
+            -archivePath "$RUNNER_TEMP/PatiVapuru.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" \
+            -exportPath "$RUNNER_TEMP/out" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8" \
+            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID"
+          echo "Yüklendi: build $BN"
