@@ -97,7 +97,8 @@
      "15000 coins"
     ]
    }
-  ]
+  ],
+  "enaz_derleme": 7
  },
  "vizir": {
   "paket": "com.dsco.vizir",
@@ -190,7 +191,8 @@
      "10000 honey"
     ]
    }
-  ]
+  ],
+  "enaz_derleme": 5
  },
  "cayocagi": {
   "paket": "com.dsco.cayocagi"

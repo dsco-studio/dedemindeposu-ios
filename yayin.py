@@ -117,6 +117,8 @@ def beyan(o):
 def gonder(o):
     """Surum + (ilk kez) uygulama ici urunler ayni gonderime eklenir, sonra incelemeye yollanir."""
     a=app(o['paket']); v=duzenlenir(a)
+    bd=(call('GET',f"/v1/appStoreVersions/{v['id']}/build",sert=False) or {}).get('data'); no=bd and bd['attributes']['version']; print('  bagli derleme',no)
+    if int(no or 0)<int(o.get('enaz_derleme',0)): print('  DUR: derleme eski, en az',o['enaz_derleme']); sys.exit(1)
     ac=[x for x in call('GET','/v1/reviewSubmissions',params={'filter[app]':a['id'],'filter[platform]':'IOS','filter[state]':'READY_FOR_REVIEW'})['data']]
     r=ac[0]['id'] if ac else yeni('reviewSubmissions',{'platform':'IOS'},{'app':ref('apps',a['id'])})['data']['id']; print('  gonderim',r)
     var=call('GET',f'/v1/reviewSubmissions/{r}/items',params={'limit':50})['data']; print('  mevcut oge',len(var))
