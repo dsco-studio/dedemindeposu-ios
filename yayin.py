@@ -114,6 +114,12 @@ def beyan(o):
     yb=lambda i:call('GET',f"/v1/appInfos/{i['id']}/ageRatingDeclaration")['data']
     c=app(J['cayocagi']['paket']); a=app(o['paket']); k=yb(inf(c,lambda z:z=='READY_FOR_SALE'))['attributes']; h=yb(inf(a,lambda z:z!='READY_FOR_SALE'))
     yaz('ageRatingDeclarations',h['id'],{x:v for x,v in k.items() if v is not None and x in h['attributes'] and x!='ageRatingOverride'}); yaz('apps',a['id'],{'contentRightsDeclaration':c['attributes']['contentRightsDeclaration']}); beyanlar(app(o['paket']))
+def kimlik(o):
+    """Paket kimligini Apple'a kaydeder (varsa dokunmaz) + bildirim yetenegi. Kayit acmadan once bir kez."""
+    b=next((x for x in call('GET','/v1/bundleIds',params={'filter[identifier]':o['paket']})['data'] if x['attributes']['identifier']==o['paket']),None)
+    if b: print('  kimlik zaten kayitli')
+    else: b=yeni('bundleIds',{'identifier':o['paket'],'name':o['paketAd'],'platform':'IOS'})['data']; print('  kimlik kaydedildi',b['id'])
+    if not any(x['attributes']['capabilityType']=='PUSH_NOTIFICATIONS' for x in call('GET',f"/v1/bundleIds/{b['id']}/bundleIdCapabilities")['data']): yeni('bundleIdCapabilities',{'capabilityType':'PUSH_NOTIFICATIONS'},{'bundleId':ref('bundleIds',b['id'])},sert=False); print('  bildirim yetenegi eklendi')
 def geri(o):
     """Bekleyen gonderimi incelemeden geri ceker."""
     a=app(o['paket'])
@@ -134,4 +140,4 @@ def gonder(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'hazirla':hazirla,'beyan':beyan,'geri':geri,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'kimlik':kimlik,'hazirla':hazirla,'beyan':beyan,'geri':geri,'gonder':gonder}[I['islem']](o)
