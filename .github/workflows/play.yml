@@ -1,0 +1,14 @@
+# Google Play yayin araci: play_istek.json degisince calisir. Anahtar yok; GitHub kimligi yalniz bu dalda robot hesaba donusur.
+name: Play
+on:
+  push:
+    branches: [yayin]
+    paths: [play_istek.json]
+permissions: { contents: read, id-token: write }
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u play/play.py
