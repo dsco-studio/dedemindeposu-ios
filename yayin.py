@@ -77,7 +77,9 @@ def hazirla(o):
             for f in dosyalar: yukle(oge,f,{kume[:-1]:ref(kume,st)},{'mimeType':'video/mp4','previewFrameTimeCode':'00:00:03:00'} if tur=='video' else None)
             print('  yuklendi',l,tur,len(dosyalar))
     # inceleme iletisimi: yayindaki oyundan kopyalanir (ekrana yazilmaz)
-    if not (call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail",sert=False) or {}).get('data'):
+    rd=(call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail",sert=False) or {}).get('data')
+    if rd: yaz('appStoreReviewDetails',rd['id'],{'notes':o['not']}); print('  inceleme notu guncel')
+    else:
         for e in call('GET',f"/v1/apps/{app(J['cayocagi']['paket'])['id']}/appStoreVersions",params={'limit':5})['data']:
             r=(call('GET',f"/v1/appStoreVersions/{e['id']}/appStoreReviewDetail",sert=False) or {}).get('data')
             if r: x=r['attributes']; yeni('appStoreReviewDetails',{z:x[z] for z in ('contactFirstName','contactLastName','contactPhone','contactEmail')}|{'demoAccountRequired':False,'notes':o['not']},{'appStoreVersion':ref('appStoreVersions',v['id'])}); print('  inceleme iletisimi eklendi'); break
