@@ -25,7 +25,7 @@ BAS={'ad':r'(?:Ad|Name) \(','alt':r'(App Store alt başlığı|Alt başlık|Subt
 def metin(yol,kod):
     """metinler.md: her dil bolumunden ad / alt baslik / tanitim / anahtar / aciklama"""
     b=re.split(r'\n## ',open(yol).read()); s=next(x for x in b if x.startswith(kod)); r={}
-    for k in ('ad','alt','tan','ank'): m=re.search(r'\*\*'+BAS[k]+r'[^*]*\*\*[ ]*(.+)',s); r[k]=re.split(r':\*\*',m.group(0),1)[1].strip()
+    for k in ('ad','alt','tan','ank'): m=re.search(r'\*\*'+BAS[k]+r'[^*]*\*\*[ ]*(.+)',s); r[k]=re.split(r':\*\*',m.group(0),maxsplit=1)[1].strip()
     r['ack']=re.search(r'\*\*'+BAS['ack']+r':\*\*\s*\n(.*?)(?=\n\*\*|\Z)',s,re.S).group(1).strip()
     for k,l in (('ad',30),('alt',30),('tan',170),('ank',100),('ack',4000)):
         if len(r[k])>l: print('  UZUN',kod,k,len(r[k])); sys.exit(1)
@@ -66,6 +66,7 @@ def hazirla(o):
     for l,d in o['diller'].items():
         t=T[l]; q={'name':t['ad'],'subtitle':t['alt'],'privacyPolicyUrl':o['site']+d['gizlilik']}; w={'description':t['ack'],'keywords':t['ank'],'promotionalText':t['tan'],'supportUrl':o['site']+d['destek'],'marketingUrl':o['site']}
         yaz('appInfoLocalizations',il[l],q) if l in il else yeni('appInfoLocalizations',dict(q,locale=l),{'appInfo':ref('appInfos',inf['id'])})
+        if l not in vl: vl={x['attributes']['locale']:x['id'] for x in call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")['data']}   # Apple ad eklenince surum dilini kendi aciyor
         if l in vl: yaz('appStoreVersionLocalizations',vl[l],w)
         else: vl[l]=yeni('appStoreVersionLocalizations',dict(w,locale=l),{'appStoreVersion':ref('appStoreVersions',v['id'])})['data']['id']
         for tur,kume,oge,alan,tip,dosyalar in (('gorsel','appScreenshotSets','appScreenshots','screenshotDisplayType','APP_IPHONE_67',sorted(glob.glob(f"{k}/magaza/out/ios69_{d['kisa']}_*.jpg"))),('video','appPreviewSets','appPreviews','previewType','IPHONE_67',glob.glob(f"{k}/magaza/video/{o['ad']}_{d['video']}_appstore.mp4"))):
