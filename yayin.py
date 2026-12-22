@@ -81,7 +81,7 @@ def hazirla(o):
         for e in call('GET',f"/v1/apps/{app(J['cayocagi']['paket'])['id']}/appStoreVersions",params={'limit':5})['data']:
             r=(call('GET',f"/v1/appStoreVersions/{e['id']}/appStoreReviewDetail",sert=False) or {}).get('data')
             if r: x=r['attributes']; yeni('appStoreReviewDetails',{z:x[z] for z in ('contactFirstName','contactLastName','contactPhone','contactEmail')}|{'demoAccountRequired':False,'notes':o['not']},{'appStoreVersion':ref('appStoreVersions',v['id'])}); print('  inceleme iletisimi eklendi'); break
-    if not (call('GET',f"/v1/apps/{a['id']}/appPriceSchedule",sert=False) or {}).get('data'):
+    if not (call('GET',f"/v1/appPriceSchedules/{a['id']}/manualPrices",sert=False) or {}).get('data'):
         pp=next(x for x in call('GET',f"/v1/apps/{a['id']}/appPricePoints",params={'filter[territory]':'USA','limit':200})['data'] if float(x['attributes']['customerPrice'])==0)
         call('POST','/v1/appPriceSchedules',{'data':{'type':'appPriceSchedules','relationships':{'app':ref('apps',a['id']),'baseTerritory':ref('territories','USA'),'manualPrices':{'data':[{'type':'appPrices','id':'${p}'}]}}},'included':[{'type':'appPrices','id':'${p}','attributes':{'startDate':None},'relationships':{'appPricePoint':ref('appPricePoints',pp['id'])}}]},sert=False); print('  fiyat: ucretsiz')
     U=ulkeler(); acik=[k for k,x in U.items() if x]
