@@ -1,0 +1,25 @@
+# Mac makinesi bulunamadığında ("not acquired") verilen çalıştırmayı yeniden sıraya koyar. Kullanım: calistirma.txt'e run kimliğini yaz, push et.
+name: Mac bekcisi
+on: { push: { branches: [bekci] } }
+permissions: { actions: write, contents: read }
+concurrency: { group: bekci, cancel-in-progress: true }
+jobs:
+  bekle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          R=$(cat calistirma.txt); A=repos/$GITHUB_REPOSITORY/actions/runs/$R; SON=$((SECONDS + 20400))
+          while [ $SECONDS -lt $SON ]; do
+            S=$(gh api $A -q .status || echo hata)
+            if [ "$S" = completed ]; then
+              J=$(gh api $A/jobs -q '.jobs[]|[.name,.conclusion,.runner_id,(.steps|length)]|@tsv'); echo "$J"
+              if echo "$J" | grep -q success; then echo "TAMAM"; exit 0; fi
+              if echo "$J" | awk -F'\t' '$3>0 && $4>6{f=1}END{exit !f}'; then echo "::error::derleme hatasi, yeniden denenmedi"; exit 1; fi
+              gh api -X POST $A/rerun && date
+            fi
+            sleep 60
+          done
+          echo "::warning::sure doldu"; exit 1
