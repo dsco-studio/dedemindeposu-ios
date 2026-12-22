@@ -114,6 +114,12 @@ def beyan(o):
     yb=lambda i:call('GET',f"/v1/appInfos/{i['id']}/ageRatingDeclaration")['data']
     c=app(J['cayocagi']['paket']); a=app(o['paket']); k=yb(inf(c,lambda z:z=='READY_FOR_SALE'))['attributes']; h=yb(inf(a,lambda z:z!='READY_FOR_SALE'))
     yaz('ageRatingDeclarations',h['id'],{x:v for x,v in k.items() if v is not None and x in h['attributes'] and x!='ageRatingOverride'}); yaz('apps',a['id'],{'contentRightsDeclaration':c['attributes']['contentRightsDeclaration']}); beyanlar(app(o['paket']))
+def geri(o):
+    """Bekleyen gonderimi incelemeden geri ceker."""
+    a=app(o['paket'])
+    for x in call('GET','/v1/reviewSubmissions',params={'filter[app]':a['id'],'filter[platform]':'IOS'})['data']:
+        st=x['attributes']['state']; print('  gonderim',x['id'],st)
+        if st in ('WAITING_FOR_REVIEW','UNRESOLVED_ISSUES'): yaz('reviewSubmissions',x['id'],{'canceled':True}); print('  geri cekildi')
 def gonder(o):
     """Surum + (ilk kez) uygulama ici urunler ayni gonderime eklenir, sonra incelemeye yollanir."""
     a=app(o['paket']); v=duzenlenir(a)
@@ -128,4 +134,4 @@ def gonder(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'hazirla':hazirla,'beyan':beyan,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'hazirla':hazirla,'beyan':beyan,'geri':geri,'gonder':gonder}[I['islem']](o)
