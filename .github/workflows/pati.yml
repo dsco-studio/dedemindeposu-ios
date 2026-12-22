@@ -23,43 +23,43 @@ jobs:   # GitHub Mac makinesi bulunamayinca ("not acquired", 15 dk) siradaki mak
     secrets: inherit
   d2:
     needs: d1
-    if: ${{ always() && !cancelled() && needs.d1.result == 'failure' && needs.d1.outputs.basladi != 'evet' }}
+    if: ${{ always() && contains(fromJSON('["failure","cancelled"]'), needs.d1.result) && needs.d1.outputs.basladi != 'evet' }}
     uses: ./.github/workflows/pati_is.yml
     with: { makine: macos-26 }
     secrets: inherit
   d3:
     needs: d2
-    if: ${{ always() && !cancelled() && needs.d2.result == 'failure' && needs.d2.outputs.basladi != 'evet' }}
+    if: ${{ always() && contains(fromJSON('["failure","cancelled"]'), needs.d2.result) && needs.d2.outputs.basladi != 'evet' }}
     uses: ./.github/workflows/pati_is.yml
     with: { makine: macos-15 }
     secrets: inherit
   d4:
     needs: d3
-    if: ${{ always() && !cancelled() && needs.d3.result == 'failure' && needs.d3.outputs.basladi != 'evet' }}
+    if: ${{ always() && contains(fromJSON('["failure","cancelled"]'), needs.d3.result) && needs.d3.outputs.basladi != 'evet' }}
     uses: ./.github/workflows/pati_is.yml
     with: { makine: macos-15-intel }
     secrets: inherit
   d5:
     needs: d4
-    if: ${{ always() && !cancelled() && needs.d4.result == 'failure' && needs.d4.outputs.basladi != 'evet' }}
+    if: ${{ always() && contains(fromJSON('["failure","cancelled"]'), needs.d4.result) && needs.d4.outputs.basladi != 'evet' }}
     uses: ./.github/workflows/pati_is.yml
     with: { makine: macos-26 }
     secrets: inherit
   d6:
     needs: d5
-    if: ${{ always() && !cancelled() && needs.d5.result == 'failure' && needs.d5.outputs.basladi != 'evet' }}
+    if: ${{ always() && contains(fromJSON('["failure","cancelled"]'), needs.d5.result) && needs.d5.outputs.basladi != 'evet' }}
     uses: ./.github/workflows/pati_is.yml
     with: { makine: macos-15 }
     secrets: inherit
   d7:
     needs: d6
-    if: ${{ always() && !cancelled() && needs.d6.result == 'failure' && needs.d6.outputs.basladi != 'evet' }}
+    if: ${{ always() && contains(fromJSON('["failure","cancelled"]'), needs.d6.result) && needs.d6.outputs.basladi != 'evet' }}
     uses: ./.github/workflows/pati_is.yml
     with: { makine: macos-15-intel }
     secrets: inherit
   d8:
     needs: d7
-    if: ${{ always() && !cancelled() && needs.d7.result == 'failure' && needs.d7.outputs.basladi != 'evet' }}
+    if: ${{ always() && contains(fromJSON('["failure","cancelled"]'), needs.d7.result) && needs.d7.outputs.basladi != 'evet' }}
     uses: ./.github/workflows/pati_is.yml
     with: { makine: macos-26 }
     secrets: inherit
