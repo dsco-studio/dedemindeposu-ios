@@ -4,7 +4,7 @@ on:
   workflow_call:
     inputs: { makine: { type: string, required: true } }
     outputs: { basladi: { value: "${{ jobs.ios.outputs.basladi }}" } }
-permissions: { contents: write }
+permissions: { contents: write, actions: read }
 
 jobs:
   ios:
@@ -18,7 +18,12 @@ jobs:
       ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
     steps:
       - id: bas
-        run: echo "basladi=evet" >> "$GITHUB_OUTPUT"   # makine alindi: basarisiz olsa da yedek makine denenmez
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          echo "basladi=evet" >> "$GITHUB_OUTPUT"; sleep $((RANDOM % 6 + 4))
+          # bu calistirmada baska bir makine once basladiysa (ya da bitirdiyse) cik
+          D=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" -q '[.jobs[]|select(.runner_id>0 and (.status=="in_progress" or .conclusion=="success"))]|sort_by(.started_at,.id)|.[0].runner_name')
+          echo "ilk: $D  ben: $RUNNER_NAME"; if [ -n "$D" ] && [ "$D" != "$RUNNER_NAME" ]; then echo "::notice::baska makine derliyor"; exit 1; fi
       - uses: actions/checkout@v4
 
       - name: Xcode seç (en yeni kararlı)
