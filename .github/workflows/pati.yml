@@ -16,149 +16,50 @@ on:
 permissions:
   contents: write   # ad-hoc IPA'yi surum (release) olarak yayinlamak icin
 
-jobs:
-  ios:
-    runs-on: macos-15-intel   # 22 Ara 2026: arm64 kapasite sikintisi (GitHub uyarisi); gerekirse macos-15
-    timeout-minutes: 90
-    env:
-      TEAM_ID: CCC3VNUUXP
-      APP_VERSION: "1.0.0"   # App Store surumu (2.0 = Piril Hali); her yeni magaza surumunde artir
-      KEY_ID: ${{ secrets.ASC_KEY_ID }}
-      ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Xcode seç (en yeni kararlı)
-        uses: maxim-lobanov/setup-xcode@v1
-        with:
-          xcode-version: latest-stable
-
-      - name: Xcode projesini aç
-        # xcode/ içinde 4 paket var, her biri 90 MB'lık parçalara bölünmüş:
-        #   01_source (Il2CppOutputProject/Source), 02_il2cpp (Il2CppOutputProject/IL2CPP),
-        #   03_frameworks (Frameworks), 04_rest (geri kalan her şey). Parçalar birleştirilip sırayla açılır.
-        run: |
-          mkdir -p "$RUNNER_TEMP/proj"
-          for pkg in $(ls xcode/*.tgz.part-* | sed 's/\.part-[0-9]*$//' | sort -u); do
-            echo "Açılıyor: $pkg"
-            cat "$pkg".part-* | tar -xzf - -C "$RUNNER_TEMP/proj"
-          done
-          cd "$RUNNER_TEMP/proj"
-          echo "Dosya sayısı: $(find . -type f | wc -l)"
-          test -f Unity-iPhone.xcodeproj/project.pbxproj
-          # Windows'tan gelen dosyalarda çalıştırma izni güvenli olsun
-          chmod +x *.sh usymtool usymtoolarm64 2>/dev/null || true
-          find Il2CppOutputProject/IL2CPP/build -type f ! -name "*.dll" ! -name "*.pdb" ! -name "*.json" ! -name "*.xml" -exec chmod +x {} + || true
-          ls
-
-      - name: Info.plist denetimi (AdMob kimliği, şifreleme beyanı, ATT metni, AdMob pod)
-        working-directory: ${{ runner.temp }}/proj
-        run: |
-          set -e
-          for k in GADApplicationIdentifier ITSAppUsesNonExemptEncryption NSUserTrackingUsageDescription SKAdNetworkItems; do
-            /usr/libexec/PlistBuddy -c "Print :$k" Info.plist >/dev/null || { echo "::error::Info.plist'te $k YOK — Unity post-build calismamis, gonderme"; exit 1; }
-          done
-          grep -q "swift-package-manager-google-mobile-ads" Unity-iPhone.xcodeproj/project.pbxproj || grep -q "Google-Mobile-Ads-SDK" Podfile || { echo "::error::AdMob iOS SDK (Swift paketi/pod) YOK"; exit 1; }
-          echo "Info.plist + Podfile tamam"
-
-      - name: API anahtarı
-        env:
-          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
-        run: |
-          mkdir -p "$RUNNER_TEMP/keys"
-          printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8"
-
-      - name: Build numarası (çalıştırma sayısı + 1)
-        working-directory: ${{ runner.temp }}/proj
-        run: |
-          BN=$(( ${{ github.run_number }} + 1 ))
-          echo "BN=$BN" >> "$GITHUB_ENV"
-          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BN" Info.plist
-          # Magaza surumu (Unity yeniden derlenmeden yukseltilir)
-          /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $APP_VERSION" Info.plist
-          /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" Info.plist
-
-      - name: CocoaPods (AdMob, UMP)
-        working-directory: ${{ runner.temp }}/proj
-        run: |
-          if [ -f Podfile ]; then pod install --repo-update; else echo "Podfile yok"; fi
-
-      - name: Arşivle
-        working-directory: ${{ runner.temp }}/proj
-        run: |
-          if [ -d Unity-iPhone.xcworkspace ]; then SRC="-workspace Unity-iPhone.xcworkspace"; else SRC="-project Unity-iPhone.xcodeproj"; fi
-          xcodebuild $SRC -scheme Unity-iPhone -configuration Release \
-            -destination 'generic/platform=iOS' \
-            -archivePath "$RUNNER_TEMP/PatiVapuru.xcarchive" \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8" \
-            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID" \
-            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
-            archive | tail -n 200
-          test -d "$RUNNER_TEMP/PatiVapuru.xcarchive"
-
-      - name: Paket kimliğini Apple'a kaydet (com.dsco.pativapuru; varsa dokunmaz)
-        env:
-          P8: ${{ secrets.ASC_KEY_P8 }}
-        run: |
-          pip3 install --quiet --break-system-packages pyjwt cryptography requests || pip3 install --quiet pyjwt cryptography requests
-          python3 - <<'PY'
-          import os, time, sys, jwt, requests
-          API = "https://api.appstoreconnect.apple.com"; BID = "com.dsco.pativapuru"
-          now = int(time.time())
-          tok = jwt.encode({"iss": os.environ["ISSUER_ID"], "iat": now, "exp": now + 900, "aud": "appstoreconnect-v1"}, os.environ["P8"], algorithm="ES256", headers={"kid": os.environ["KEY_ID"], "typ": "JWT"})
-          H = {"Authorization": "Bearer " + tok}
-          r = requests.get(API + "/v1/bundleIds", headers=H, params={"filter[identifier]": BID}); r.raise_for_status()
-          d = [x for x in r.json()["data"] if x["attributes"]["identifier"] == BID]
-          if d: bid = d[0]["id"]; print("paket kimligi zaten kayitli")
-          else:
-              r = requests.post(API + "/v1/bundleIds", headers=H, json={"data": {"type": "bundleIds", "attributes": {"identifier": BID, "name": "PatiVapuru", "platform": "IOS"}}})
-              print("kayit", r.status_code, r.text[:300]); r.raise_for_status(); bid = r.json()["data"]["id"]
-          r = requests.post(API + "/v1/bundleIdCapabilities", headers=H, json={"data": {"type": "bundleIdCapabilities", "attributes": {"capabilityType": "PUSH_NOTIFICATIONS"}, "relationships": {"bundleId": {"data": {"type": "bundleIds", "id": bid}}}}})
-          print("bildirim yetenegi", r.status_code)
-          PY
-
-      - name: Ad-hoc IPA (kayıtlı iPhone'a doğrudan kurulum)
-        run: |
-          cat > "$RUNNER_TEMP/AdHoc.plist" <<PLIST
-          <?xml version="1.0" encoding="UTF-8"?>
-          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-          <plist version="1.0"><dict>
-            <key>method</key><string>release-testing</string>
-            <key>destination</key><string>export</string>
-            <key>teamID</key><string>$TEAM_ID</string>
-            <key>signingStyle</key><string>automatic</string>
-            <key>compileBitcode</key><false/>
-            <key>thinning</key><string>&lt;none&gt;</string>
-          </dict></plist>
-          PLIST
-          xcodebuild -exportArchive \
-            -archivePath "$RUNNER_TEMP/PatiVapuru.xcarchive" \
-            -exportOptionsPlist "$RUNNER_TEMP/AdHoc.plist" \
-            -exportPath "$RUNNER_TEMP/adhoc" \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8" \
-            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID"
-          ls -la "$RUNNER_TEMP/adhoc"
-
-      - name: Ad-hoc IPA'yı indirilebilir yap (GitHub release; site sayfası buna bağlanır)
-        # Kurulum sayfası: https://dsco-studio.github.io/pativapuru/indir/ (manifest.plist bu adrese işaret eder)
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          IPA=$(ls "$RUNNER_TEMP"/adhoc/*.ipa | head -1)
-          cp "$IPA" "$RUNNER_TEMP/PatiVapuru.ipa"
-          gh release delete adhoc-pati --yes --cleanup-tag -R "$GITHUB_REPOSITORY" || true
-          gh release create adhoc-pati "$RUNNER_TEMP/PatiVapuru.ipa" -R "$GITHUB_REPOSITORY" \
-            --title "Ad-hoc $APP_VERSION ($(cat build_no 2>/dev/null || echo ${{ github.run_number }}))" \
-            --notes "Kayıtlı iPhone'a doğrudan kurulum için. Kurulum: https://dsco-studio.github.io/pativapuru/indir/" --latest=false --target pati
-
-      - name: Ad-hoc IPA'yı sakla
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: PatiVapuru-adhoc-ipa
-          path: ${{ runner.temp }}/adhoc/*.ipa
-          if-no-files-found: warn
-          retention-days: 14
+jobs:   # GitHub Mac makinesi bulunamayinca ("not acquired", 15 dk) siradaki makine turu denenir
+  d1:
+    uses: ./.github/workflows/pati_is.yml
+    with: { makine: macos-15-intel }
+    secrets: inherit
+  d2:
+    needs: d1
+    if: ${{ always() && !cancelled() && needs.d1.result == 'failure' && needs.d1.outputs.basladi != 'evet' }}
+    uses: ./.github/workflows/pati_is.yml
+    with: { makine: macos-26 }
+    secrets: inherit
+  d3:
+    needs: d2
+    if: ${{ always() && !cancelled() && needs.d2.result == 'failure' && needs.d2.outputs.basladi != 'evet' }}
+    uses: ./.github/workflows/pati_is.yml
+    with: { makine: macos-15 }
+    secrets: inherit
+  d4:
+    needs: d3
+    if: ${{ always() && !cancelled() && needs.d3.result == 'failure' && needs.d3.outputs.basladi != 'evet' }}
+    uses: ./.github/workflows/pati_is.yml
+    with: { makine: macos-15-intel }
+    secrets: inherit
+  d5:
+    needs: d4
+    if: ${{ always() && !cancelled() && needs.d4.result == 'failure' && needs.d4.outputs.basladi != 'evet' }}
+    uses: ./.github/workflows/pati_is.yml
+    with: { makine: macos-26 }
+    secrets: inherit
+  d6:
+    needs: d5
+    if: ${{ always() && !cancelled() && needs.d5.result == 'failure' && needs.d5.outputs.basladi != 'evet' }}
+    uses: ./.github/workflows/pati_is.yml
+    with: { makine: macos-15 }
+    secrets: inherit
+  d7:
+    needs: d6
+    if: ${{ always() && !cancelled() && needs.d6.result == 'failure' && needs.d6.outputs.basladi != 'evet' }}
+    uses: ./.github/workflows/pati_is.yml
+    with: { makine: macos-15-intel }
+    secrets: inherit
+  d8:
+    needs: d7
+    if: ${{ always() && !cancelled() && needs.d7.result == 'failure' && needs.d7.outputs.basladi != 'evet' }}
+    uses: ./.github/workflows/pati_is.yml
+    with: { makine: macos-26 }
+    secrets: inherit
