@@ -106,9 +106,15 @@ def hazirla(o):
     if b: call('PATCH',f"/v1/appStoreVersions/{v['id']}/relationships/build",ref('builds',b['id'])); print('  derleme baglandi',b['attributes']['version'])
     else: print('  UYARI: gecerli derleme yok')
     print('  HAZIR (incelemeye gonderilmedi)')
+def beyan(o):
+    """Yas ve icerik haklari beyani Cay Ocagi ile ayni (Serkan onayladi, 22 Ara 2026 10:56)."""
+    inf=lambda x,c:next(i for i in call('GET',f"/v1/apps/{x['id']}/appInfos")['data'] if c(i['attributes'].get('appStoreState')))
+    yb=lambda i:call('GET',f"/v1/appInfos/{i['id']}/ageRatingDeclaration")['data']
+    c=app(J['cayocagi']['paket']); a=app(o['paket']); k=yb(inf(c,lambda z:z=='READY_FOR_SALE'))['attributes']; h=yb(inf(a,lambda z:z!='READY_FOR_SALE'))
+    yaz('ageRatingDeclarations',h['id'],{x:v for x,v in k.items() if v is not None and x in h['attributes']}); yaz('apps',a['id'],{'contentRightsDeclaration':c['attributes']['contentRightsDeclaration']}); beyanlar(app(o['paket']))
 def gonder(o):
     a=app(o['paket']); v=duzenlenir(a); r=yeni('reviewSubmissions',{'platform':'IOS'},{'app':ref('apps',a['id'])})['data']['id']; yeni('reviewSubmissionItems',{},{'reviewSubmission':ref('reviewSubmissions',r),'appStoreVersion':ref('appStoreVersions',v['id'])}); yaz('reviewSubmissions',r,{'submitted':True}); print('  INCELEMEYE GONDERILDI')
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'hazirla':hazirla,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'hazirla':hazirla,'beyan':beyan,'gonder':gonder}[I['islem']](o)
