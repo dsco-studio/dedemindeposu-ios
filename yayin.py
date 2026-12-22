@@ -111,7 +111,7 @@ def beyan(o):
     inf=lambda x,c:next(i for i in call('GET',f"/v1/apps/{x['id']}/appInfos")['data'] if c(i['attributes'].get('appStoreState')))
     yb=lambda i:call('GET',f"/v1/appInfos/{i['id']}/ageRatingDeclaration")['data']
     c=app(J['cayocagi']['paket']); a=app(o['paket']); k=yb(inf(c,lambda z:z=='READY_FOR_SALE'))['attributes']; h=yb(inf(a,lambda z:z!='READY_FOR_SALE'))
-    yaz('ageRatingDeclarations',h['id'],{x:v for x,v in k.items() if v is not None and x in h['attributes']}); yaz('apps',a['id'],{'contentRightsDeclaration':c['attributes']['contentRightsDeclaration']}); beyanlar(app(o['paket']))
+    yaz('ageRatingDeclarations',h['id'],{x:v for x,v in k.items() if v is not None and x in h['attributes'] and x!='ageRatingOverride'}); yaz('apps',a['id'],{'contentRightsDeclaration':c['attributes']['contentRightsDeclaration']}); beyanlar(app(o['paket']))
 def gonder(o):
     a=app(o['paket']); v=duzenlenir(a); r=yeni('reviewSubmissions',{'platform':'IOS'},{'app':ref('apps',a['id'])})['data']['id']; yeni('reviewSubmissionItems',{},{'reviewSubmission':ref('reviewSubmissions',r),'appStoreVersion':ref('appStoreVersions',v['id'])}); yaz('reviewSubmissions',r,{'submitted':True}); print('  INCELEMEYE GONDERILDI')
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
