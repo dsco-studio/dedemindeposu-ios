@@ -1,4 +1,4 @@
-"""D&S Co. App Store yayin araci. istek.json: {"oyun":"ucteuc|vizir|cayocagi|pirilhali|hepsi","islem":"durum|hazirla|gonder"}
+"""D&S Co. App Store yayin araci. istek.json: {"oyun":"ucteuc|vizir|pati|cayocagi|pirilhali|hepsi","islem":"durum|hazirla|gonder"}
 durum   : yalnizca okur.
 hazirla : metinler, kategori, ekran goruntuleri, onizleme videosu, uygulama ici urunler, inceleme iletisimi, ucretsiz fiyat, en yeni derleme. INCELEMEYE GONDERMEZ.
 gonder  : hazir surumu incelemeye yollar. Yalnizca Serkan o oyun icin acikca 'gonder' dediginde istek.json'a yazilir.
@@ -95,7 +95,7 @@ def hazirla(o):
         pid=o['paket']+'.'+u['id']
         if pid in var: continue
         x=yeni('inAppPurchases',{'name':u['tr'][0],'productId':pid,'inAppPurchaseType':u['tip']},{'app':ref('apps',a['id'])},p='/v2/')['data']['id']
-        for l in o['diller']: n=u['tr'] if l=='tr' else u['en']; yeni('inAppPurchaseLocalizations',{'locale':l,'name':n[0],'description':n[1]},{'inAppPurchaseV2':ref('inAppPurchases',x)},sert=False)
+        for l in o['diller']: n=u.get(o['diller'][l]['kisa'],u['en']); yeni('inAppPurchaseLocalizations',{'locale':l,'name':n[0],'description':n[1]},{'inAppPurchaseV2':ref('inAppPurchases',x)},sert=False)
         pp=next(y for y in call('GET',f'/v2/inAppPurchases/{x}/pricePoints',params={'filter[territory]':'USA','limit':2000})['data'] if y['attributes']['customerPrice']==u['usd'])
         call('POST','/v1/inAppPurchasePriceSchedules',{'data':{'type':'inAppPurchasePriceSchedules','relationships':{'inAppPurchase':ref('inAppPurchases',x),'baseTerritory':ref('territories','USA'),'manualPrices':{'data':[{'type':'inAppPurchasePrices','id':'${p}'}]}}},'included':[{'type':'inAppPurchasePrices','id':'${p}','attributes':{'startDate':None},'relationships':{'inAppPurchaseV2':ref('inAppPurchases',x),'inAppPurchasePricePoint':ref('inAppPurchasePricePoints',pp['id'])}}]},sert=False); print('  urun acildi',pid,u['usd'])
     for x in call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':50})['data']:

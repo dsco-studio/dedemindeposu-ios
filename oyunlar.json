@@ -196,5 +196,234 @@
  },
  "cayocagi": {
   "paket": "com.dsco.cayocagi"
+ },
+ "pati": {
+  "paket": "com.dsco.pativapuru",
+  "surum": "1.0.0",
+  "kategori": [
+   "GAMES_PUZZLE",
+   "GAMES_CASUAL"
+  ],
+  "site": "https://dsco-studio.github.io/pativapuru/",
+  "diller": {
+   "tr": {
+    "bolum": "Türkçe",
+    "kisa": "tr",
+    "video": "tr",
+    "gizlilik": "gizlilik.html",
+    "destek": "destek.html"
+   },
+   "en-US": {
+    "bolum": "English",
+    "kisa": "en",
+    "video": "en",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   },
+   "de-DE": {
+    "bolum": "Deutsch",
+    "kisa": "de",
+    "video": "en",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   },
+   "es-ES": {
+    "bolum": "Español",
+    "kisa": "es",
+    "video": "en",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   },
+   "fr-FR": {
+    "bolum": "Français",
+    "kisa": "fr",
+    "video": "en",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   },
+   "pt-BR": {
+    "bolum": "Português",
+    "kisa": "pt",
+    "video": "en",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   },
+   "it": {
+    "bolum": "Italiano",
+    "kisa": "it",
+    "video": "en",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   }
+  },
+  "not": "1. Purpose and audience: Cat Ferry (Pati Vapuru) is a relaxing single-player color puzzle for a general audience. Colorful cats wait on piers in the Bosphorus and ferries wait in line. The player taps a ferry, it sails past the piers and picks up cats of its own color from the front of each queue. A full ferry sails away, a ferry with empty seats waits at a mooring. A level is won when every cat has crossed and lost when a ferry has no free mooring to return to.\n\n2. Setup and access: no account, login or setup is required. Launch the app and tap the large red 'Oyna' (Play) button on the home screen. Short hints explain the rules in the first levels. The language (Turkish, English, German, Spanish, French, Portuguese, Italian) can be changed in Settings.\n\n3. Where to find things: the shop is the fish stall button at the bottom left of the home screen. Restore purchases and the privacy policy are in Settings (the gear button at the top left).\n\n4. External services: Google AdMob (Google Mobile Ads SDK) for optional rewarded ads and interstitial ads (interstitials only after level 10, at most one every 3 levels and never more than one in 2 minutes), Google UMP for ad consent, and Apple StoreKit through Unity IAP for in-app purchases. The app asks for App Tracking Transparency permission at first launch, before any ad is requested. Progress is stored only on the device. There is no login, server of our own, other payment processor or AI service.\n\n5. Regional differences: the app works the same way in every region. The only difference is the ad consent form shown in the EEA, UK and Switzerland as required by law.\n\n6. Regulated industry / third-party material: not a regulated industry. The artwork, music and texts were made for this game by the developer (D&S Co.). The only third-party content is the ads served by Google AdMob.\n\n7. In-app purchases (all optional, the whole game can be played for free):\n- com.dsco.pativapuru.noads (non-consumable): removes interstitial ads. Optional rewarded ads stay available.\n- com.dsco.pativapuru.master (non-consumable): removes interstitial ads and gives 3,000 fish and 3 of each helper once.\n- com.dsco.pativapuru.balik_small / balik_medium / balik_large (consumable): 1,000 / 3,500 / 10,000 fish (in-game currency), used for helpers and for decorating Cat Cove.",
+  "urunler": [
+   {
+    "id": "noads",
+    "tip": "NON_CONSUMABLE",
+    "usd": "2.99",
+    "tr": [
+     "Reklamları kaldır",
+     "Bölüm arası reklamlar çıkmaz"
+    ],
+    "en": [
+     "Remove Ads",
+     "No ads between levels"
+    ],
+    "de": [
+     "Werbung entfernen",
+     "Keine Werbung zwischen Leveln"
+    ],
+    "es": [
+     "Quitar anuncios",
+     "Sin anuncios entre niveles"
+    ],
+    "fr": [
+     "Sans pubs",
+     "Aucune pub entre les niveaux"
+    ],
+    "pt": [
+     "Remover anúncios",
+     "Sem anúncios entre níveis"
+    ],
+    "it": [
+     "Rimuovi annunci",
+     "Niente annunci tra i livelli"
+    ]
+   },
+   {
+    "id": "master",
+    "tip": "NON_CONSUMABLE",
+    "usd": "4.99",
+    "tr": [
+     "Kaptan Paketi",
+     "Reklamsız, balık ve yardımcılar"
+    ],
+    "en": [
+     "Captain's Pack",
+     "No ads, fish and helpers"
+    ],
+    "de": [
+     "Kapitänspaket",
+     "Werbefrei, Fische und Helfer"
+    ],
+    "es": [
+     "Pack del capitán",
+     "Sin anuncios, peces y ayudas"
+    ],
+    "fr": [
+     "Pack du capitaine",
+     "Sans pubs, poissons et aides"
+    ],
+    "pt": [
+     "Pacote do capitão",
+     "Sem anúncios, peixes e ajudas"
+    ],
+    "it": [
+     "Pacchetto capitano",
+     "Senza annunci, pesci e aiuti"
+    ]
+   },
+   {
+    "id": "balik_small",
+    "tip": "CONSUMABLE",
+    "usd": "0.99",
+    "tr": [
+     "Bir kova balık",
+     "1000 balık"
+    ],
+    "en": [
+     "Bucket of Fish",
+     "1000 fish"
+    ],
+    "de": [
+     "Ein Eimer Fische",
+     "1000 Fische"
+    ],
+    "es": [
+     "Cubo de peces",
+     "1000 peces"
+    ],
+    "fr": [
+     "Seau de poissons",
+     "1000 poissons"
+    ],
+    "pt": [
+     "Balde de peixes",
+     "1000 peixes"
+    ],
+    "it": [
+     "Secchio di pesci",
+     "1000 pesci"
+    ]
+   },
+   {
+    "id": "balik_medium",
+    "tip": "CONSUMABLE",
+    "usd": "2.99",
+    "tr": [
+     "Bir kasa balık",
+     "3500 balık"
+    ],
+    "en": [
+     "Crate of Fish",
+     "3500 fish"
+    ],
+    "de": [
+     "Eine Kiste Fische",
+     "3500 Fische"
+    ],
+    "es": [
+     "Caja de peces",
+     "3500 peces"
+    ],
+    "fr": [
+     "Caisse de poissons",
+     "3500 poissons"
+    ],
+    "pt": [
+     "Caixa de peixes",
+     "3500 peixes"
+    ],
+    "it": [
+     "Cassa di pesci",
+     "3500 pesci"
+    ]
+   },
+   {
+    "id": "balik_large",
+    "tip": "CONSUMABLE",
+    "usd": "6.99",
+    "tr": [
+     "Bir tekne balık",
+     "10000 balık"
+    ],
+    "en": [
+     "Boatload of Fish",
+     "10000 fish"
+    ],
+    "de": [
+     "Ein Boot voller Fische",
+     "10000 Fische"
+    ],
+    "es": [
+     "Barco lleno de peces",
+     "10000 peces"
+    ],
+    "fr": [
+     "Bateau de poissons",
+     "10000 poissons"
+    ],
+    "pt": [
+     "Barco cheio de peixes",
+     "10000 peixes"
+    ],
+    "it": [
+     "Barca piena di pesci",
+     "10000 pesci"
+    ]
+   }
+  ],
+  "enaz_derleme": 1
  }
 }
