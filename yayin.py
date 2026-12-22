@@ -120,6 +120,12 @@ def kimlik(o):
     if b: print('  kimlik zaten kayitli')
     else: b=yeni('bundleIds',{'identifier':o['paket'],'name':o['paketAd'],'platform':'IOS'})['data']; print('  kimlik kaydedildi',b['id'])
     if not any(x['attributes']['capabilityType']=='PUSH_NOTIFICATIONS' for x in call('GET',f"/v1/bundleIds/{b['id']}/bundleIdCapabilities")['data']): yeni('bundleIdCapabilities',{'capabilityType':'PUSH_NOTIFICATIONS'},{'bundleId':ref('bundleIds',b['id'])},sert=False); print('  bildirim yetenegi eklendi')
+def icloud(o):
+    """Paket kimliginde iCloud (anahtar-deger yedegi) yetenegini acar (varsa dokunmaz)."""
+    b=next(x for x in call('GET','/v1/bundleIds',params={'filter[identifier]':o['paket']})['data'] if x['attributes']['identifier']==o['paket'])
+    y=[x['attributes']['capabilityType'] for x in call('GET',f"/v1/bundleIds/{b['id']}/bundleIdCapabilities")['data']]; print('  yetenekler',y)
+    if 'ICLOUD' in y: print('  iCloud zaten acik'); return
+    yeni('bundleIdCapabilities',{'capabilityType':'ICLOUD','settings':[{'key':'ICLOUD_VERSION','options':[{'key':'XCODE_6','enabled':True}]}]},{'bundleId':ref('bundleIds',b['id'])}); print('  iCloud acildi')
 def geri(o):
     """Bekleyen gonderimi incelemeden geri ceker."""
     a=app(o['paket'])
@@ -140,4 +146,4 @@ def gonder(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'kimlik':kimlik,'hazirla':hazirla,'beyan':beyan,'geri':geri,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'hazirla':hazirla,'beyan':beyan,'geri':geri,'gonder':gonder}[I['islem']](o)
