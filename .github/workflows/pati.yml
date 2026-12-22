@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   ios:
-    runs-on: macos-15   # macos-15-intel kuyrugu 22 Ara 2026 aksami iki kez "not acquired" verdi; arsiv imzasiz, imza export adiminda
+    runs-on: macos-15-intel   # 22 Ara 2026: arm64 kapasite sikintisi (GitHub uyarisi); gerekirse macos-15
     timeout-minutes: 90
     env:
       TEAM_ID: CCC3VNUUXP
