@@ -64,11 +64,11 @@
     "usd": "0.99",
     "tr": [
      "Bir kese Akçe",
-     "Oyun içi para"
+     "1500 Akçe"
     ],
     "en": [
      "Purse of Coins",
-     "In-game currency"
+     "1500 coins"
     ]
    },
    {
@@ -77,11 +77,11 @@
     "usd": "2.99",
     "tr": [
      "Bir sandık Akçe",
-     "Oyun içi para"
+     "5000 Akçe"
     ],
     "en": [
      "Chest of Coins",
-     "In-game currency"
+     "5000 coins"
     ]
    },
    {
@@ -90,11 +90,11 @@
     "usd": "6.99",
     "tr": [
      "Bir hazine Akçe",
-     "Oyun içi para"
+     "15000 Akçe"
     ],
     "en": [
      "Treasure of Coins",
-     "In-game currency"
+     "15000 coins"
     ]
    }
   ]

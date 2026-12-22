@@ -21,7 +21,7 @@ def yukle(t,dosya,rel,a=None):
     for o in x['attributes']['uploadOperations']: requests.request(o['method'],o['url'],headers={h['name']:h['value'] for h in o.get('requestHeaders',[])},data=d[o['offset']:o['offset']+o['length']]).raise_for_status()
     yaz(t,x['id'],{'uploaded':True,'sourceFileChecksum':hashlib.md5(d).hexdigest()})
 def app(bid): return next((x for x in call('GET','/v1/apps',params={'filter[bundleId]':bid})['data'] if x['attributes']['bundleId']==bid),None)
-BAS={'ad':r'Ad \(|Name \(','alt':r'(App Store alt başlığı|Alt başlık|Subtitle|Untertitel)','tan':r'(App Store tanıtım metni|Tanıtım metni|Promotional text|Werbetext)','ank':r'(Anahtar kelimeler|Keywords)','ack':r'(Açıklama|Description|Beschreibung)'}
+BAS={'ad':r'(?:Ad|Name) \(','alt':r'(App Store alt başlığı|Alt başlık|Subtitle|Untertitel)','tan':r'(App Store tanıtım metni|Tanıtım metni|Promotional text|Werbetext)','ank':r'(Anahtar kelimeler|Keywords)','ack':r'(?:Açıklama|Description|Beschreibung)'}
 def metin(yol,kod):
     """metinler.md: her dil bolumunden ad / alt baslik / tanitim / anahtar / aciklama"""
     b=re.split(r'\n## ',open(yol).read()); s=next(x for x in b if x.startswith(kod)); r={}
@@ -36,13 +36,26 @@ def durum(o):
     print('  uygulama',a['id'],a['attributes']['name'])
     for v in call('GET',f"/v1/apps/{a['id']}/appStoreVersions",params={'limit':3})['data']: print('  surum',v['attributes']['versionString'],v['attributes']['appStoreState'])
     for b in call('GET','/v1/builds',params={'filter[app]':a['id'],'sort':'-uploadedDate','limit':2})['data']: print('  derleme',b['attributes']['version'],b['attributes']['processingState'],b['attributes']['uploadedDate'])
-    u=call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':20},sert=False)
+    beyanlar(a); u=call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':20},sert=False)
     for p in (u or {}).get('data',[]): print('  urun',p['attributes']['productId'],p['attributes']['state'])
     return a
 def duzenlenir(a):
     v=next((x for x in call('GET',f"/v1/apps/{a['id']}/appStoreVersions",params={'limit':5})['data'] if x['attributes']['appStoreState'] in ('PREPARE_FOR_SUBMISSION','DEVELOPER_REJECTED','REJECTED','METADATA_REJECTED')),None)
     if not v: print('  duzenlenebilir surum yok'); sys.exit(1)
     return v
+def ulkeler():
+    """Cay Ocagi'nda acik olan ulkeler (AB/Birlesik Krallik ve Cin kapali: kullanici karari); yeni oyunlar ayni listeyi kullanir."""
+    c=app(J['cayocagi']['paket']); v=call('GET',f"/v1/apps/{c['id']}/appAvailabilityV2")['data']['id']; u=f'/v2/appAvailabilities/{v}/territoryAvailabilities?include=territory&limit=200'; r={}
+    while u:
+        d=call('GET',u)
+        for x in d['data']: r[x['relationships']['territory']['data']['id']]=x['attributes']['available']
+        u=d.get('links',{}).get('next')
+    return r
+def beyanlar(a):
+    print('  icerik haklari',a['attributes'].get('contentRightsDeclaration'))
+    for i in call('GET',f"/v1/apps/{a['id']}/appInfos")['data']:
+        y=(call('GET',f"/v1/appInfos/{i['id']}/ageRatingDeclaration",sert=False) or {}).get('data')
+        if y: print('  yas beyani',i['attributes'].get('appStoreState'),{k:v for k,v in y['attributes'].items() if v not in (None,False,'NONE')},'bos:',[k for k,v in y['attributes'].items() if v is None])
 def hazirla(o):
     a=durum(o)
     if not a: sys.exit(1)
@@ -55,7 +68,7 @@ def hazirla(o):
         yaz('appInfoLocalizations',il[l],q) if l in il else yeni('appInfoLocalizations',dict(q,locale=l),{'appInfo':ref('appInfos',inf['id'])})
         if l in vl: yaz('appStoreVersionLocalizations',vl[l],w)
         else: vl[l]=yeni('appStoreVersionLocalizations',dict(w,locale=l),{'appStoreVersion':ref('appStoreVersions',v['id'])})['data']['id']
-        for tur,kume,oge,alan,tip,dosyalar in (('gorsel','appScreenshotSets','appScreenshots','screenshotDisplayType','APP_IPHONE_67',sorted(glob.glob(f"{k}/magaza/out/ios69_{d['kisa']}_*.png"))),('video','appPreviewSets','appPreviews','previewType','IPHONE_67',glob.glob(f"{k}/magaza/video/{o['ad']}_{d['video']}_appstore.mp4"))):
+        for tur,kume,oge,alan,tip,dosyalar in (('gorsel','appScreenshotSets','appScreenshots','screenshotDisplayType','APP_IPHONE_67',sorted(glob.glob(f"{k}/magaza/out/ios69_{d['kisa']}_*.jpg"))),('video','appPreviewSets','appPreviews','previewType','IPHONE_67',glob.glob(f"{k}/magaza/video/{o['ad']}_{d['video']}_appstore.mp4"))):
             if not dosyalar: print('  UYARI dosya yok',l,tur); continue
             m={x['attributes'][alan]:x['id'] for x in call('GET',f'/v1/appStoreVersionLocalizations/{vl[l]}/{kume}')['data']}; st=m.get(tip) or yeni(kume,{alan:tip},{'appStoreVersionLocalization':ref('appStoreVersionLocalizations',vl[l])})['data']['id']; var=call('GET',f'/v1/{kume}/{st}/{oge}')['data']
             if len(var)==len(dosyalar) and all(x['attributes']['fileSize']==os.path.getsize(f) for x,f in zip(var,dosyalar)): print('  ayni',l,tur); continue
@@ -70,6 +83,10 @@ def hazirla(o):
     if not (call('GET',f"/v1/apps/{a['id']}/appPriceSchedule",sert=False) or {}).get('data'):
         pp=next(x for x in call('GET',f"/v1/apps/{a['id']}/appPricePoints",params={'filter[territory]':'USA','limit':200})['data'] if float(x['attributes']['customerPrice'])==0)
         call('POST','/v1/appPriceSchedules',{'data':{'type':'appPriceSchedules','relationships':{'app':ref('apps',a['id']),'baseTerritory':ref('territories','USA'),'manualPrices':{'data':[{'type':'appPrices','id':'${p}'}]}}},'included':[{'type':'appPrices','id':'${p}','attributes':{'startDate':None},'relationships':{'appPricePoint':ref('appPricePoints',pp['id'])}}]},sert=False); print('  fiyat: ucretsiz')
+    U=ulkeler(); acik=[k for k,x in U.items() if x]
+    if not (call('GET',f"/v1/apps/{a['id']}/appAvailabilityV2",sert=False) or {}).get('data'):
+        call('POST','/v2/appAvailabilities',{'data':{'type':'appAvailabilities','attributes':{'availableInNewTerritories':False},'relationships':{'app':ref('apps',a['id']),'territoryAvailabilities':{'data':[{'type':'territoryAvailabilities','id':'${%s}'%k} for k in U]}}},'included':[{'type':'territoryAvailabilities','id':'${%s}'%k,'attributes':{'available':x},'relationships':{'territory':ref('territories',k)}} for k,x in U.items()]},sert=False)
+    print('  ulke',len(acik),'acik /',len(U))
     var={x['attributes']['productId'] for x in call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':50})['data']}
     for u in o['urunler']:
         pid=o['paket']+'.'+u['id']
@@ -78,6 +95,12 @@ def hazirla(o):
         for l in o['diller']: n=u['tr'] if l=='tr' else u['en']; yeni('inAppPurchaseLocalizations',{'locale':l,'name':n[0],'description':n[1]},{'inAppPurchaseV2':ref('inAppPurchases',x)},sert=False)
         pp=next(y for y in call('GET',f'/v2/inAppPurchases/{x}/pricePoints',params={'filter[territory]':'USA','limit':2000})['data'] if y['attributes']['customerPrice']==u['usd'])
         call('POST','/v1/inAppPurchasePriceSchedules',{'data':{'type':'inAppPurchasePriceSchedules','relationships':{'inAppPurchase':ref('inAppPurchases',x),'baseTerritory':ref('territories','USA'),'manualPrices':{'data':[{'type':'inAppPurchasePrices','id':'${p}'}]}}},'included':[{'type':'inAppPurchasePrices','id':'${p}','attributes':{'startDate':None},'relationships':{'inAppPurchaseV2':ref('inAppPurchases',x),'inAppPurchasePricePoint':ref('inAppPurchasePricePoints',pp['id'])}}]},sert=False); print('  urun acildi',pid,u['usd'])
+    for x in call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':50})['data']:
+        i=x['id']
+        if not (call('GET',f'/v2/inAppPurchases/{i}/inAppPurchaseAvailability',sert=False) or {}).get('data'): call('POST','/v1/inAppPurchaseAvailabilities',{'data':{'type':'inAppPurchaseAvailabilities','attributes':{'availableInNewTerritories':False},'relationships':{'inAppPurchase':ref('inAppPurchases',i),'availableTerritories':{'data':[{'type':'territories','id':k} for k in acik]}}}},sert=False)
+        if not (call('GET',f'/v2/inAppPurchases/{i}/appStoreReviewScreenshot',sert=False) or {}).get('data'): yukle('inAppPurchaseAppStoreReviewScreenshots',k+'/magaza/out/iap.jpg',{'inAppPurchaseV2':ref('inAppPurchases',i)})
+        yaz2=call('PATCH',f'/v2/inAppPurchases/{i}',{'data':{'type':'inAppPurchases','id':i,'attributes':{'reviewNote':'Prices on the screenshot come from the editor test store; real prices are loaded from the App Store.'}}},sert=False)
+    for x in call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':50})['data']: print('  urun',x['attributes']['productId'],x['attributes']['state'])
     b=next((x for x in call('GET','/v1/builds',params={'filter[app]':a['id'],'sort':'-uploadedDate','limit':10})['data'] if x['attributes']['processingState']=='VALID'),None)
     if b: call('PATCH',f"/v1/appStoreVersions/{v['id']}/relationships/build",ref('builds',b['id'])); print('  derleme baglandi',b['attributes']['version'])
     else: print('  UYARI: gecerli derleme yok')
