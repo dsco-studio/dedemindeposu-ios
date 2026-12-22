@@ -1,4 +1,4 @@
-# Vızır — iOS: Xcode projesini derle, ad-hoc imzala, kayıtlı iPhone'a kurulabilir IPA yayınla (TestFlight YOK).
+# Vızır — iOS: Xcode projesini derle, ad-hoc imzala, kayıtlı iPhone'a kurulabilir IPA yayınla ve App Store Connect'e yükle.
 # Bu iş akışı yalnızca `vizir` dalında durur; Pırıl Halı'nın main dalına dokunmaz. Aynı ASC anahtarlarını kullanır.
 # Xcode projesi Unity'den (Windows) çıkarılıp xcode/NN_ad.tgz.part-NN olarak (90 MB parçalar) bu depoya konur.
 # Gerekli GitHub secrets (Settings > Secrets and variables > Actions):
@@ -162,3 +162,16 @@ jobs:
           path: ${{ runner.temp }}/adhoc/*.ipa
           if-no-files-found: warn
           retention-days: 14
+
+      - name: App Store Connect'e yükle (incelemeye GÖNDERMEZ; TestFlight + sürüme bağlanabilir derleme)
+        run: |
+          sed -e 's/release-testing/app-store-connect/' -e 's/<string>export</<string>upload</' -e '/thinning/d' -e '/compileBitcode/d' "$RUNNER_TEMP/AdHoc.plist" > "$RUNNER_TEMP/ExportOptions.plist"
+          cat "$RUNNER_TEMP/ExportOptions.plist"; plutil -lint "$RUNNER_TEMP/ExportOptions.plist"
+          xcodebuild -exportArchive \
+            -archivePath "$RUNNER_TEMP/Vizir.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" \
+            -exportPath "$RUNNER_TEMP/out" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_$KEY_ID.p8" \
+            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID"
+          echo "Yüklendi: build $BN"
