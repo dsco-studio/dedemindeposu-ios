@@ -426,5 +426,11 @@
   ],
   "enaz_derleme": 1,
   "paketAd": "PatiVapuru"
+ },
+ "pirilhali": {
+  "paket": "com.dsco.dedemindeposu"
+ },
+ "lokum": {
+  "paket": "com.dsco.lokumustasi"
  }
 }
