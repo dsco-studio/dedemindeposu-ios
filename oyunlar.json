@@ -329,31 +329,31 @@
     "tip": "CONSUMABLE",
     "usd": "0.99",
     "tr": [
-     "Bir kova balık",
+     "Bir avuç balık",
      "1000 balık"
     ],
     "en": [
-     "Bucket of Fish",
+     "A Few Fish",
      "1000 fish"
     ],
     "de": [
-     "Ein Eimer Fische",
+     "Ein paar Fische",
      "1000 Fische"
     ],
     "es": [
-     "Cubo de peces",
+     "Un puñado de peces",
      "1000 peces"
     ],
     "fr": [
-     "Seau de poissons",
+     "Quelques poissons",
      "1000 poissons"
     ],
     "pt": [
-     "Balde de peixes",
+     "Alguns peixes",
      "1000 peixes"
     ],
     "it": [
-     "Secchio di pesci",
+     "Una manciata di pesci",
      "1000 pesci"
     ]
    },
@@ -362,31 +362,31 @@
     "tip": "CONSUMABLE",
     "usd": "2.99",
     "tr": [
-     "Bir kasa balık",
+     "Bir kova balık",
      "3500 balık"
     ],
     "en": [
-     "Crate of Fish",
+     "Bucket of Fish",
      "3500 fish"
     ],
     "de": [
-     "Eine Kiste Fische",
+     "Ein Eimer Fische",
      "3500 Fische"
     ],
     "es": [
-     "Caja de peces",
+     "Cubo de peces",
      "3500 peces"
     ],
     "fr": [
-     "Caisse de poissons",
+     "Seau de poissons",
      "3500 poissons"
     ],
     "pt": [
-     "Caixa de peixes",
+     "Balde de peixes",
      "3500 peixes"
     ],
     "it": [
-     "Cassa di pesci",
+     "Secchio di pesci",
      "3500 pesci"
     ]
    },
@@ -395,31 +395,31 @@
     "tip": "CONSUMABLE",
     "usd": "6.99",
     "tr": [
-     "Bir tekne balık",
+     "Bir kasa balık",
      "10000 balık"
     ],
     "en": [
-     "Boatload of Fish",
+     "Crate of Fish",
      "10000 fish"
     ],
     "de": [
-     "Ein Boot voller Fische",
+     "Eine Kiste Fische",
      "10000 Fische"
     ],
     "es": [
-     "Barco lleno de peces",
+     "Caja de peces",
      "10000 peces"
     ],
     "fr": [
-     "Bateau de poissons",
+     "Caisse de poissons",
      "10000 poissons"
     ],
     "pt": [
-     "Barco cheio de peixes",
+     "Caixa de peixes",
      "10000 peixes"
     ],
     "it": [
-     "Barca piena di pesci",
+     "Cassa di pesci",
      "10000 pesci"
     ]
    }
