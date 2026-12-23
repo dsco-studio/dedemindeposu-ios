@@ -139,6 +139,28 @@ def oku(o):
             for z in call('GET',f"/v1/appStoreVersionLocalizations/{x['id']}/appScreenshotSets",params={'include':'appScreenshots'})['data']: print('   GORSEL',z['attributes']['screenshotDisplayType'],len(z['relationships']['appScreenshots'].get('data',[])))
             for z in call('GET',f"/v1/appStoreVersionLocalizations/{x['id']}/appPreviewSets",params={'include':'appPreviews'})['data']: print('   VIDEO',z['attributes']['previewType'],len(z['relationships']['appPreviews'].get('data',[])))
         break
+def fiyat(o):
+    """istek: "fiyatlar":{"<urun kimligi>":{"TUR":"99.99"}} -> yalniz o ulkede elle fiyat; ana ulke (USA) fiyati ve digerleri ayni kalir. "fiyatlar" yoksa yalniz okur."""
+    a=app(o['paket']); F=I.get('fiyatlar') or {}
+    for x in call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':50})['data']:
+        i=x['id']; pid=x['attributes']['productId']; sc=call('GET',f'/v2/inAppPurchases/{i}/iapPriceSchedule',params={'include':'baseTerritory'},sert=False)
+        if not sc: continue
+        el=[]
+        for tur in ('manualPrices','automaticPrices'):
+            d=call('GET',f"/v1/inAppPurchasePriceSchedules/{sc['data']['id']}/{tur}",params={'include':'inAppPurchasePricePoint,territory','limit':200,**({'filter[territory]':'TUR,USA'} if tur=='automaticPrices' else {})},sert=False) or {'data':[]}
+            pp={y['id']:y for y in d.get('included',[]) if y['type']=='inAppPurchasePricePoints'}
+            for y in d['data']:
+                t=y['relationships']['territory']['data']['id']; z=pp.get(y['relationships']['inAppPurchasePricePoint']['data']['id']); el.append((tur[:3],t,z and z['attributes']['customerPrice'],y['attributes'].get('startDate'),y['attributes'].get('endDate'),z and z['id']))
+        print('  ',pid,[e[:5] for e in el if e[1] in ('TUR','USA') or e[0]=='man'])
+        if pid not in F: continue
+        man={e[1]:e[5] for e in el if e[0]=='man' and e[4] is None}
+        for ulke,tl in F[pid].items():
+            y=next((y for y in call('GET',f'/v2/inAppPurchases/{i}/pricePoints',params={'filter[territory]':ulke,'limit':2000})['data'] if float(y['attributes']['customerPrice'])==float(tl)),None)
+            if not y: print('   BU FIYAT NOKTASI YOK',ulke,tl); continue
+            man[ulke]=y['id']
+        if 'USA' not in man: print('   ana ulke fiyati okunamadi, dokunulmadi'); continue
+        inc=[{'type':'inAppPurchasePrices','id':'${p%d}'%n,'attributes':{'startDate':None},'relationships':{'inAppPurchasePricePoint':ref('inAppPurchasePricePoints',v),'inAppPurchaseV2':ref('inAppPurchases',i)}} for n,v in enumerate(man.values())]
+        call('POST','/v1/inAppPurchasePriceSchedules',{'data':{'type':'inAppPurchasePriceSchedules','relationships':{'inAppPurchase':ref('inAppPurchases',i),'baseTerritory':ref('territories','USA'),'manualPrices':{'data':[{'type':'inAppPurchasePrices','id':q['id']} for q in inc]}}},'included':inc}); print('   yazildi',pid,F[pid])
 def geri(o):
     """Bekleyen gonderimi incelemeden geri ceker."""
     a=app(o['paket'])
@@ -159,4 +181,4 @@ def gonder(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'oku':oku,'hazirla':hazirla,'beyan':beyan,'geri':geri,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'oku':oku,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'gonder':gonder}[I['islem']](o)

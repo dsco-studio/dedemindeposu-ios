@@ -95,6 +95,19 @@ def sayfa(P, I):
             print("  gorsel", d, tur, len(L))
     kaydet(P, p, e)
 
+def fiyat(P, I):
+    """{"degis":{"cay":{"com.dsco.cayocagi.noads":{"TR":"99.99"}}}}: yalniz yazilan ulkenin fiyati degisir, digerleri aynen kalir"""
+    for o, U in I["degis"].items():
+        p = PAKET[o]
+        for u, B in U.items():
+            x = P.al(p, f"/oneTimeProducts/{u}"); say = 0
+            for s_ in x["purchaseOptions"]:
+                for c in s_.get("regionalPricingAndAvailabilityConfigs", []):
+                    if c["regionCode"] in B:
+                        t, k = B[c["regionCode"]].split("."); eski = c["price"].get("units", "0") + "." + str(c["price"].get("nanos", 0) // 10**7).zfill(2)
+                        c["price"] = {"currencyCode": c["price"]["currencyCode"], "units": t, "nanos": int(k.ljust(2, "0")) * 10**7}; print("  ", o, u, c["regionCode"], eski, "->", B[c["regionCode"]]); say += 1
+            if say: P.gonder(p, f"/onetimeproducts/{u}?updateMask=purchaseOptions&regionsVersion.version={urllib.parse.quote(x['regionsVersion']['version'])}", x, "PATCH"); print("   yazildi")
+
 def urunler(P, oyunlar):
     for o in oyunlar:
         p = PAKET[o]; print("==", o)
@@ -112,3 +125,4 @@ if __name__ == "__main__":
     if I["islem"] == "yukle": yukle(P, I)
     if I["islem"] == "sayfa": sayfa(P, I)
     if I["islem"] == "urunler": urunler(P, oy)
+    if I["islem"] == "fiyat": fiyat(P, I)
