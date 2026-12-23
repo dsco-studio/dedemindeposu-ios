@@ -199,6 +199,11 @@ def guncelle(o):
     call('PATCH',f"/v1/appStoreVersions/{v['id']}/relationships/build",ref('builds',b['id'])); print('  derleme baglandi',b['attributes']['version'])
     if not (call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreVersionPhasedRelease",sert=False) or {}).get('data'): yeni('appStoreVersionPhasedReleases',{'phasedReleaseState':'INACTIVE'},{'appStoreVersion':ref('appStoreVersions',v['id'])}); print('  kademeli yayin acik (7 gun)')
     rd=(call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail",sert=False) or {}).get('data'); nt=((rd or {}).get('attributes') or {}).get('notes') or ''; print('  inceleme iletisimi','var' if rd else 'YOK','| not',len(nt),[w for w in ('iPad','iPhone only','iPhone-only','2.0','2.1') if w in nt]); print('  HAZIR (incelemeye gonderilmedi)')
+def notu(o):
+    """Inceleme notunu gosterir; istek "not_ek" varsa sonuna bir kez ekler (yalniz duzenlenen surum)."""
+    v=duzenlenir(app(o['paket'])); rd=call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail")['data']; n=rd['attributes'].get('notes') or ''; e=I.get('not_ek') or ''
+    if e and e not in n: yaz('appStoreReviewDetails',rd['id'],{'notes':(n.rstrip()+'\n\n'+e)[:4000]}); n=call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail")['data']['attributes']['notes']; print('  not eklendi')
+    print('  surum',v['attributes']['versionString'],'| not',len(n)); print(n)
 def onizdurum(o):
     """Yuklenen gorsel/video isleme durumu."""
     a=app(o['paket']); v=duzenlenir(a)
@@ -263,4 +268,4 @@ def gonder(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
