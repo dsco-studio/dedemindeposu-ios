@@ -62,15 +62,17 @@ def klon(depo, dal, yol):
     import subprocess, shutil
     shutil.rmtree(yol, ignore_errors=True); subprocess.run(["git", "clone", "-q", "--depth", "1", "-b", dal, f"https://github.com/dsco-studio/{depo}.git", yol], check=True)
 
-def yukle(P, I):
+def yukle(P, I, e=None):
     """Yeni AAB'yi kapali test izine koyar (URETIME DOKUNMAZ). {"oyun","notlar":{dil:metin},"iz":"alpha"}"""
     import glob
     o = I["oyun"]; p = PAKET[o]; iz = I.get("iz", "alpha")
     if iz not in ("alpha", "internal"): raise SystemExit("yalniz test izleri: " + iz)
     klon(*KAYNAK[o], "aab"); L = sorted(glob.glob("aab/*.aab.part-*")) or sorted(glob.glob("aab/*.aab")); ad = os.path.basename(L[0]).split(".part-")[0]; veri = b"".join(open(x, "rb").read() for x in L); print("  dosya", ad, len(veri) // 1024, "KB")
-    e = P.duzenle(p); r = http(YUK + p + f"/edits/{e}/bundles?uploadType=media", veri, dict(P.b, **{"Content-Type": "application/octet-stream"}), sure=1200); v = r["versionCode"]; print("  yuklendi, surum kodu", v)
-    P.gonder(p, f"/edits/{e}/tracks/{iz}", {"track": iz, "releases": [{"name": ad.split("-")[1], "versionCodes": [str(v)], "status": "completed", "releaseNotes": [{"language": d, "text": t[:500]} for d, t in I["notlar"].items()]}]}, "PUT")
-    kaydet(P, p, e)
+    tek = e is None; e = e or P.duzenle(p); N = I.get("notlar") or json.load(open(f"play/sayfa/{o}_not.json"))
+    r = http(YUK + p + f"/edits/{e}/bundles?uploadType=media", veri, dict(P.b, **{"Content-Type": "application/octet-stream"}), sure=1200); v = r["versionCode"]; print("  yuklendi, surum kodu", v)
+    P.gonder(p, f"/edits/{e}/tracks/{iz}", {"track": iz, "releases": [{"name": ad.split("-")[1], "versionCodes": [str(v)], "status": "completed", "releaseNotes": [{"language": d, "text": t[:500]} for d, t in N.items()]}]}, "PUT"); print("  iz", iz, ad)
+    if tek: kaydet(P, p, e)
+    return e
 
 def kaydet(P, p, e):
     try: P.gonder(p, f"/edits/{e}:commit"); print("  KAYDEDILDI (Google incelemesine kendiliginden gider)")
@@ -78,11 +80,11 @@ def kaydet(P, p, e):
         if "changesNotSentForReview" not in str(x): raise
         P.gonder(p, f"/edits/{e}:commit?changesNotSentForReview=true"); print("  KAYDEDILDI ama incelemeye elle gonderilmeli")
 
-def sayfa(P, I):
+def sayfa(P, I, e=None):
     """Magaza sayfasi: metin, video, gorseller. {"oyun","diller":{dil:{title,shortDescription,fullDescription,video,gorsel:[yol],kapak:yol}},"depo":[ad,dal]}"""
     o = I["oyun"]; p = PAKET[o]; D = I["diller"] if "diller" in I else json.load(open(I["dosya"])); D = D.get("diller", D)
     if I.get("depo"): klon(*I["depo"], "gorsel")
-    e = P.duzenle(p); eski = {l["language"]: l for l in P.al(p, f"/edits/{e}/listings").get("listings", [])}
+    tek = e is None; e = e or P.duzenle(p); eski = {l["language"]: l for l in P.al(p, f"/edits/{e}/listings").get("listings", [])}
     for d, x in D.items():
         l = {k: eski.get(d, {}).get(k, "") for k in ("title", "shortDescription", "fullDescription", "video")}; l.update({k: x[k] for k in l if k in x}); l["language"] = d
         for k, n in (("title", 30), ("shortDescription", 80), ("fullDescription", 4000)):
@@ -93,7 +95,8 @@ def sayfa(P, I):
             http(API + p + f"/edits/{e}/listings/{d}/{tur}", bas=P.b, yontem="DELETE", ham=True)
             for f in L: http(YUK + p + f"/edits/{e}/listings/{d}/{tur}?uploadType=media", open("gorsel/" + f, "rb").read(), dict(P.b, **{"Content-Type": "image/png" if f.endswith("png") else "image/jpeg"}))
             print("  gorsel", d, tur, len(L))
-    kaydet(P, p, e)
+    if tek: kaydet(P, p, e)
+    return e
 
 def fiyat(P, I):
     """{"degis":{"cay":{"com.dsco.cayocagi.noads":{"TR":"99.99"}}}}: yalniz yazilan ulkenin fiyati degisir, digerleri aynen kalir"""
@@ -124,5 +127,6 @@ if __name__ == "__main__":
     if I["islem"] == "durum": durum(P, oy)
     if I["islem"] == "yukle": yukle(P, I)
     if I["islem"] == "sayfa": sayfa(P, I)
+    if I["islem"] == "ikisi": e = P.duzenle(PAKET[I["oyun"]]); sayfa(P, I, e); yukle(P, I, e); kaydet(P, PAKET[I["oyun"]], e)
     if I["islem"] == "urunler": urunler(P, oy)
     if I["islem"] == "fiyat": fiyat(P, I)
