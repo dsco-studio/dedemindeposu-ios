@@ -451,11 +451,11 @@
  },
  "pirilhali": {
   "paket": "com.dsco.dedemindeposu",
-  "surum": "2.1.0",
-  "enaz_derleme": 24,
+  "surum": "2.1.1",
+  "enaz_derleme": 25,
   "gorsel": [
    "dedemindeposu",
-   "magaza21"
+   "magaza211"
   ],
   "kisa": {
    "tr": "tr",
