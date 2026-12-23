@@ -161,6 +161,52 @@ def fiyat(o):
         if 'USA' not in man: print('   ana ulke fiyati okunamadi, dokunulmadi'); continue
         inc=[{'type':'inAppPurchasePrices','id':'${p%d}'%n,'attributes':{'startDate':None},'relationships':{'inAppPurchasePricePoint':ref('inAppPurchasePricePoints',v),'inAppPurchaseV2':ref('inAppPurchases',i)}} for n,v in enumerate(man.values())]
         call('POST','/v1/inAppPurchasePriceSchedules',{'data':{'type':'inAppPurchasePriceSchedules','relationships':{'inAppPurchase':ref('inAppPurchases',i),'baseTerritory':ref('territories','USA'),'manualPrices':{'data':[{'type':'inAppPurchasePrices','id':q['id']} for q in inc]}}},'included':inc}); print('   yazildi',pid,F[pid])
+def guncelle(o):
+    """YAYINDAKI oyuna yeni surum hazirlar: metinler (metin/<oyun>.json), gorseller + onizleme (acik depo dali), derleme, kademeli yayin. INCELEMEYE GONDERMEZ."""
+    import subprocess
+    a=app(o['paket']); D=json.load(open(f"metin/{o['ad']}.json")); K=o['kisa']; A=o['adres']; VL=call('GET',f"/v1/apps/{a['id']}/appStoreVersions",params={'limit':5})['data']
+    v=next((x for x in VL if x['attributes']['appStoreState'] in ('PREPARE_FOR_SUBMISSION','DEVELOPER_REJECTED','REJECTED','METADATA_REJECTED')),None)
+    if v: yaz('appStoreVersions',v['id'],{'versionString':o['surum'],'releaseType':'AFTER_APPROVAL','copyright':'2026 D&S Co.'})
+    elif any(x['attributes']['appStoreState'] in ('WAITING_FOR_REVIEW','IN_REVIEW','PENDING_DEVELOPER_RELEASE') for x in VL): print('  incelemede bekleyen surum var, dokunulmadi'); sys.exit(1)
+    else: v=yeni('appStoreVersions',{'platform':'IOS','versionString':o['surum'],'releaseType':'AFTER_APPROVAL','copyright':'2026 D&S Co.'},{'app':ref('apps',a['id'])})['data']; print('  surum acildi',o['surum'])
+    inf=next(x for x in call('GET',f"/v1/apps/{a['id']}/appInfos")['data'] if x['attributes'].get('appStoreState')!='READY_FOR_SALE')
+    il={x['attributes']['locale']:x['id'] for x in call('GET',f"/v1/appInfos/{inf['id']}/appInfoLocalizations")['data']}
+    for l,t in D.items():
+        tr='_tr' if l=='tr' else ''; q={'name':t['ad'],'subtitle':t['alt'],'privacyPolicyUrl':A.get('gizlilik'+tr) or A['gizlilik']}
+        yaz('appInfoLocalizations',il[l],q) if l in il else yeni('appInfoLocalizations',dict(q,locale=l),{'appInfo':ref('appInfos',inf['id'])}); print('  ad',l,t['ad'],'|',t['alt'])
+    vl={x['attributes']['locale']:x['id'] for x in call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")['data']}
+    for l,t in D.items():
+        tr='_tr' if l=='tr' else ''; w={'description':t['ack'],'keywords':t['ank'],'promotionalText':t['tan'],'whatsNew':t['yeni'],'supportUrl':A.get('destek'+tr) or A['destek'],'marketingUrl':A['site']}
+        if l in vl: yaz('appStoreVersionLocalizations',vl[l],w)
+        else: vl[l]=yeni('appStoreVersionLocalizations',dict(w,locale=l),{'appStoreVersion':ref('appStoreVersions',v['id'])})['data']['id']
+    print('  metinler yazildi',len(D)); subprocess.run(['git','clone','-q','--depth','1','-b',o['gorsel'][1],f"https://github.com/dsco-studio/{o['gorsel'][0]}.git",'gorsel'],check=True)
+    for l in D:
+        k=K[l]; S_={x['attributes']['screenshotDisplayType']:x['id'] for x in call('GET',f'/v1/appStoreVersionLocalizations/{vl[l]}/appScreenshotSets')['data']}; P_={x['attributes']['previewType']:x['id'] for x in call('GET',f'/v1/appStoreVersionLocalizations/{vl[l]}/appPreviewSets')['data']}
+        for kume,oge,alan,tip,dosyalar,m in (('appScreenshotSets','appScreenshots','screenshotDisplayType','APP_IPHONE_67',sorted(glob.glob(f'gorsel/ios69_{k}_*.jpg')),S_),('appScreenshotSets','appScreenshots','screenshotDisplayType','APP_IPAD_PRO_3GEN_129',sorted(glob.glob(f'gorsel/ipad_{k}_*.jpg')),S_),('appPreviewSets','appPreviews','previewType','IPHONE_67',glob.glob(f"gorsel/onizleme_{'tr' if k=='tr' else 'en'}.mp4"),P_)):
+            if not dosyalar: continue
+            st=m.get(tip) or yeni(kume,{alan:tip},{'appStoreVersionLocalization':ref('appStoreVersionLocalizations',vl[l])})['data']['id']; var=call('GET',f'/v1/{kume}/{st}/{oge}')['data']
+            if len(var)==len(dosyalar) and all(x['attributes']['fileSize']==os.path.getsize(f) for x,f in zip(var,dosyalar)): print('  ayni',l,tip); continue
+            for x in var: call('DELETE',f"/v1/{oge}/{x['id']}")
+            for f in dosyalar: yukle(oge,f,{kume[:-1]:ref(kume,st)},{'mimeType':'video/mp4','previewFrameTimeCode':'00:00:04:00'} if oge=='appPreviews' else None)
+            print('  yuklendi',l,tip,len(dosyalar))
+        # eski boy (6.1) kumeleri kaldir: yoksa o telefonlarda eski gorseller gorunur
+        for tip,i in S_.items():
+            if tip.startswith('APP_IPHONE') and tip!='APP_IPHONE_67': call('DELETE',f'/v1/appScreenshotSets/{i}'); print('  eski gorsel kumesi silindi',l,tip)
+        for tip,i in P_.items():
+            if tip.startswith('IPHONE') and tip!='IPHONE_67' and glob.glob('gorsel/onizleme_*.mp4'): call('DELETE',f'/v1/appPreviewSets/{i}'); print('  eski onizleme kumesi silindi',l,tip)
+    b=next((x for x in call('GET','/v1/builds',params={'filter[app]':a['id'],'sort':'-uploadedDate','limit':10})['data'] if x['attributes']['processingState']=='VALID'),None)
+    if int(b['attributes']['version'])<o['enaz_derleme']: print('  DUR: derleme eski',b['attributes']['version']); sys.exit(1)
+    call('PATCH',f"/v1/appStoreVersions/{v['id']}/relationships/build",ref('builds',b['id'])); print('  derleme baglandi',b['attributes']['version'])
+    if not (call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreVersionPhasedRelease",sert=False) or {}).get('data'): yeni('appStoreVersionPhasedReleases',{'phasedReleaseState':'INACTIVE'},{'appStoreVersion':ref('appStoreVersions',v['id'])}); print('  kademeli yayin acik (7 gun)')
+    rd=(call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail",sert=False) or {}).get('data'); print('  inceleme iletisimi','var' if rd else 'YOK'); print('  HAZIR (incelemeye gonderilmedi)')
+def onizdurum(o):
+    """Yuklenen gorsel/video isleme durumu."""
+    a=app(o['paket']); v=duzenlenir(a)
+    for x in call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")['data']:
+        r=[]
+        for y in call('GET',f"/v1/appStoreVersionLocalizations/{x['id']}/appScreenshotSets")['data']: z=call('GET',f"/v1/appScreenshotSets/{y['id']}/appScreenshots")['data']; r.append((y['attributes']['screenshotDisplayType'],[q['attributes']['assetDeliveryState']['state'][:4] for q in z]))
+        for y in call('GET',f"/v1/appStoreVersionLocalizations/{x['id']}/appPreviewSets")['data']: z=call('GET',f"/v1/appPreviewSets/{y['id']}/appPreviews")['data']; r.append((y['attributes']['previewType'],[(q['attributes'].get('assetDeliveryState') or {}).get('state') for q in z]))
+        print('  ',x['attributes']['locale'],r)
 def geri(o):
     """Bekleyen gonderimi incelemeden geri ceker."""
     a=app(o['paket'])
@@ -181,4 +227,4 @@ def gonder(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'oku':oku,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'gonder':gonder}[I['islem']](o)

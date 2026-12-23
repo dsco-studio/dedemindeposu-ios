@@ -195,7 +195,29 @@
   "enaz_derleme": 6
  },
  "cayocagi": {
-  "paket": "com.dsco.cayocagi"
+  "paket": "com.dsco.cayocagi",
+  "surum": "2.1.0",
+  "enaz_derleme": 23,
+  "gorsel": [
+   "cayocagi",
+   "magaza21"
+  ],
+  "kisa": {
+   "tr": "tr",
+   "en-US": "en",
+   "en-GB": "en",
+   "de-DE": "de",
+   "es-ES": "es",
+   "es-MX": "es",
+   "fr-FR": "fr",
+   "it": "it",
+   "pt-BR": "pt"
+  },
+  "adres": {
+   "gizlilik": "https://dsco-studio.github.io/cayocagi/privacy.html",
+   "destek": "https://dsco-studio.github.io/cayocagi/support.html",
+   "site": "https://dsco-studio.github.io"
+  }
  },
  "pati": {
   "paket": "com.dsco.pativapuru",
@@ -428,7 +450,31 @@
   "paketAd": "PatiVapuru"
  },
  "pirilhali": {
-  "paket": "com.dsco.dedemindeposu"
+  "paket": "com.dsco.dedemindeposu",
+  "surum": "2.1.0",
+  "enaz_derleme": 23,
+  "gorsel": [
+   "dedemindeposu",
+   "magaza21"
+  ],
+  "kisa": {
+   "tr": "tr",
+   "en-US": "en",
+   "en-GB": "en",
+   "de-DE": "de",
+   "es-ES": "es",
+   "es-MX": "es",
+   "fr-FR": "fr",
+   "it": "it",
+   "pt-BR": "pt"
+  },
+  "adres": {
+   "gizlilik": "https://dsco-studio.github.io/privacy.html?lang=en",
+   "gizlilik_tr": "https://dsco-studio.github.io/privacy.html?lang=tr",
+   "destek": "https://dsco-studio.github.io/dedemindeposu/?lang=en",
+   "destek_tr": "https://dsco-studio.github.io/dedemindeposu/",
+   "site": "https://dsco-studio.github.io"
+  }
  },
  "lokum": {
   "paket": "com.dsco.lokumustasi"
