@@ -196,11 +196,11 @@
  },
  "cayocagi": {
   "paket": "com.dsco.cayocagi",
-  "surum": "2.1.0",
-  "enaz_derleme": 23,
+  "surum": "2.1.1",
+  "enaz_derleme": 24,
   "gorsel": [
    "cayocagi",
-   "magaza21"
+   "magaza211"
   ],
   "kisa": {
    "tr": "tr",

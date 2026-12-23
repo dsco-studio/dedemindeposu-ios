@@ -198,7 +198,7 @@ def guncelle(o):
     if int(b['attributes']['version'])<o['enaz_derleme']: print('  DUR: derleme eski',b['attributes']['version']); sys.exit(1)
     call('PATCH',f"/v1/appStoreVersions/{v['id']}/relationships/build",ref('builds',b['id'])); print('  derleme baglandi',b['attributes']['version'])
     if not (call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreVersionPhasedRelease",sert=False) or {}).get('data'): yeni('appStoreVersionPhasedReleases',{'phasedReleaseState':'INACTIVE'},{'appStoreVersion':ref('appStoreVersions',v['id'])}); print('  kademeli yayin acik (7 gun)')
-    rd=(call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail",sert=False) or {}).get('data'); print('  inceleme iletisimi','var' if rd else 'YOK'); print('  HAZIR (incelemeye gonderilmedi)')
+    rd=(call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail",sert=False) or {}).get('data'); nt=((rd or {}).get('attributes') or {}).get('notes') or ''; print('  inceleme iletisimi','var' if rd else 'YOK','| not',len(nt),[w for w in ('iPad','iPhone only','iPhone-only','2.0','2.1') if w in nt]); print('  HAZIR (incelemeye gonderilmedi)')
 def onizdurum(o):
     """Yuklenen gorsel/video isleme durumu."""
     a=app(o['paket']); v=duzenlenir(a)
