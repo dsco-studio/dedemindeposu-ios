@@ -213,6 +213,18 @@ def geri(o):
     for x in call('GET','/v1/reviewSubmissions',params={'filter[app]':a['id'],'filter[platform]':'IOS'})['data']:
         st=x['attributes']['state']; print('  gonderim',x['id'],st)
         if st in ('WAITING_FOR_REVIEW','UNRESOLVED_ISSUES'): yaz('reviewSubmissions',x['id'],{'canceled':True}); print('  geri cekildi')
+def ulkekapat(o):
+    """istek: "ulkeler":["RUS",...], "acik":false -> yalniz bu ulkelerde satisi kapatir/acar; digerlerine dokunmaz."""
+    a=app(o['paket']); v=call('GET',f"/v1/apps/{a['id']}/appAvailabilityV2")['data']['id']; u=f'/v2/appAvailabilities/{v}/territoryAvailabilities?include=territory&limit=200'; T={}
+    while u:
+        d=call('GET',u)
+        for x in d['data']: T[x['relationships']['territory']['data']['id']]=(x['id'],x['attributes']['available'])
+        u=d.get('links',{}).get('next')
+    print('  once acik',sum(x[1] for x in T.values()),'/',len(T))
+    for k in I['ulkeler']:
+        i,ac=T[k]
+        if ac==bool(I.get('acik')): print('  ',k,'zaten','acik' if ac else 'kapali'); continue
+        q=call('PATCH',f'/v1/territoryAvailabilities/{i}',{'data':{'type':'territoryAvailabilities','id':i,'attributes':{'available':bool(I.get('acik'))}}},sert=False); print('  ',k,'->',q and q['data']['attributes']['available'])
 def urunleri_ekle(a,r):
     """Ilk surumle birlikte incelenecek urunler: her urunun taslak 'surum' kaydi ayni gonderime eklenir (App Store Connect API 4.4.1)."""
     for x in call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':50})['data']:
@@ -247,4 +259,4 @@ def gonder(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
