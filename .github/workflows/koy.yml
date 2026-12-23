@@ -1,0 +1,18 @@
+# Hazir derlenmis ad-hoc IPA'yi site sayfasinin baglandigi surume (release) koyar. App Store'a bir sey yuklemez.
+name: Siteye koy
+on: { push: { branches: ["koy-*"] } }
+permissions: { contents: write }
+jobs:
+  koy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -e
+          . ./koy.env
+          echo "$SHA  $DOSYA" | sha256sum -c
+          gh release upload "$ETIKET" "$DOSYA" -R "$GITHUB_REPOSITORY" --clobber
+          gh release edit "$ETIKET" -R "$GITHUB_REPOSITORY" --title "$BASLIK" --notes "Kayitli iPhone'a dogrudan kurulum icin."
+          gh release view "$ETIKET" -R "$GITHUB_REPOSITORY" --json assets,name -q '.name, (.assets[]|[.name,.size]|@tsv)'
