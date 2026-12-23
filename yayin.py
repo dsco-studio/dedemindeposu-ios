@@ -200,10 +200,12 @@ def guncelle(o):
     if not (call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreVersionPhasedRelease",sert=False) or {}).get('data'): yeni('appStoreVersionPhasedReleases',{'phasedReleaseState':'INACTIVE'},{'appStoreVersion':ref('appStoreVersions',v['id'])}); print('  kademeli yayin acik (7 gun)')
     rd=(call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail",sert=False) or {}).get('data'); nt=((rd or {}).get('attributes') or {}).get('notes') or ''; print('  inceleme iletisimi','var' if rd else 'YOK','| not',len(nt),[w for w in ('iPad','iPhone only','iPhone-only','2.0','2.1') if w in nt]); print('  HAZIR (incelemeye gonderilmedi)')
 def notu(o):
-    """Inceleme notunu gosterir; istek "not_ek" varsa sonuna bir kez ekler (yalniz duzenlenen surum)."""
-    v=duzenlenir(app(o['paket'])); rd=call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail")['data']; n=rd['attributes'].get('notes') or ''; e=I.get('not_ek') or ''
-    if e and e not in n: yaz('appStoreReviewDetails',rd['id'],{'notes':(n.rstrip()+'\n\n'+e)[:4000]}); n=call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail")['data']['attributes']['notes']; print('  not eklendi')
-    print('  surum',v['attributes']['versionString'],'| not',len(n)); print(n)
+    """Inceleme notunu gosterir; metin/not/<oyun>.txt varsa ve istek "not_yaz" true ise duzenlenen surume onu yazar."""
+    v=duzenlenir(app(o['paket'])); oku_=lambda: call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail")['data']; rd=oku_(); f=f"metin/not/{o['ad']}.txt"
+    if I.get('not_yaz') and os.path.exists(f):
+        t=open(f,encoding='utf-8').read().strip(); assert len(t)<=4000
+        if t!=(rd['attributes'].get('notes') or '').strip(): yaz('appStoreReviewDetails',rd['id'],{'notes':t}); rd=oku_(); print('  not yazildi')
+    n=rd['attributes'].get('notes') or ''; print('  surum',v['attributes']['versionString'],'| not',len(n),'| dosyayla ayni',os.path.exists(f) and n.strip()==open(f,encoding='utf-8').read().strip())
 def onizdurum(o):
     """Yuklenen gorsel/video isleme durumu."""
     a=app(o['paket']); v=duzenlenir(a)

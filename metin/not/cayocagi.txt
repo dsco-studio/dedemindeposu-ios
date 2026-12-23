@@ -1,0 +1,11 @@
+Version 2.1.1: offline glass-sorting puzzle themed on Turkish tea culture. No account or sign-in needed. Tap "Oyna" (Play) on the home screen. Language: Settings (gear) > "Dil": Turkish, English, German, Azerbaijani, Spanish, French, Italian, Portuguese.
+
+What's new in 2.1.1: iPad support (portrait, landscape and resizable windows; in wide windows the game stays in a centered column and scenery fills the sides), 58 levels that combine existing rules, new collection items with set rewards, a "Larger text" option in Settings and one new music track. Purchases, ads and data collection are the same as in 2.1.0.
+
+In-App Purchases (all in the "Çarşı" / Bazaar shop: third button in the bottom row of the home screen; also in Settings and in the "Out of moves" window):
+- com.dsco.cayocagi.master "Master Bundle" (non-consumable): removes interstitial ads and adds 6000 sugar cubes + 3 of every booster.
+- com.dsco.cayocagi.noads "Remove Ads" (non-consumable): removes interstitial ads.
+- com.dsco.cayocagi.sugar_small / sugar_medium / sugar_large (consumable): 2000 / 6500 / 20000 sugar cubes (in-game currency used for boosters and extra moves).
+Restore purchases: at the bottom of the same shop window, "Alımları geri yükle" (Restore purchases).
+
+Ads: Google AdMob (interstitial between levels after level 10, optional rewarded ads for hints, an extra glass, extra moves or sugar) with Google UMP consent and Apple ATT. Measurement: Firebase Analytics, Firebase Crashlytics and the Meta SDK. Other services: StoreKit, Game Center (optional), iCloud key-value backup, optional local notifications. No login, no AI services, no third-party payment. All artwork, music and content are original (D&S Co.). Identical in all regions except the legally required ad consent message in the EEA/UK/Switzerland.
