@@ -13,7 +13,8 @@
     "play_tr_6.jpg",
     "play_tr_7.jpg"
    ],
-   "kapak": "play_tr_one_cikan_1024x500.jpg"
+   "kapak": "play_tr_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png"
   },
   "en-US": {
    "title": "Rug Shine: Carpet Cleaning",
@@ -28,7 +29,8 @@
     "play_en_6.jpg",
     "play_en_7.jpg"
    ],
-   "kapak": "play_en_one_cikan_1024x500.jpg"
+   "kapak": "play_en_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png"
   },
   "de-DE": {
    "title": "Rug Shine: Teppich reinigen",
@@ -43,7 +45,8 @@
     "play_de_6.jpg",
     "play_de_7.jpg"
    ],
-   "kapak": "play_de_one_cikan_1024x500.jpg"
+   "kapak": "play_de_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png"
   },
   "es-ES": {
    "title": "Rug Shine: Limpiar alfombras",
@@ -58,7 +61,8 @@
     "play_es_6.jpg",
     "play_es_7.jpg"
    ],
-   "kapak": "play_es_one_cikan_1024x500.jpg"
+   "kapak": "play_es_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png"
   },
   "es-419": {
    "title": "Rug Shine: Limpiar alfombras",
@@ -73,7 +77,8 @@
     "play_es_6.jpg",
     "play_es_7.jpg"
    ],
-   "kapak": "play_es_one_cikan_1024x500.jpg"
+   "kapak": "play_es_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png"
   },
   "fr-FR": {
    "title": "Rug Shine : Laver les tapis",
@@ -88,7 +93,8 @@
     "play_fr_6.jpg",
     "play_fr_7.jpg"
    ],
-   "kapak": "play_fr_one_cikan_1024x500.jpg"
+   "kapak": "play_fr_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png"
   },
   "it-IT": {
    "title": "Rug Shine: Lava i tappeti",
@@ -103,7 +109,8 @@
     "play_it_6.jpg",
     "play_it_7.jpg"
    ],
-   "kapak": "play_it_one_cikan_1024x500.jpg"
+   "kapak": "play_it_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png"
   },
   "pt-BR": {
    "title": "Rug Shine: Lavar tapetes",
@@ -118,7 +125,8 @@
     "play_pt_6.jpg",
     "play_pt_7.jpg"
    ],
-   "kapak": "play_pt_one_cikan_1024x500.jpg"
+   "kapak": "play_pt_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png"
   },
   "az-AZ": {
    "title": "Pırıl Halı: Xalça Yuma",
@@ -133,7 +141,8 @@
     "play_az_6.jpg",
     "play_az_7.jpg"
    ],
-   "kapak": "play_az_one_cikan_1024x500.jpg"
+   "kapak": "play_az_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png"
   }
  }
 }

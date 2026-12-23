@@ -90,7 +90,7 @@ def sayfa(P, I, e=None):
         for k, n in (("title", 30), ("shortDescription", 80), ("fullDescription", 4000)):
             if len(l[k]) > n: raise SystemExit(f"UZUN {d} {k} {len(l[k])}")
         P.gonder(p, f"/edits/{e}/listings/{d}", l, "PUT"); print("  metin", d, l["title"], "| video", l["video"] or "yok")
-        for tur, L in (("phoneScreenshots", x.get("gorsel", [])), ("featureGraphic", [x["kapak"]] if x.get("kapak") else [])):
+        for tur, L in (("phoneScreenshots", x.get("gorsel", [])), ("featureGraphic", [x["kapak"]] if x.get("kapak") else []), ("icon", [x["ikon"]] if x.get("ikon") else [])):
             if not L: continue
             http(API + p + f"/edits/{e}/listings/{d}/{tur}", bas=P.b, yontem="DELETE", ham=True)
             for f in L: http(YUK + p + f"/edits/{e}/listings/{d}/{tur}?uploadType=media", open("gorsel/" + f, "rb").read(), dict(P.b, **{"Content-Type": "image/png" if f.endswith("png") else "image/jpeg"}))
