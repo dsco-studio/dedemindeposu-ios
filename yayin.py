@@ -126,6 +126,19 @@ def icloud(o):
     y=[x['attributes']['capabilityType'] for x in call('GET',f"/v1/bundleIds/{b['id']}/bundleIdCapabilities")['data']]; print('  yetenekler',y)
     if 'ICLOUD' in y: print('  iCloud zaten acik'); return
     yeni('bundleIdCapabilities',{'capabilityType':'ICLOUD','settings':[{'key':'ICLOUD_VERSION','options':[{'key':'XCODE_6','enabled':True}]}]},{'bundleId':ref('bundleIds',b['id'])}); print('  iCloud acildi')
+def oku(o):
+    """Yayindaki ve duzenlenen surumun butun magaza metinleri, gorsel/video sayilari, fiyatlar (yalnizca okur)."""
+    a=app(o['paket']); print('  ana dil',a['attributes']['primaryLocale'])
+    for i in call('GET',f"/v1/apps/{a['id']}/appInfos")['data']:
+        print('  BILGI',i['id'],i['attributes'].get('appStoreState')); 
+        for x in call('GET',f"/v1/appInfos/{i['id']}/appInfoLocalizations")['data']: y=x['attributes']; print('   ',y['locale'],'|',y['name'],'|',y.get('subtitle'),'|',y.get('privacyPolicyUrl'))
+    for v in call('GET',f"/v1/apps/{a['id']}/appStoreVersions",params={'limit':2})['data']:
+        print('  SURUM',v['id'],v['attributes']['versionString'],v['attributes']['appStoreState'],v['attributes'].get('releaseType'))
+        for x in call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")['data']:
+            y=x['attributes']; print('   DIL',y['locale'],'|',y.get('keywords'),'|',y.get('supportUrl'),'|',y.get('marketingUrl')); print('   YENILIK',repr(y.get('whatsNew'))); print('   TANITIM',repr(y.get('promotionalText'))); print('   ACIKLAMA',repr(y.get('description')))
+            for z in call('GET',f"/v1/appStoreVersionLocalizations/{x['id']}/appScreenshotSets",params={'include':'appScreenshots'})['data']: print('   GORSEL',z['attributes']['screenshotDisplayType'],len(z['relationships']['appScreenshots'].get('data',[])))
+            for z in call('GET',f"/v1/appStoreVersionLocalizations/{x['id']}/appPreviewSets",params={'include':'appPreviews'})['data']: print('   VIDEO',z['attributes']['previewType'],len(z['relationships']['appPreviews'].get('data',[])))
+        break
 def geri(o):
     """Bekleyen gonderimi incelemeden geri ceker."""
     a=app(o['paket'])
@@ -146,4 +159,4 @@ def gonder(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'hazirla':hazirla,'beyan':beyan,'geri':geri,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'oku':oku,'hazirla':hazirla,'beyan':beyan,'geri':geri,'gonder':gonder}[I['islem']](o)
