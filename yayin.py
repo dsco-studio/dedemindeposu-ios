@@ -213,6 +213,26 @@ def geri(o):
     for x in call('GET','/v1/reviewSubmissions',params={'filter[app]':a['id'],'filter[platform]':'IOS'})['data']:
         st=x['attributes']['state']; print('  gonderim',x['id'],st)
         if st in ('WAITING_FOR_REVIEW','UNRESOLVED_ISSUES'): yaz('reviewSubmissions',x['id'],{'canceled':True}); print('  geri cekildi')
+def urunleri_ekle(a,r):
+    """Ilk surumle birlikte incelenecek urunler: her urunun taslak 'surum' kaydi ayni gonderime eklenir (App Store Connect API 4.4.1)."""
+    for x in call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':50})['data']:
+        st=x['attributes']['state']
+        if st!='READY_TO_SUBMIT': print('  urun atlandi',x['attributes']['productId'],st); continue
+        V=(call('GET',f"/v2/inAppPurchases/{x['id']}/versions",sert=False) or {}).get('data') or []; print('  urun',x['attributes']['productId'],[(v['id'][:8],v['attributes'].get('version'),v['attributes'].get('state')) for v in V])
+        v=next((v for v in V if v['attributes'].get('state') in ('PREPARE_FOR_SUBMISSION','READY_TO_SUBMIT')),None)
+        if v: q=yeni('reviewSubmissionItems',{},{'reviewSubmission':ref('reviewSubmissions',r),'inAppPurchaseVersion':ref('inAppPurchaseVersions',v['id'])},sert=False); print('    eklendi' if q else '    EKLENEMEDI')
+def ogeler(r):
+    d=call('GET',f'/v1/reviewSubmissions/{r}/items',params={'limit':50})['data']; print('  gonderimdeki oge',len(d)); 
+    for x in d: print('   ',x['attributes'].get('state'),[k for k,z in x.get('relationships',{}).items() if (z or {}).get('data')])
+    return d
+def taslak(o):
+    """Gonderim taslagi: surum + urunler eklenir, INCELEMEYE YOLLANMAZ."""
+    a=app(o['paket']); v=duzenlenir(a)
+    ac=call('GET','/v1/reviewSubmissions',params={'filter[app]':a['id'],'filter[platform]':'IOS','filter[state]':'READY_FOR_REVIEW'})['data']
+    r=ac[0]['id'] if ac else yeni('reviewSubmissions',{'platform':'IOS'},{'app':ref('apps',a['id'])})['data']['id']; print('  gonderim',r)
+    var=call('GET',f'/v1/reviewSubmissions/{r}/items',params={'limit':50})['data']; print('  mevcut oge',len(var))
+    if not var: q=yeni('reviewSubmissionItems',{},{'reviewSubmission':ref('reviewSubmissions',r),'appStoreVersion':ref('appStoreVersions',v['id'])},sert=False); print('  surum eklendi' if q else '  SURUM EKLENEMEDI')
+    urunleri_ekle(a,r); ogeler(r)
 def gonder(o):
     """Surum + (ilk kez) uygulama ici urunler ayni gonderime eklenir, sonra incelemeye yollanir."""
     a=app(o['paket']); v=duzenlenir(a)
@@ -227,4 +247,4 @@ def gonder(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'gonder':gonder}[I['islem']](o)
