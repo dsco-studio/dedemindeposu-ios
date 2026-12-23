@@ -1,0 +1,8 @@
+# Siteden kurulabilen test surumu (ad-hoc). Oyun bilgileri: oyun.env. Dal adi kur-<oyun>.
+name: Kur
+on: { push: { branches: ["kur-*"] }, workflow_dispatch: {} }
+permissions: { contents: write, actions: read }
+jobs:   # Mac makineleri bazen bulunamiyor: uc tur birden siraya girer, ilk baslayan derler, digerleri ilk adimda cikar
+  m1: { uses: ./.github/workflows/kur_is.yml, with: { makine: macos-15-intel }, secrets: inherit }
+  m2: { uses: ./.github/workflows/kur_is.yml, with: { makine: macos-26 }, secrets: inherit }
+  m3: { uses: ./.github/workflows/kur_is.yml, with: { makine: macos-15 }, secrets: inherit }
