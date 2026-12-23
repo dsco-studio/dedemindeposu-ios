@@ -214,14 +214,18 @@ def geri(o):
         st=x['attributes']['state']; print('  gonderim',x['id'],st)
         if st in ('WAITING_FOR_REVIEW','UNRESOLVED_ISSUES'): yaz('reviewSubmissions',x['id'],{'canceled':True}); print('  geri cekildi')
 def ulkekapat(o):
-    """istek: "ulkeler":["RUS",...], "acik":false -> yalniz bu ulkelerde satisi kapatir/acar; digerlerine dokunmaz."""
+    """istek: "ulkeler":["RUS",...] ya da "TUR_HARIC" / "CAY_GIBI", "acik":false -> yalniz bu ulkelerde satisi kapatir/acar; digerlerine dokunmaz."""
     a=app(o['paket']); v=call('GET',f"/v1/apps/{a['id']}/appAvailabilityV2")['data']['id']; u=f'/v2/appAvailabilities/{v}/territoryAvailabilities?include=territory&limit=200'; T={}
     while u:
         d=call('GET',u)
         for x in d['data']: T[x['relationships']['territory']['data']['id']]=(x['id'],x['attributes']['available'])
         u=d.get('links',{}).get('next')
     print('  once acik',sum(x[1] for x in T.values()),'/',len(T))
-    for k in I['ulkeler']:
+    U=I['ulkeler']
+    if U=='TUR_HARIC': U=sorted(k for k,x in T.items() if k!='TUR' and x[1]!=bool(I.get('acik')))      # Turkiye disindaki hepsi
+    elif U=='CAY_GIBI': acikL=ulkeler(); U=sorted(k for k,x in T.items() if x[1]!=bool(acikL.get(k)) and bool(acikL.get(k))==bool(I.get('acik')))   # Cay Ocagi'ndaki listeye getir
+    print('  islenecek',len(U))
+    for k in U:
         i,ac=T[k]
         if ac==bool(I.get('acik')): print('  ',k,'zaten','acik' if ac else 'kapali'); continue
         q=call('PATCH',f'/v1/territoryAvailabilities/{i}',{'data':{'type':'territoryAvailabilities','id':i,'attributes':{'available':bool(I.get('acik'))}}},sert=False); print('  ',k,'->',q and q['data']['attributes']['available'])
