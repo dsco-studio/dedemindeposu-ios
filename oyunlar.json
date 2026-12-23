@@ -98,7 +98,33 @@
     ]
    }
   ],
-  "enaz_derleme": 8
+  "enaz_derleme": 8,
+  "sonraki": {
+   "surum": "1.1.0",
+   "enaz_derleme": 13,
+   "gorsel": [
+    "ucteuc",
+    "magaza-uu11"
+   ],
+   "kisa": {
+    "tr": "tr",
+    "en-US": "en",
+    "en-GB": "en",
+    "de-DE": "de",
+    "es-ES": "es",
+    "es-MX": "es",
+    "fr-FR": "fr",
+    "it": "it",
+    "pt-BR": "pt"
+   },
+   "adres": {
+    "gizlilik": "https://dsco-studio.github.io/ucteuc-bilgi/privacy.html",
+    "gizlilik_tr": "https://dsco-studio.github.io/ucteuc-bilgi/gizlilik.html",
+    "destek": "https://dsco-studio.github.io/ucteuc-bilgi/support.html",
+    "destek_tr": "https://dsco-studio.github.io/ucteuc-bilgi/destek.html",
+    "site": "https://dsco-studio.github.io/ucteuc-bilgi/"
+   }
+  }
  },
  "vizir": {
   "paket": "com.dsco.vizir",
@@ -192,7 +218,30 @@
     ]
    }
   ],
-  "enaz_derleme": 6
+  "enaz_derleme": 6,
+  "sonraki": {
+   "surum": "1.1.0",
+   "enaz_derleme": 12,
+   "gorsel": [
+    "ucteuc",
+    "magaza-vz11"
+   ],
+   "kisa": {
+    "tr": "tr",
+    "en-US": "en",
+    "en-GB": "en",
+    "de-DE": "de",
+    "es-ES": "es",
+    "es-MX": "es"
+   },
+   "adres": {
+    "gizlilik": "https://dsco-studio.github.io/vizir/privacy.html",
+    "gizlilik_tr": "https://dsco-studio.github.io/vizir/gizlilik.html",
+    "destek": "https://dsco-studio.github.io/vizir/support.html",
+    "destek_tr": "https://dsco-studio.github.io/vizir/destek.html",
+    "site": "https://dsco-studio.github.io/vizir/"
+   }
+  }
  },
  "cayocagi": {
   "paket": "com.dsco.cayocagi",
@@ -447,7 +496,33 @@
    }
   ],
   "enaz_derleme": 1,
-  "paketAd": "PatiVapuru"
+  "paketAd": "PatiVapuru",
+  "sonraki": {
+   "surum": "1.1.0",
+   "enaz_derleme": 25,
+   "gorsel": [
+    "ucteuc",
+    "magaza-pati11"
+   ],
+   "kisa": {
+    "tr": "tr",
+    "en-US": "en",
+    "en-GB": "en",
+    "de-DE": "de",
+    "es-ES": "es",
+    "es-MX": "es",
+    "fr-FR": "fr",
+    "it": "it",
+    "pt-BR": "pt"
+   },
+   "adres": {
+    "gizlilik": "https://dsco-studio.github.io/pativapuru/privacy.html",
+    "gizlilik_tr": "https://dsco-studio.github.io/pativapuru/gizlilik.html",
+    "destek": "https://dsco-studio.github.io/pativapuru/support.html",
+    "destek_tr": "https://dsco-studio.github.io/pativapuru/destek.html",
+    "site": "https://dsco-studio.github.io/pativapuru/"
+   }
+  }
  },
  "pirilhali": {
   "paket": "com.dsco.dedemindeposu",

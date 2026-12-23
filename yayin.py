@@ -164,7 +164,9 @@ def fiyat(o):
 def guncelle(o):
     """YAYINDAKI oyuna yeni surum hazirlar: metinler (metin/<oyun>.json), gorseller + onizleme (acik depo dali), derleme, kademeli yayin. INCELEMEYE GONDERMEZ."""
     import subprocess
+    o=dict(o,**o.get('sonraki',{}))      # ilk surumu incelemede olan oyunlarda bir sonraki surumun ayarlari
     a=app(o['paket']); D=json.load(open(f"metin/{o['ad']}.json")); K=o['kisa']; A=o['adres']; VL=call('GET',f"/v1/apps/{a['id']}/appStoreVersions",params={'limit':5})['data']
+    if not any(x['attributes']['appStoreState']=='READY_FOR_SALE' for x in VL): print('  DUR: ilk surum henuz yayinda degil, guncelleme hazirlanmaz'); sys.exit(1)
     v=next((x for x in VL if x['attributes']['appStoreState'] in ('PREPARE_FOR_SUBMISSION','DEVELOPER_REJECTED','REJECTED','METADATA_REJECTED')),None)
     if v: yaz('appStoreVersions',v['id'],{'versionString':o['surum'],'releaseType':'AFTER_APPROVAL','copyright':'2026 D&S Co.'})
     elif any(x['attributes']['appStoreState'] in ('WAITING_FOR_REVIEW','IN_REVIEW','PENDING_DEVELOPER_RELEASE') for x in VL): print('  incelemede bekleyen surum var, dokunulmadi'); sys.exit(1)
@@ -198,15 +200,19 @@ def guncelle(o):
     if int(b['attributes']['version'])<o['enaz_derleme']: print('  DUR: derleme eski',b['attributes']['version']); sys.exit(1)
     call('PATCH',f"/v1/appStoreVersions/{v['id']}/relationships/build",ref('builds',b['id'])); print('  derleme baglandi',b['attributes']['version'])
     if not (call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreVersionPhasedRelease",sert=False) or {}).get('data'): yeni('appStoreVersionPhasedReleases',{'phasedReleaseState':'INACTIVE'},{'appStoreVersion':ref('appStoreVersions',v['id'])}); print('  kademeli yayin acik (7 gun)')
-    rd=(call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail",sert=False) or {}).get('data'); nt=((rd or {}).get('attributes') or {}).get('notes') or ''; print('  inceleme iletisimi','var' if rd else 'YOK','| not',len(nt),[w for w in ('iPad','iPhone only','iPhone-only','2.0','2.1') if w in nt]); print('  HAZIR (incelemeye gonderilmedi)')
+    v['attributes']['versionString']=o['surum']; not_yaz(o,v); print('  HAZIR (incelemeye gonderilmedi)')
+def not_yaz(o,v):
+    """metin/not/<oyun>_<surum>.txt varsa o surumun inceleme notuna yazar (baska surume asla yazmaz)."""
+    s=v['attributes']['versionString']; f=f"metin/not/{o['ad']}_{s}.txt"; rd=(call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail",sert=False) or {}).get('data')
+    if not rd: print('  inceleme iletisimi YOK'); return
+    n=(rd['attributes'].get('notes') or '').strip(); t=open(f,encoding='utf-8').read().strip() if os.path.exists(f) else None
+    if t and t!=n: assert len(t)<=4000; q=call('PATCH',f"/v1/appStoreReviewDetails/{rd['id']}",{'data':{'type':'appStoreReviewDetails','id':rd['id'],'attributes':{'notes':t}}},sert=False); print('  inceleme notu yazildi' if q else '  NOT YAZILAMADI (surum kilitli)'); n=t if q else n
+    print('  surum',s,v['attributes']['appStoreState'],'| not',len(n),'| dosyayla ayni' if t and n==t else '| dosya yok ya da farkli')
 def notu(o):
-    """Inceleme notunu gosterir (duzenlenen ya da incelemede bekleyen surum); metin/not/<oyun>.txt varsa ve istek "not_yaz" true ise onu yazar."""
-    v=next(x for x in call('GET',f"/v1/apps/{app(o['paket'])['id']}/appStoreVersions",params={'limit':5})['data'] if x['attributes']['appStoreState']!='READY_FOR_SALE'); oku_=lambda: call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail")['data']; rd=oku_(); f=f"metin/not/{o['ad']}.txt"
-    if I.get('not_yaz') and os.path.exists(f):
-        t=open(f,encoding='utf-8').read().strip(); assert len(t)<=4000
-        if t!=(rd['attributes'].get('notes') or '').strip(): q=call('PATCH',f"/v1/appStoreReviewDetails/{rd['id']}",{'data':{'type':'appStoreReviewDetails','id':rd['id'],'attributes':{'notes':t}}},sert=False); rd=oku_(); print('  not yazildi' if q else '  NOT YAZILAMADI (surum kilitli)')
-    n=rd['attributes'].get('notes') or ''; ayni=os.path.exists(f) and n.strip()==open(f,encoding='utf-8').read().strip(); print('  surum',v['attributes']['versionString'],v['attributes']['appStoreState'],'| not',len(n),'| dosyayla ayni',ayni)
-    if not ayni: print(n)
+    """En yeni (yayinda olmayan) surumun inceleme notunu denetler / dosyasindaki notu yazar."""
+    v=next((x for x in call('GET',f"/v1/apps/{app(o['paket'])['id']}/appStoreVersions",params={'limit':5})['data'] if x['attributes']['appStoreState']!='READY_FOR_SALE'),None)
+    if v: not_yaz(o,v)
+    else: print('  yayinda olmayan surum yok')
 def onizdurum(o):
     """Yuklenen gorsel/video isleme durumu."""
     a=app(o['paket']); v=duzenlenir(a)
@@ -261,6 +267,7 @@ def gonder(o):
     """Surum + (ilk kez) uygulama ici urunler ayni gonderime eklenir, sonra incelemeye yollanir."""
     a=app(o['paket']); hz=next((x for x in call('GET',f"/v1/apps/{a['id']}/appStoreVersions",params={'limit':5})['data'] if x['attributes']['appStoreState']=='READY_FOR_REVIEW'),None); v=hz or duzenlenir(a)   # hz: 'taslak' ile gonderime eklenmis surum
     bd=(call('GET',f"/v1/appStoreVersions/{v['id']}/build",sert=False) or {}).get('data'); no=bd and bd['attributes']['version']; print('  bagli derleme',no)
+    if o.get('sonraki',{}).get('surum')==v['attributes']['versionString']: o=dict(o,**o['sonraki'])
     if int(no or 0)<int(o.get('enaz_derleme',0)): print('  DUR: derleme eski, en az',o['enaz_derleme']); sys.exit(1)
     ac=[x for x in call('GET','/v1/reviewSubmissions',params={'filter[app]':a['id'],'filter[platform]':'IOS','filter[state]':'READY_FOR_REVIEW'})['data']]
     r=ac[0]['id'] if ac else yeni('reviewSubmissions',{'platform':'IOS'},{'app':ref('apps',a['id'])})['data']['id']; print('  gonderim',r)
