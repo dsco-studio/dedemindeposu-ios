@@ -1,0 +1,175 @@
+{
+ "diller": {
+  "tr-TR": {
+   "gorsel": [
+    "play_tr_1.jpg",
+    "play_tr_2.jpg",
+    "play_tr_3.jpg",
+    "play_tr_4.jpg",
+    "play_tr_5.jpg",
+    "play_tr_6.jpg",
+    "play_tr_7.jpg"
+   ],
+   "tablet": [
+    "tab_tr_1.jpg",
+    "tab_tr_2.jpg",
+    "tab_tr_3.jpg",
+    "tab_tr_4.jpg",
+    "tab_tr_5.jpg",
+    "tab_tr_6.jpg",
+    "tab_tr_7.jpg"
+   ]
+  },
+  "en-US": {
+   "gorsel": [
+    "play_en_1.jpg",
+    "play_en_2.jpg",
+    "play_en_3.jpg",
+    "play_en_4.jpg",
+    "play_en_5.jpg",
+    "play_en_6.jpg",
+    "play_en_7.jpg"
+   ],
+   "tablet": [
+    "tab_en_1.jpg",
+    "tab_en_2.jpg",
+    "tab_en_3.jpg",
+    "tab_en_4.jpg",
+    "tab_en_5.jpg",
+    "tab_en_6.jpg",
+    "tab_en_7.jpg"
+   ]
+  },
+  "de-DE": {
+   "gorsel": [
+    "play_de_1.jpg",
+    "play_de_2.jpg",
+    "play_de_3.jpg",
+    "play_de_4.jpg",
+    "play_de_5.jpg",
+    "play_de_6.jpg",
+    "play_de_7.jpg"
+   ],
+   "tablet": [
+    "tab_de_1.jpg",
+    "tab_de_2.jpg",
+    "tab_de_3.jpg",
+    "tab_de_4.jpg",
+    "tab_de_5.jpg",
+    "tab_de_6.jpg",
+    "tab_de_7.jpg"
+   ]
+  },
+  "es-ES": {
+   "gorsel": [
+    "play_es_1.jpg",
+    "play_es_2.jpg",
+    "play_es_3.jpg",
+    "play_es_4.jpg",
+    "play_es_5.jpg",
+    "play_es_6.jpg",
+    "play_es_7.jpg"
+   ],
+   "tablet": [
+    "tab_es_1.jpg",
+    "tab_es_2.jpg",
+    "tab_es_3.jpg",
+    "tab_es_4.jpg",
+    "tab_es_5.jpg",
+    "tab_es_6.jpg",
+    "tab_es_7.jpg"
+   ]
+  },
+  "es-419": {
+   "gorsel": [
+    "play_es_1.jpg",
+    "play_es_2.jpg",
+    "play_es_3.jpg",
+    "play_es_4.jpg",
+    "play_es_5.jpg",
+    "play_es_6.jpg",
+    "play_es_7.jpg"
+   ],
+   "tablet": [
+    "tab_es_1.jpg",
+    "tab_es_2.jpg",
+    "tab_es_3.jpg",
+    "tab_es_4.jpg",
+    "tab_es_5.jpg",
+    "tab_es_6.jpg",
+    "tab_es_7.jpg"
+   ]
+  },
+  "fr-FR": {
+   "gorsel": [
+    "play_fr_1.jpg",
+    "play_fr_2.jpg",
+    "play_fr_3.jpg",
+    "play_fr_4.jpg",
+    "play_fr_5.jpg",
+    "play_fr_6.jpg",
+    "play_fr_7.jpg"
+   ],
+   "tablet": [
+    "tab_fr_1.jpg",
+    "tab_fr_2.jpg",
+    "tab_fr_3.jpg",
+    "tab_fr_4.jpg",
+    "tab_fr_5.jpg",
+    "tab_fr_6.jpg",
+    "tab_fr_7.jpg"
+   ]
+  },
+  "it-IT": {
+   "gorsel": [
+    "play_it_1.jpg",
+    "play_it_2.jpg",
+    "play_it_3.jpg",
+    "play_it_4.jpg",
+    "play_it_5.jpg",
+    "play_it_6.jpg",
+    "play_it_7.jpg"
+   ],
+   "tablet": [
+    "tab_it_1.jpg",
+    "tab_it_2.jpg",
+    "tab_it_3.jpg",
+    "tab_it_4.jpg",
+    "tab_it_5.jpg",
+    "tab_it_6.jpg",
+    "tab_it_7.jpg"
+   ]
+  },
+  "pt-BR": {
+   "gorsel": [
+    "play_pt_1.jpg",
+    "play_pt_2.jpg",
+    "play_pt_3.jpg",
+    "play_pt_4.jpg",
+    "play_pt_5.jpg",
+    "play_pt_6.jpg",
+    "play_pt_7.jpg"
+   ],
+   "tablet": [
+    "tab_pt_1.jpg",
+    "tab_pt_2.jpg",
+    "tab_pt_3.jpg",
+    "tab_pt_4.jpg",
+    "tab_pt_5.jpg",
+    "tab_pt_6.jpg",
+    "tab_pt_7.jpg"
+   ]
+  },
+  "az-AZ": {
+   "gorsel": [
+    "play_az_1.jpg",
+    "play_az_2.jpg",
+    "play_az_3.jpg",
+    "play_az_4.jpg",
+    "play_az_5.jpg",
+    "play_az_6.jpg",
+    "play_az_7.jpg"
+   ]
+  }
+ }
+}
