@@ -275,7 +275,14 @@ def gonder(o):
     if not var: yeni('reviewSubmissionItems',{},{'reviewSubmission':ref('reviewSubmissions',r),'appStoreVersion':ref('appStoreVersions',v['id'])}); print('  surum eklendi')
     if I.get('yalniz_ekle'): return
     yaz('reviewSubmissions',r,{'submitted':True}); print('  INCELEMEYE GONDERILDI')
+def tf(o):
+    """TestFlight: ic test gruplari ve son derlemenin durumu (yalniz okur)."""
+    a=app(o['paket'])
+    for g in call('GET',f"/v1/apps/{a['id']}/betaGroups",params={'limit':20})['data']:
+        t=g['attributes']; n=len(call('GET',f"/v1/betaGroups/{g['id']}/betaTesters",params={'limit':50})['data']); print('  grup',t['name'],'ic' if t['isInternalGroup'] else 'dis','tum derlemeler' if t.get('hasAccessToAllBuilds') else 'secilen derlemeler','kisi',n)
+    for b in call('GET','/v1/builds',params={'filter[app]':a['id'],'sort':'-uploadedDate','limit':2})['data']:
+        d=call('GET',f"/v1/builds/{b['id']}/buildBetaDetail")['data']['attributes']; print('  derleme',b['attributes']['version'],b['attributes']['processingState'],'ic:',d.get('internalBuildState'),'dis:',d.get('externalBuildState'))
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'tf':tf,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
