@@ -10,7 +10,7 @@ const {chromium}=require('/opt/npm-tools/node_modules/playwright'); const http=r
  const yol=(P,u)=>{ const q=u*(P.length-1),j=Math.min(P.length-2,Math.floor(q)),f=q-j; return [(P[j][0]+(P[j+1][0]-P[j][0])*f)*W,(P[j][1]+(P[j+1][1]-P[j][1])*f)*H]; };
  const cek=async ad=>{ await p.screenshot({path:path.join(cik,ad+'.jpg'),type:'jpeg',quality:88,timeout:60000}); };
  for(const a of S.adim){ const [k,...x]=a; try{
-   if(k==='yukle'){ await p.waitForTimeout(x[0]); }
+   if(k==='yukle'){ await p.waitForFunction(()=>!!window.__u,null,{timeout:180000}); await p.waitForTimeout(x[0]); }
    else if(k==='atla'){ if(!v) await adim(1); const n=Math.round(x[0]*10); for(let i=0;i<n;i++) await p.evaluate(()=>window.__adim(100)); }
    else if(k==='kareler'){ if(!v) await adim(1); const [ad,sn,ara]=x; let m=0,t=0,son=-9; while(t<sn){ await p.evaluate(()=>window.__adim(50)); t+=.05; if(t-son>=ara){ son=t; await cek(ad+'_'+String(m++).padStart(3,'0')); } } console.log(ad,m,((Date.now()-T0)/1000).toFixed(0)+' sn'); }
    else if(k==='git') await adim(Math.round(x[0]*FPS));

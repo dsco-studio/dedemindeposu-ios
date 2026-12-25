@@ -15,7 +15,7 @@ const {chromium}=require('/opt/npm-tools/node_modules/playwright'); const http=r
  const komut=c=>p.evaluate(c=>window.__u&&window.__u.SendMessage('Sinama','Komut',c),c);
  const boy=async(w,h,d)=>{ W=w;H=h; await cdp.send('Emulation.setDeviceMetricsOverride',{width:w,height:h,deviceScaleFactor:d,mobile:true}); };
  const yap=async a=>{ const [k,...x]=a;
-   if(k==='yukle') await p.waitForTimeout(x[0]);
+   if(k==='yukle'){ await p.waitForFunction(()=>!!window.__u,null,{timeout:180000}); await p.waitForTimeout(x[0]); }
    else if(k==='git') await adim(Math.round(x[0]*FPS));
    else if(k==='ilerle') await adim(x[0],x[1]);
    else if(k==='komut') await komut(x[0]);
