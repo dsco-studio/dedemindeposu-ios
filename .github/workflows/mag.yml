@@ -29,6 +29,7 @@ jobs:
         run: |
           IS=${{ matrix.is }}; mkdir -p cik
           case $IS in
+            lk-video-*|lk-yatay-*) L=${IS##*-}; case $IS in *-yatay-*) export CIKBOY=1920:1080; B="960 540 2";; *) B="443 960 2";; esac; NODE_PATH=/opt/npm-tools/node_modules node kayit.js oyun plan/${IS%-*}.json $L cik $B ;;
             *-video-*) L=${IS##*-}; case ${IS%%-*} in uu) export VUST=150;; vz) export VUST=142;; esac; NODE_PATH=/opt/npm-tools/node_modules node video.js oyun $L cik $([ ${IS%%-*} = cay ] && echo 4 || echo 0) ;;
             *-yatay-*) L=${IS##*-}; CIKBOY=1920:1080 NODE_PATH=/opt/npm-tools/node_modules node video.js oyun $L cik $([ ${IS%%-*} = cay ] && echo 4 || echo 0) 960 540 ;;
             *-kesif*)  node kare.js oyun plan/$IS.json ;;
