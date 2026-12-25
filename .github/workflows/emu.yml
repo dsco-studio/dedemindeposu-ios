@@ -1,0 +1,46 @@
+# Android duman denemesi: AAB'yi ogrenci (emulator) telefonda acar, ekran goruntuleri ve hata kaydi alir. istek.env degisince calisir.
+name: Android denemesi
+on:
+  push:
+    branches: [emu]
+permissions: { contents: write }
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { is: [hali-vk, hali-gl, cay-vk, cay-gl] } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Paketi hazirla
+        run: |
+          IS=${{ matrix.is }}; O=${IS%%-*}
+          case $O in hali) D=dedemindeposu; P=com.dsco.dedemindeposu;; cay) D=cayocagi; P=com.dsco.cayocagi;; esac
+          echo "PAKET=$P" >> $GITHUB_ENV; echo "API=${IS##*-}" >> $GITHUB_ENV
+          git clone -q --depth 1 -b v3-android https://github.com/dsco-studio/$D.git aab
+          cat aab/*.aab.part-* > app.aab 2>/dev/null || cp aab/*.aab app.aab; ls -la app.aab
+          curl -sSL -o bundletool.jar https://github.com/google/bundletool/releases/download/1.18.1/bundletool-all-1.18.1.jar
+          keytool -genkeypair -keystore d.ks -storepass android -keypass android -alias a -keyalg RSA -keysize 2048 -validity 3000 -dname "CN=deneme"
+          java -jar bundletool.jar build-apks --bundle=app.aab --output=app.apks --mode=universal --ks=d.ks --ks-pass=pass:android --ks-key-alias=a --key-pass=pass:android
+          unzip -o -q app.apks universal.apk; ls -la universal.apk
+      - name: KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+      - name: Emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 33
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          cores: 4
+          ram-size: 6144M
+          disk-size: 8G
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          disable-animations: true
+          script: bash dene.sh
+      - name: Sonucu koy
+        if: always()
+        run: |
+          mkdir -p cik; cd cik; ls -la; git init -q -b emu-${{ matrix.is }}; git add -A; git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "deneme ${{ matrix.is }} ${{ github.run_number }}" --allow-empty
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" emu-${{ matrix.is }}
