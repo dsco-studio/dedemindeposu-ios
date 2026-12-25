@@ -246,7 +246,7 @@
  "cayocagi": {
   "paket": "com.dsco.cayocagi",
   "surum": "3.0.0",
-  "enaz_derleme": 41,
+  "enaz_derleme": 42,
   "gorsel": [
    "cayocagi",
    "magaza300"
@@ -527,7 +527,7 @@
  "pirilhali": {
   "paket": "com.dsco.dedemindeposu",
   "surum": "3.0.0",
-  "enaz_derleme": 37,
+  "enaz_derleme": 39,
   "gorsel": [
    "dedemindeposu",
    "magaza300"
