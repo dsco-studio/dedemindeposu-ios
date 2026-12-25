@@ -8,13 +8,13 @@ jobs:
   dene:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    strategy: { fail-fast: false, matrix: { include: [ {is: cay-vk, dal: v3-android} ] } }
+    strategy: { fail-fast: false, matrix: { include: [ {is: uu-vk, dal: uu3-android} ] } }
     steps:
       - uses: actions/checkout@v4
       - name: Paketi hazirla
         run: |
           IS=${{ matrix.is }}; O=${IS%%-*}
-          case $O in hali) D=dedemindeposu; P=com.dsco.dedemindeposu;; cay) D=cayocagi; P=com.dsco.cayocagi;; esac
+          case $O in hali) D=dedemindeposu; P=com.dsco.dedemindeposu;; cay) D=cayocagi; P=com.dsco.cayocagi;; uu) D=ucteuc; P=com.dsco.ucteuc;; vz) D=ucteuc; P=com.dsco.vizir;; esac
           echo "PAKET=$P" >> $GITHUB_ENV; echo "OYUN=$O" >> $GITHUB_ENV; echo "API=${IS##*-}" >> $GITHUB_ENV
           git clone -q --depth 1 -b ${{ matrix.dal }} https://github.com/dsco-studio/$D.git aab
           cat aab/*.aab.part-* > app.aab 2>/dev/null || cp aab/*.aab app.aab; ls -la app.aab
