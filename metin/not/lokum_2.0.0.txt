@@ -2,7 +2,7 @@ What changed in 2.0.0: the whole game is now drawn in 3D (board, sweets, worksho
 
 1. Purpose and audience: Delight Master (Lokum Ustası) is a single-player match-3 puzzle for a general audience, set in an old Turkish delight shop. The player swaps sweets to match three or more, collects the goals of the level within a limited number of moves and earns stars, which rebuild the shop area by area. A gauge fills while playing; when it is full, the player can spin the copper tray left or right and all sweets fall in the new direction.
 
-2. Setup and access: no login is required. Launch the app, tap the large green 'Bölüm 1' (Level 1) button on the home screen, then 'Bölüm 1' on the map and 'OYNA' (Play). The language (Turkish, English, German, Spanish, French, Italian, Portuguese) can be changed in Settings.
+2. Setup and access: no login is required. Launch the app, tap the large turquoise 'Bölüm 1' (Level 1) button on the home screen, then 'Bölüm 1' on the map and 'OYNA' (Play). The language (Turkish, English, German, Spanish, French, Italian, Portuguese) can be changed in Settings.
 
 3. Where to find things: the shop is the 'Çarşı' (Bazaar) button at the bottom left of the home screen. 'Satın almaları geri yükle' (Restore purchases) and the privacy policy are in Settings (the gear button at the top right).
 
