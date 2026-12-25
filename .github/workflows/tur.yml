@@ -1,0 +1,33 @@
+# Ekran turu: hazir web derlemesinde butun pencereleri dil dil acar; tasma/ortusme satirlari konsol.txt'de, goruntuler tur-<is> dalinda.
+name: Ekran turu
+on:
+  push:
+    branches: [tur]
+permissions: { contents: write }
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs: { isler: "${{ steps.l.outputs.isler }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "isler=$(python3 -c 'import json;print(json.dumps(json.load(open("isler.json"))))')" >> $GITHUB_OUTPUT
+  tur:
+    needs: liste
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { is: "${{ fromJson(needs.liste.outputs.isler) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tur
+        run: |
+          IS="${{ matrix.is.ad }}"; O=${IS%%-*}; L=${{ matrix.is.dil }}; case $O in hali) D=dedemindeposu;; cay) D=cayocagi;; esac
+          git clone -q --depth 1 -b v3-webgl https://github.com/dsco-studio/$D.git oyun; git -C oyun log -1 --format=%s
+          sudo mkdir -p /opt/npm-tools && sudo chown $USER /opt/npm-tools && (cd /opt/npm-tools && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i --no-audit --no-fund playwright >/dev/null 2>&1)
+          mkdir -p cik; TAM=1 SURE=2700 NODE_PATH=/opt/npm-tools/node_modules node tur.js oyun cik "${{ matrix.is.adim }}" ${{ matrix.is.boy }} $L 1 || true
+          grep -E "TASMA|ORTU" cik/konsol.txt | head -60
+      - name: Sonucu koy
+        if: always()
+        run: |
+          mkdir -p cik; cd cik; ls | wc -l; git init -q -b tur-${{ matrix.is.ad }}; git add -A; git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "tur ${{ matrix.is.ad }} ${{ github.run_number }}" --allow-empty
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" tur-${{ matrix.is.ad }}
