@@ -1,0 +1,682 @@
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+
+    "memorysetup-bucket-allocator-granularity=16"
+
+    "memorysetup-bucket-allocator-bucket-count=8"
+
+    "memorysetup-bucket-allocator-block-size=4194304"
+
+    "memorysetup-bucket-allocator-block-count=1"
+
+    "memorysetup-main-allocator-block-size=16777216"
+
+    "memorysetup-thread-allocator-block-size=16777216"
+
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+
+    "memorysetup-cache-allocator-block-size=4194304"
+
+    "memorysetup-typetree-allocator-block-size=2097152"
+
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+
+    "memorysetup-profiler-allocator-block-size=16777216"
+
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+
+    "memorysetup-temp-allocator-size-main=4194304"
+
+    "memorysetup-job-temp-allocator-block-size=2097152"
+
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+
+    "memorysetup-temp-allocator-size-background-worker=32768"
+
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+
+CodeReloadManager initialized
+
+Input System module state changed to: Initialized.
+
+[Physics::Module] Initialized fallback backend.
+
+[Physics::Module] Id: 0xdecafbad
+
+Loading player data from data.unity3d
+
+Initialize engine version: 6000.6.12f1 (ab2f669eaf9f)
+
+[EntityIdStore] init: page-table path, blockCount=262144, entitiesPerBlock=1024, top-level=2097152 bytes, sizeof(Block)=16512 (lazily allocated per committed block)
+
+[Subsystems] Discovering subsystems at path UnitySubsystems
+
+Creating WebGL 2.0 context.
+Renderer: WebKit WebGL
+
+Vendor:   WebKit
+
+Version:  OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium))
+
+GLES:     3
+
+ EXT_clip_control EXT_color_buffer_float EXT_color_buffer_half_float EXT_conservative_depth EXT_depth_clamp EXT_disjoint_timer_query_webgl2 EXT_float_blend EXT_polygon_offset_clamp EXT_texture_compression_bptc EXT_texture_compression_rgtc EXT_texture_filter_anisotropic NV_shader_noperspective_interpolation OES_texture_float_linear WEBGL_clip_cull_distance WEBGL_compressed_texture_astc WEBGL_compressed_texture_etc WEBGL_compressed_texture_etc1 WEBGL_compressed_texture_s3tc WEBGL_compressed_texture_s3tc_srgb WEBGL_debug_renderer_info WEBGL_debug_shaders WEBGL_lose_context WEBGL_multi_draw WEBGL_polygon_mode GL_EXT_clip_control GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_conservative_depth GL_EXT_depth_clamp GL_EXT_disjoint_timer_query_webgl2 GL_EXT_float_blend GL_EXT_polygon_offset_clamp GL_EXT_texture_compression_bptc GL_EXT_texture_compression_rgtc GL_EXT_texture_filter_anisotropic GL_NV_shader_noperspective_interpolation GL_OES_texture_float_linear GL_WEBGL_clip_cull_distance GL_WEBGL_co
+
+mpressed_texture_astc GL_WEBGL_compressed_texture_etc GL_WEBGL_compressed_texture_etc1 GL_WEBGL_compressed_texture_s3tc GL_WEBGL_compressed_texture_s3tc_srgb GL_WEBGL_debug_renderer_info GL_WEBGL_debug_shaders GL_WEBGL_lose_context GL_WEBGL_multi_draw GL_WEBGL_polygon_mode
+
+OPENGL LOG: Creating OpenGL ES 3.0 graphics device ; Context level  <OpenGL ES 3.0> ; Context handle 1
+
+[Physics::Module] Selected backend (deferred post-plugins).
+
+[Physics::Module] Name: PhysX
+
+[Physics::Module] Id: 0xf2b8ea05
+
+[Physics::Module] SDK Version: 4.1.2
+
+[Physics::Module] Integration Version: 1.0.0
+
+[Physics::Module] Threading Mode: Single-Threaded
+
+Input System initialize...
+
+UnloadTime: 1.900001 ms
+
+Manual synchronization of Unity Application.persistentDataPath via JS_FileSystem_Sync() is deprecated and will be later removed in a future Unity version. The persistent data directory will be automatically synchronized instead on file modification. Pass config.autoSyncPersistentDataPath = true; to configuration in createUnityInstance() to opt in to the new behavior.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Audio context resumed after 0.491 seconds.
+ORTU_SAY|pt|ana_sayfa|yazi 21|sekil 61|-
+
+ORTU|pt|ana_sayfa|USTTE|Sutun/AnaSayfa/Guvenli/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|O R G A N I Z E    O S    C H Á S
+
+ORTU|pt|ana_sayfa|USTTE|AnaSayfa/Guvenli/Seker/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|300
+
+ORTU|pt|ana_sayfa|USTTE|AnaSayfa/Guvenli/Yildiz/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|0
+
+ORTU|pt|ana_sayfa|USTTE|Hediye/Cekmece/Etiket/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|Presente
+
+ORTU|pt|ana_sayfa|USTTE|Alt/Hediye/Rozet/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|!
+
+ORTU|pt|ana_sayfa|USTTE|Carsi/Cekmece/Etiket/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|Bazar
+
+ORTU|pt|ana_sayfa|USTTE|Koleksiyon/Cekmece/Etiket/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|Coleção
+
+ORTU|pt|ana_sayfa|USTTE|CayDefteri/Cekmece/Etiket/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|Caderno
+
+ORTU|pt|ana_sayfa|USTTE|Alt/CayDefteri/Rozet/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|3
+
+ORTU|pt|ana_sayfa|USTTE|Rozetler/Cekmece/Etiket/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|Medalhas
+
+ORTU|pt|ana_sayfa|USTTE|Alt/GununCayi/Yuz/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|Chá do dia
+
+ORTU|pt|ana_sayfa|USTTE|GununCayi/Yuz/Durum/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|Pronto
+
+ORTU|pt|ana_sayfa|USTTE|Alt/SiraBende/Yuz/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|Minha vez!
+
+ORTU|pt|ana_sayfa|USTTE|SiraBende/Yuz/Durum/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|Novos: 3
+
+ORTU|pt|ana_sayfa|USTTE|Alt/SiparisTahtasi/Yuz/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|Pedido da semana
+
+ORTU|pt|ana_sayfa|USTTE|SiparisTahtasi/Yuz/Durum/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|0 / 30
+
+ORTU|pt|ana_sayfa|USTTE|Tabela/Oyna/Yuz/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|JOGAR
+
+ORTU|pt|ana_sayfa|USTTE|Oyna/Yuz/Yolculuk/Yazi|Arayuz/Sutun/AcilisKapak/Resim|100%|Rize
+
+EKRAN_CEK|pt_ana_sayfa
+
+ORTU_SAY|pt|ana_kilit|yazi 20|sekil 62|-
+
+EKRAN_CEK|pt_ana_kilit
+
+ORTU_SAY|pt|ana_hazir|yazi 21|sekil 60|-
+
+EKRAN_CEK|pt_ana_hazir
+
+ORTU_SAY|pt|yolculuk|yazi 9|sekil 23|Yolculuk
+
+EKRAN_CEK|pt_yolculuk
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|pt|durak_karti|yazi 8|sekil 11|Durak
+
+EKRAN_CEK|pt_durak_karti
+
+ORTU_SAY|pt|bolum_haritasi|yazi 53|sekil 452|Bolumler
+
+ORTU|pt|bolum_haritasi|YAZI|Bolumler/Kart/Zemin/Yazi|Cerceve/Gorunum/Icerik/Yazi=Depois do 150, modo Mestre: níveis conhecidos com cores novas|100%|Jogue de novo para completar suas estrelas
+
+ORTU|pt|bolum_haritasi|SIMGE|B6/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/G(ui_circle)|33%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B6/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/N(ui_circle)|35%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B6/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/Ikon(ic_star)|48%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B6/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G6(ui_circle)|68%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B9/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/G(ui_circle)|33%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B9/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/N(ui_circle)|35%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B9/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/Ikon(ic_star)|48%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B9/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G9(ui_circle)|68%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B12/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/G(ui_circle)|33%|!!
+
+ORTU|pt|bolum_haritasi|SIMGE|B12/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/N(ui_circle)|34%|!!
+
+ORTU|pt|bolum_haritasi|SIMGE|B12/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/Ikon(ic_star)|48%|!!
+
+ORTU|pt|bolum_haritasi|SIMGE|B12/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G12(ui_circle)|68%|!!
+
+ORTU|pt|bolum_haritasi|SIMGE|B18/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/G(ui_circle)|33%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B18/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/N(ui_circle)|35%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B18/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/Ikon(ic_star)|48%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B18/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G18(ui_circle)|68%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B21/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/G(ui_circle)|33%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B21/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/N(ui_circle)|35%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B21/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/Ikon(ic_star)|48%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B21/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G21(ui_circle)|68%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B24/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/G(ui_circle)|33%|!!
+
+ORTU|pt|bolum_haritasi|SIMGE|B24/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/N(ui_circle)|34%|!!
+
+ORTU|pt|bolum_haritasi|SIMGE|B24/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/Ikon(ic_star)|48%|!!
+
+ORTU|pt|bolum_haritasi|SIMGE|B24/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G24(ui_circle)|68%|!!
+
+ORTU|pt|bolum_haritasi|SIMGE|B30/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/G(ui_circle)|33%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B30/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/N(ui_circle)|35%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B30/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/Ikon(ic_star)|48%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B30/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G30(ui_circle)|68%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B33/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/G(ui_circle)|33%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B33/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/N(ui_circle)|35%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B33/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/Ikon(ic_star)|48%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B33/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G33(ui_circle)|68%|!
+
+ORTU|pt|bolum_haritasi|SIMGE|B36/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/G(ui_circle)|33%|!!
+
+ORTU|pt|bolum_haritasi|SIMGE|B36/Yuz/Zor/Yazi|Gorunum/Icerik/Yol/N(ui_circle)|34%|!!
+
+ORTU|pt|bolum_haritasi|SIMGE|B36/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/Ikon(ic_star)|48%|!!
+
+ORTU|pt|bolum_haritasi|SIMGE|B36/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G36(ui_circle)|68%|!!
+
+EKRAN_CEK|pt_bolum_haritasi
+
+ORTU_SAY|pt|carsi|yazi 23|sekil 77|Carsi
+
+EKRAN_CEK|pt_carsi
+
+ORTU_SAY|pt|hediye|yazi 63|sekil 126|Hediye
+
+EKRAN_CEK|pt_hediye
+
+ORTU_SAY|pt|ayarlar|yazi 27|sekil 47|Ayarlar
+
+EKRAN_CEK|pt_ayarlar
+
+ORTU_SAY|pt|diller|yazi 9|sekil 12|Diller
+
+EKRAN_CEK|pt_diller
+
+ORTU_SAY|pt|siparis|yazi 16|sekil 34|Siparis
+
+EKRAN_CEK|pt_siparis
+
+ORTU_SAY|pt|ana_siparis|yazi 21|sekil 60|-
+
+EKRAN_CEK|pt_ana_siparis
+
+ORTU_SAY|pt|istatistik|yazi 29|sekil 35|Istatistikler
+
+EKRAN_CEK|pt_istatistik
+
+ORTU_SAY|pt|rozetler|yazi 38|sekil 62|Rozetler
+
+EKRAN_CEK|pt_rozetler
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|pt|rozet_bandi|yazi 24|sekil 65|-
+
+ORTU|pt|rozet_bandi|USTTE|AnaSayfa/Guvenli/Seker/Yazi|Sutun/RozetBandi/Bant/Zemin(ui_pill)|45%|300
+
+ORTU|pt|rozet_bandi|USTTE|AnaSayfa/Guvenli/Seker/Yazi|Sutun/RozetBandi/Bant/Cerceve(ui_pill_border)|59%|300
+
+ORTU|pt|rozet_bandi|USTTE|AnaSayfa/Guvenli/Yildiz/Yazi|Sutun/RozetBandi/Bant/Zemin(ui_pill)|100%|0
+
+ORTU|pt|rozet_bandi|USTTE|AnaSayfa/Guvenli/Yildiz/Yazi|Sutun/RozetBandi/Bant/Cerceve(ui_pill_border)|100%|0
+
+ORTU|pt|rozet_bandi|YAZI|AnaSayfa/Guvenli/Yildiz/Yazi|Sutun/RozetBandi/Bant/Yazi=Nova medalha: Mestre colecionador|85%|0
+
+ORTU|pt|rozet_bandi|SIMGE|Sutun/RozetBandi/Bant/Yazi|AnaSayfa/Guvenli/Seker/Ikon(ic_sugar)|49%|+300
+
+ORTU|pt|rozet_bandi|SIMGE|Sutun/RozetBandi/Bant/Yazi|AnaSayfa/Guvenli/Yildiz/Ikon(ic_star)|10%|Nova medalha: Mestre colecionador
+
+EKRAN_CEK|pt_rozet_bandi
+
+ORTU_SAY|pt|koleksiyon|yazi 15|sekil 38|Koleksiyon
+
+EKRAN_CEK|pt_koleksiyon
+
+ORTU_SAY|pt|cay_kitabi|yazi 23|sekil 41|CayDefteri
+
+EKRAN_CEK|pt_cay_kitabi
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|pt|cay_karti|yazi 4|sekil 5|DefterSayfasi
+
+EKRAN_CEK|pt_cay_karti
+
+ORTU_SAY|pt|nasil_oynanir|yazi 3|sekil 27|NasilOynanir
+
+EKRAN_CEK|pt_nasil_oynanir
+
+ORTU_SAY|pt|tanitim0|yazi 3|sekil 13|Tanitim
+
+EKRAN_CEK|pt_tanitim0
+
+ORTU_SAY|pt|tanitim1|yazi 5|sekil 17|Tanitim
+
+EKRAN_CEK|pt_tanitim1
+
+ORTU_SAY|pt|tanitim2|yazi 5|sekil 15|Tanitim
+
+EKRAN_CEK|pt_tanitim2
+
+ORTU_SAY|pt|tanitim3|yazi 3|sekil 17|Tanitim
+
+EKRAN_CEK|pt_tanitim3
+
+ORTU_SAY|pt|tanitim4|yazi 3|sekil 15|Tanitim
+
+EKRAN_CEK|pt_tanitim4
+
+ORTU_SAY|pt|tanitim5|yazi 4|sekil 17|Tanitim
+
+EKRAN_CEK|pt_tanitim5
+
+ORTU_SAY|pt|tanitim6|yazi 6|sekil 16|Tanitim
+
+EKRAN_CEK|pt_tanitim6
+
+ORTU_SAY|pt|gunun_cayi|yazi 7|sekil 24|GununCayi
+
+EKRAN_CEK|pt_gunun_cayi
+
+ORTU_SAY|pt|gunun_cayi_kazan|yazi 8|sekil 23|GununCayiKazandin
+
+EKRAN_CEK|pt_gunun_cayi_kazan
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|pt|kazandin|yazi 8|sekil 27|Kazandin
+
+EKRAN_CEK|pt_kazandin
+
+ORTU_SAY|pt|kutlama|yazi 4|sekil 8|KilometreTasi
+
+EKRAN_CEK|pt_kutlama
+
+TASMA|pt|oyun|Pencereler/Soru/Kart/Zemin/Yazi|2/1|58|740x80|Seus movimentos são limitados!
+
+ORTU_SAY|pt|oyun|yazi 3|sekil 2|Soru
+
+EKRAN_CEK|pt_oyun
+
+Coroutine couldn't be started because the the game object 'AnaSayfa' is inactive!
+
+ORTU_SAY|pt|oyun_zor|yazi 16|sekil 43|-
+
+EKRAN_CEK|pt_oyun_zor
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Coroutine couldn't be started because the the game object 'AnaSayfa' is inactive!
+
+ORTU_SAY|pt|oyun_cokzor|yazi 3|sekil 13|Tanitim
+
+EKRAN_CEK|pt_oyun_cokzor
+
+Coroutine couldn't be started because the the game object 'AnaSayfa' is inactive!
+
+ORTU_SAY|pt|oyun_bugu|yazi 3|sekil 13|Tanitim
+
+EKRAN_CEK|pt_oyun_bugu
+
+Coroutine couldn't be started because the the game object 'AnaSayfa' is inactive!
+
+ORTU_SAY|pt|oyun_seker|yazi 5|sekil 15|Tanitim
+
+EKRAN_CEK|pt_oyun_seker
+
+Coroutine couldn't be started because the the game object 'AnaSayfa' is inactive!
+
+ORTU_SAY|pt|oyun_kapak|yazi 3|sekil 17|Tanitim
+
+EKRAN_CEK|pt_oyun_kapak
+
+Coroutine couldn't be started because the the game object 'AnaSayfa' is inactive!
+
+ORTU_SAY|pt|oyun_demleme|yazi 4|sekil 17|Tanitim
+
+EKRAN_CEK|pt_oyun_demleme
+
+Coroutine couldn't be started because the the game object 'AnaSayfa' is inactive!
+
+ORTU_SAY|pt|oyun_buyuk|yazi 3|sekil 13|Tanitim
+
+EKRAN_CEK|pt_oyun_buyuk
+
+Coroutine couldn't be started because the the game object 'AnaSayfa' is inactive!
+
+ORTU_SAY|pt|oyun_karma1|yazi 12|sekil 33|-
+
+EKRAN_CEK|pt_oyun_karma1
+
+Coroutine couldn't be started because the the game object 'AnaSayfa' is inactive!
+
+ORTU_SAY|pt|oyun_karma2|yazi 12|sekil 33|-
+
+EKRAN_CEK|pt_oyun_karma2
+
+ORTU_SAY|pt|harita_karma|yazi 64|sekil 516|Bolumler
+
+ORTU|pt|harita_karma|USTTE|Bolumler/Kart/Zemin/Yazi|Cerceve/Gorunum/Icerik/G289(ui_circle)|12%|Jogue de novo para completar suas estrelas
+
+ORTU|pt|harita_karma|USTTE|Bolumler/Kart/Zemin/Yazi|Gorunum/Icerik/B289/Yuz(node_locked)|22%|Jogue de novo para completar suas estrelas
+
+EKRAN_CEK|pt_harita_karma
+
+ORTU_SAY|pt|buyuk_ayarlar|yazi 27|sekil 47|Ayarlar
+
+EKRAN_CEK|pt_buyuk_ayarlar
+
+ORTU_SAY|pt|buyuk_carsi|yazi 23|sekil 77|Carsi
+
+EKRAN_CEK|pt_buyuk_carsi
+
+ORTU_SAY|pt|buyuk_hediye|yazi 63|sekil 174|Hediye
+
+ORTU|pt|buyuk_hediye|USTTE|Zemin/Gun0/Gun/Yazi|Kart/Zemin/Gun0/Ortu(ui_card2)|100%|1
+
+ORTU|pt|buyuk_hediye|USTTE|Kart/Zemin/Gun0/Yazi|Kart/Zemin/Gun0/Ortu(ui_card2)|100%|50
+
+ORTU|pt|buyuk_hediye|USTTE|Zemin/Gun1/Gun/Yazi|Kart/Zemin/Gun1/Ortu(ui_card2)|100%|2
+
+ORTU|pt|buyuk_hediye|USTTE|Kart/Zemin/Gun1/Yazi|Kart/Zemin/Gun1/Ortu(ui_card2)|100%|×1
+
+ORTU|pt|buyuk_hediye|USTTE|Zemin/Gun2/Gun/Yazi|Kart/Zemin/Gun2/Ortu(ui_card2)|100%|3
+
+ORTU|pt|buyuk_hediye|USTTE|Kart/Zemin/Gun2/Yazi|Kart/Zemin/Gun2/Ortu(ui_card2)|100%|60
+
+ORTU|pt|buyuk_hediye|USTTE|Zemin/Gun3/Gun/Yazi|Kart/Zemin/Gun3/Ortu(ui_card2)|100%|4
+
+ORTU|pt|buyuk_hediye|USTTE|Kart/Zemin/Gun3/Yazi|Kart/Zemin/Gun3/Ortu(ui_card2)|100%|×1
+
+ORTU|pt|buyuk_hediye|USTTE|Zemin/Gun4/Gun/Yazi|Kart/Zemin/Gun4/Ortu(ui_card2)|100%|5
+
+ORTU|pt|buyuk_hediye|USTTE|Kart/Zemin/Gun4/Yazi|Kart/Zemin/Gun4/Ortu(ui_card2)|100%|70
+
+ORTU|pt|buyuk_hediye|USTTE|Zemin/Gun5/Gun/Yazi|Kart/Zemin/Gun5/Ortu(ui_card2)|100%|6
+
+ORTU|pt|buyuk_hediye|USTTE|Kart/Zemin/Gun5/Yazi|Kart/Zemin/Gun5/Ortu(ui_card2)|100%|×1
+
+ORTU|pt|buyuk_hediye|USTTE|Zemin/Gun6/Gun/Yazi|Kart/Zemin/Gun6/Ortu(ui_card2)|100%|7
+
+ORTU|pt|buyuk_hediye|USTTE|Kart/Zemin/Gun6/Yazi|Kart/Zemin/Gun6/Ortu(ui_card2)|100%|150
+
+ORTU|pt|buyuk_hediye|USTTE|Zemin/Gun7/Gun/Yazi|Kart/Zemin/Gun7/Ortu(ui_card2)|100%|8
+
+ORTU|pt|buyuk_hediye|USTTE|Kart/Zemin/Gun7/Yazi|Kart/Zemin/Gun7/Ortu(ui_card2)|100%|60
+
+ORTU|pt|buyuk_hediye|USTTE|Zemin/Gun8/Gun/Yazi|Kart/Zemin/Gun8/Ortu(ui_card2)|100%|9
+
+ORTU|pt|buyuk_hediye|USTTE|Kart/Zemin/Gun8/Yazi|Kart/Zemin/Gun8/Ortu(ui_card2)|100%|×1
+
+ORTU|pt|buyuk_hediye|USTTE|Zemin/Gun9/Gun/Yazi|Kart/Zemin/Gun9/Ortu(ui_card2)|100%|10
+
+ORTU|pt|buyuk_hediye|USTTE|Kart/Zemin/Gun9/Yazi|Kart/Zemin/Gun9/Ortu(ui_card2)|100%|70
+
+ORTU|pt|buyuk_hediye|USTTE|Zemin/Gun10/Gun/Yazi|Kart/Zemin/Gun10/Ortu(ui_card2)|100%|11
+
+ORTU|pt|buyuk_hediye|USTTE|Kart/Zemin/Gun10/Yazi|Kart/Zemin/Gun10/Ortu(ui_card2)|100%|×2
+
+ORTU|pt|buyuk_hediye|USTTE|Zemin/Gun11/Gun/Yazi|Kart/Zemin/Gun11/Ortu(ui_card2)|100%|12
+
+ORTU|pt|buyuk_hediye|USTTE|Kart/Zemin/Gun11/Yazi|Kart/Zemin/Gun11/Ortu(ui_card2)|100%|80
+
+EKRAN_CEK|pt_buyuk_hediye
+
+ORTU_SAY|pt|buyuk_siparis|yazi 16|sekil 34|Siparis
+
+EKRAN_CEK|pt_buyuk_siparis
+
+ORTU_SAY|pt|buyuk_nasil|yazi 3|sekil 27|NasilOynanir
+
+EKRAN_CEK|pt_buyuk_nasil
+
+ORTU_SAY|pt|buyuk_gunun|yazi 7|sekil 24|GununCayi
+
+EKRAN_CEK|pt_buyuk_gunun
+
+ORTU_SAY|pt|buyuk_kazandin|yazi 8|sekil 27|Kazandin
+
+EKRAN_CEK|pt_buyuk_kazandin
+
+ORTU_SAY|pt|buyuk_ana|yazi 22|sekil 61|-
+
+EKRAN_CEK|pt_buyuk_ana
+
+ORTU_SAY|pt|buyuk_oyun|yazi 11|sekil 32|-
+
+EKRAN_CEK|pt_buyuk_oyun
+
+ORTU_SAY|pt|buyuk_son|yazi 22|sekil 61|-
+
+EKRAN_CEK|pt_buyuk_son
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|pt|hamle_bitti|yazi 7|sekil 12|HamleBitti
+
+EKRAN_CEK|pt_hamle_bitti
+
+ORTU_SAY|pt|sira_kart|yazi 12|sekil 24|SiraAnlatim
+
+EKRAN_CEK|pt_sira_kart
+
+ORTU_SAY|pt|sira_davet|yazi 8|sekil 19|SiraAnlatim
+
+EKRAN_CEK|pt_sira_davet
+
+ORTU_SAY|pt|sira_oyun|yazi 16|sekil 48|-
+
+EKRAN_CEK|pt_sira_oyun
+
+ORTU_SAY|pt|sira_oyun9|yazi 21|sekil 68|-
+
+EKRAN_CEK|pt_sira_oyun9
+
+ORTU_SAY|pt|sira_kazan|yazi 9|sekil 26|SiraKazandin
+
+EKRAN_CEK|pt_sira_kazan
+
+ORTU_SAY|pt|sira_ana|yazi 22|sekil 61|-
+
+EKRAN_CEK|pt_sira_ana
+
+ORTU_SAY|pt|sira_panel|yazi 35|sekil 102|SiraBolumleri
+
+EKRAN_CEK|pt_sira_panel
+
+ORTU_SAY|pt|onay|yazi 5|sekil 7|Onay
+
+EKRAN_CEK|pt_onay
+
+ORTU_SAY|pt|ogretici|yazi 12|sekil 40|-
+
+EKRAN_CEK|pt_ogretici
+
+ORTU_SAY|pt|ogretici2|yazi 12|sekil 41|-
+
+EKRAN_CEK|pt_ogretici2
+
+Coroutine couldn't be started because the the game object 'AnaSayfa' is inactive!
+
+ORTU_SAY|pt|magaza_oyun1|yazi 12|sekil 33|-
+
+EKRAN_CEK|pt_magaza_oyun1
+
+Coroutine couldn't be started because the the game object 'AnaSayfa' is inactive!
+
+ORTU_SAY|pt|magaza_oyun2|yazi 11|sekil 32|-
+
+EKRAN_CEK|pt_magaza_oyun2
+
+Coroutine couldn't be started because the the game object 'AnaSayfa' is inactive!
+
+VSAHNE|seker
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|pt|magaza_oyun3|yazi 11|sekil 32|-
+
+EKRAN_CEK|pt_magaza_oyun3
+
+ORTU_SAY|pt|magaza_ana|yazi 22|sekil 61|-
+
+EKRAN_CEK|pt_magaza_ana
+
+ORTU_SAY|pt|magaza_yolculuk|yazi 7|sekil 24|Yolculuk
+
+EKRAN_CEK|pt_magaza_yolculuk
+
+ORTU_SAY|pt|magaza_harita|yazi 78|sekil 692|Bolumler
+
+ORTU|pt|magaza_harita|USTTE|Kart/Zemin/Yildiz/Yazi|Gorunum/Icerik/B220/Yuz(node_locked)|66%|604/1500
+
+ORTU|pt|magaza_harita|YAZI|Kart/Zemin/Yildiz/Yazi|Icerik/B220/Yuz/Yazi=220|15%|604/1500
+
+ORTU|pt|magaza_harita|USTTE|Bolumler/Kart/Zemin/Yazi|Gorunum/Icerik/B219/Yuz(node_locked)|22%|Jogue de novo para completar suas estrelas
+
+ORTU|pt|magaza_harita|SIMGE|B162/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G162(ui_circle)|68%|!
+
+ORTU|pt|magaza_harita|SIMGE|B165/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G165(ui_circle)|68%|!
+
+ORTU|pt|magaza_harita|SIMGE|B168/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G168(ui_circle)|68%|!!
+
+ORTU|pt|magaza_harita|SIMGE|B174/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G174(ui_circle)|68%|!
+
+ORTU|pt|magaza_harita|SIMGE|B177/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G177(ui_circle)|68%|!
+
+ORTU|pt|magaza_harita|SIMGE|B180/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G180(ui_circle)|68%|!!
+
+ORTU|pt|magaza_harita|SIMGE|B186/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G186(ui_circle)|68%|!
+
+ORTU|pt|magaza_harita|SIMGE|B189/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G189(ui_circle)|68%|!
+
+ORTU|pt|magaza_harita|SIMGE|B192/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G192(ui_circle)|68%|!!
+
+ORTU|pt|magaza_harita|SIMGE|B198/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G198(ui_circle)|68%|!
+
+ORTU|pt|magaza_harita|SIMGE|B201/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G201(ui_circle)|68%|!
+
+ORTU|pt|magaza_harita|SIMGE|B204/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G204(ui_circle)|68%|!!
+
+ORTU|pt|magaza_harita|SIMGE|B210/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G210(ui_circle)|68%|!
+
+ORTU|pt|magaza_harita|SIMGE|B213/Yuz/Zor/Yazi|Cerceve/Gorunum/Icerik/G213(ui_circle)|68%|!
+
+EKRAN_CEK|pt_magaza_harita
+
+ORTU_SAY|pt|magaza_siparis|yazi 16|sekil 35|Siparis
+
+EKRAN_CEK|pt_magaza_siparis
+
+ORTU_SAY|pt|magaza_koleksiyon|yazi 15|sekil 34|Koleksiyon
+
+EKRAN_CEK|pt_magaza_koleksiyon
+
+ORTU_SAY|pt|kol_masa|yazi 15|sekil 34|Koleksiyon
+
+EKRAN_CEK|pt_kol_masa
+
+ORTU_SAY|pt|kol_sus|yazi 15|sekil 34|Koleksiyon
+
+EKRAN_CEK|pt_kol_sus
+
+ORTU_SAY|pt|kol_bardak|yazi 14|sekil 34|Koleksiyon
+
+EKRAN_CEK|pt_kol_bardak
+
+ORTU_SAY|pt|kol_oyun1|yazi 11|sekil 32|-
+
+EKRAN_CEK|pt_kol_oyun1
+
+ORTU_SAY|pt|kol_ana1|yazi 22|sekil 61|-
+
+EKRAN_CEK|pt_kol_ana1
+
+ORTU_SAY|pt|kol_oyun2|yazi 11|sekil 32|-
+
+EKRAN_CEK|pt_kol_oyun2
+
+ORTU_SAY|pt|kol_ana2|yazi 22|sekil 61|-
+
+EKRAN_CEK|pt_kol_ana2
+
+ORTU_SAY|pt|kol_ana3|yazi 22|sekil 61|-
+
+EKRAN_CEK|pt_kol_ana3
+
+ORTU_SAY|pt|magaza_hediye|yazi 63|sekil 174|Hediye
+
+EKRAN_CEK|pt_magaza_hediye
+
+ORTU_SAY|pt|magaza_kazan|yazi 8|sekil 27|Kazandin
+
+EKRAN_CEK|pt_magaza_kazan
+
+ORTU_BITTI|105
+
+TASMA_BITTI|1
