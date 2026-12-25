@@ -1,6 +1,6 @@
 #!/bin/bash
 # emulatorde: kur, ac, goruntu al, dokun, hata kaydi
-mkdir -p cik; adb shell getprop ro.product.cpu.abilist; adb install -r universal.apk || { echo KURULAMADI > cik/sonuc.txt; exit 0; }
+mkdir -p cik; adb shell getprop ro.product.cpu.abilist | tee cik/abi.txt; adb install -r universal.apk || { echo KURULAMADI > cik/sonuc.txt; exit 0; }
 adb shell settings put global window_animation_scale 0; adb logcat -c
 EK=""; [ "$API" = gl ] && EK='-e unity -force-gles31'
 adb shell am start -W -n $PAKET/com.unity3d.player.UnityPlayerActivity $EK || adb shell monkey -p $PAKET -c android.intent.category.LAUNCHER 1

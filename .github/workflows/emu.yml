@@ -8,7 +8,7 @@ jobs:
   dene:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    strategy: { fail-fast: false, matrix: { is: [hali-vk, hali-gl, cay-vk, cay-gl] } }
+    strategy: { fail-fast: false, matrix: { include: [ {is: hali-vk, api: 30, hedef: google_apis}, {is: cay-vk, api: 30, hedef: google_apis}, {is: hali-gl, api: 33, hedef: google_apis_playstore}, {is: cay-gl, api: 33, hedef: google_apis_playstore} ] } }
     steps:
       - uses: actions/checkout@v4
       - name: Paketi hazirla
@@ -29,8 +29,8 @@ jobs:
       - name: Emulator
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 33
-          target: google_apis
+          api-level: ${{ matrix.api }}
+          target: ${{ matrix.hedef }}
           arch: x86_64
           profile: pixel_6
           cores: 4
