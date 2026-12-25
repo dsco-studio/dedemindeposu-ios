@@ -13,10 +13,11 @@ t(){ adb shell input tap $((X*$1/1000)) $((Y*$2/1000)); sleep ${4:-7}; [ -n "$3"
 s(){ adb shell input swipe $((X*$1/1000)) $((Y*$2/1000)) $((X*$3/1000)) $((Y*$4/1000)) ${5:-1400}; }
 geri(){ adb shell input keyevent 4; sleep ${2:-4}; cek $1; }
 case $OYUN in
- cay)  # Bolum 1: 1->3, 2->1, 3->2
-  t 228 560 b1 3; t 760 560 b2 9; t 492 560 b3 3; t 228 560 b4 9; t 760 560 b5 3; t 492 560 b6 14; sleep 8; cek b7; geri g1 6; geri g2 5; geri g3 3; geri g4 4;;
+ cay)  # ana sayfa -> OYNA -> Bolum 1: 1->3, 2->1, 3->2 -> kazandin -> sonraki bolum -> geri (ev) -> geri (sorar) -> geri (cikar)
+  t 500 630 o1 14; cek o2
+  t 228 560 b1 4; t 760 560 b2 10; t 492 560 b3 4; t 228 560 b4 10; t 760 560 b5 4; t 492 560 b6 12; sleep 8; cek b7; sleep 8; cek b8; t 500 760 c1 12; sleep 6; cek c2; geri g1 8; geri g2 3; geri g3 3; sleep 3; geri g4 2; geri g5 4;;
  hali)
-  for y in 330 370 410 450 490 530 570; do s 200 $y 800 $((y+20)); s 800 $((y+20)) 200 $((y+38)); done; sleep 4; cek b1
-  for y in 330 370 410 450 490 530 570; do s 200 $y 800 $((y+20)); s 800 $((y+20)) 200 $((y+38)); done; sleep 12; cek b2; sleep 10; cek b3; geri g1 6; geri g2 5; geri g3 3; geri g4 4;;
+  t 820 845 o1 16; cek o2; sleep 8; cek o3
+  for k in 1 2; do for y in 300 335 370 405 440 475 510 545 580 615; do s 120 $y 860 $((y+12)) 900; s 860 $((y+12)) 120 $((y+24)) 900; done; sleep 3; cek b$k; done; sleep 14; cek b3; sleep 10; cek b4; t 500 760 c1 12; geri g1 8; geri g2 3; geri g3 3; sleep 3; geri g4 2; geri g5 4;;
 esac
 adb logcat -d > cik/log.txt; grep -E "Unity|AndroidRuntime|DEBUG|FATAL|libc|Vulkan" cik/log.txt | head -400 > cik/unity.txt; adb shell dumpsys meminfo $PAKET | head -40 > cik/bellek.txt; gzip -9 cik/log.txt; exit 0
