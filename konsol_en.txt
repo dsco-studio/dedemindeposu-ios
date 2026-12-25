@@ -1,0 +1,424 @@
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+
+    "memorysetup-bucket-allocator-granularity=16"
+
+    "memorysetup-bucket-allocator-bucket-count=8"
+
+    "memorysetup-bucket-allocator-block-size=4194304"
+
+    "memorysetup-bucket-allocator-block-count=1"
+
+    "memorysetup-main-allocator-block-size=16777216"
+
+    "memorysetup-thread-allocator-block-size=16777216"
+
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+
+    "memorysetup-cache-allocator-block-size=4194304"
+
+    "memorysetup-typetree-allocator-block-size=2097152"
+
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+
+    "memorysetup-profiler-allocator-block-size=16777216"
+
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+
+    "memorysetup-temp-allocator-size-main=4194304"
+
+    "memorysetup-job-temp-allocator-block-size=2097152"
+
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+
+    "memorysetup-temp-allocator-size-background-worker=32768"
+
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+
+CodeReloadManager initialized
+
+Input System module state changed to: Initialized.
+
+[Physics::Module] Initialized fallback backend.
+
+[Physics::Module] Id: 0xdecafbad
+
+Loading player data from data.unity3d
+
+Initialize engine version: 6000.6.12f1 (ab2f669eaf9f)
+
+[EntityIdStore] init: page-table path, blockCount=262144, entitiesPerBlock=1024, top-level=2097152 bytes, sizeof(Block)=16512 (lazily allocated per committed block)
+
+[Subsystems] Discovering subsystems at path UnitySubsystems
+
+Creating WebGL 2.0 context.
+Renderer: WebKit WebGL
+
+Vendor:   WebKit
+
+Version:  OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium))
+
+GLES:     3
+
+ EXT_clip_control EXT_color_buffer_float EXT_color_buffer_half_float EXT_conservative_depth EXT_depth_clamp EXT_disjoint_timer_query_webgl2 EXT_float_blend EXT_polygon_offset_clamp EXT_texture_compression_bptc EXT_texture_compression_rgtc EXT_texture_filter_anisotropic NV_shader_noperspective_interpolation OES_texture_float_linear WEBGL_clip_cull_distance WEBGL_compressed_texture_astc WEBGL_compressed_texture_etc WEBGL_compressed_texture_etc1 WEBGL_compressed_texture_s3tc WEBGL_compressed_texture_s3tc_srgb WEBGL_debug_renderer_info WEBGL_debug_shaders WEBGL_lose_context WEBGL_multi_draw WEBGL_polygon_mode GL_EXT_clip_control GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_conservative_depth GL_EXT_depth_clamp GL_EXT_disjoint_timer_query_webgl2 GL_EXT_float_blend GL_EXT_polygon_offset_clamp GL_EXT_texture_compression_bptc GL_EXT_texture_compression_rgtc GL_EXT_texture_filter_anisotropic GL_NV_shader_noperspective_interpolation GL_OES_texture_float_linear GL_WEBGL_clip_cull_distance GL_WEBGL_co
+
+mpressed_texture_astc GL_WEBGL_compressed_texture_etc GL_WEBGL_compressed_texture_etc1 GL_WEBGL_compressed_texture_s3tc GL_WEBGL_compressed_texture_s3tc_srgb GL_WEBGL_debug_renderer_info GL_WEBGL_debug_shaders GL_WEBGL_lose_context GL_WEBGL_multi_draw GL_WEBGL_polygon_mode
+
+OPENGL LOG: Creating OpenGL ES 3.0 graphics device ; Context level  <OpenGL ES 3.0> ; Context handle 1
+
+[Physics::Module] Selected backend (deferred post-plugins).
+
+[Physics::Module] Name: PhysX
+
+[Physics::Module] Id: 0xf2b8ea05
+
+[Physics::Module] SDK Version: 4.1.2
+
+[Physics::Module] Integration Version: 1.0.0
+
+[Physics::Module] Threading Mode: Single-Threaded
+
+Input System initialize...
+
+UnloadTime: 2.200000 ms
+
+Manual synchronization of Unity Application.persistentDataPath via JS_FileSystem_Sync() is deprecated and will be later removed in a future Unity version. The persistent data directory will be automatically synchronized instead on file modification. Pass config.autoSyncPersistentDataPath = true; to configuration in createUnityInstance() to opt in to the new behavior.
+Audio context resumed after 0.296 seconds.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+NotSupportedError: screen.orientation.lock() is not available on this device.
+GUZEL|40|190056|140
+
+VSES|sfx_kaydir|0.600|1.036
+
+VSES|sfx_surahi|0.850|1.000
+
+VSES|sfx_patla|0.750|1.000
+
+VSES|sfx_kavanoz|0.700|0.989
+
+VSES|sfx_oklava|0.800|1.011
+
+VSES|sfx_kasik|0.750|0.981
+
+VSES|sfx_bomba|0.950|0.979
+
+VSES|sfx_patla_2|0.750|1.060
+
+VSES|sfx_kavanoz|0.700|1.054
+
+VSES|sfx_sandik|0.850|1.000
+
+VSES|sfx_bomba|0.950|1.010
+
+VSES|sfx_patla_3|0.750|1.120
+
+VSES|sfx_ozel|0.700|1.034
+
+VSES|sfx_patla|0.750|1.180
+
+VSES|sfx_kavanoz|0.700|0.997
+
+VSES|sfx_ozel|0.700|0.996
+
+VSES|sfx_patla_2|0.750|1.240
+
+VSES|sfx_ozel|0.700|1.028
+
+VSES|sfx_patla_3|0.750|1.300
+
+VSES|sfx_ozel|0.700|0.967
+
+GUZELCEVIR|40|14976247|77|True
+
+VSES|sfx_cevir|0.900|1.000
+
+VSES|sfx_patla|0.750|1.000
+
+VSES|sfx_kavanoz|0.700|1.016
+
+VSES|sfx_bomba|0.950|0.990
+
+VSES|sfx_kasik|0.750|0.987
+
+VSES|sfx_patla_2|0.750|1.060
+
+VSES|sfx_kavanoz|0.700|0.953
+
+VSES|sfx_sandik|0.850|1.000
+
+VSES|sfx_hedef|0.800|1.000
+
+VSES|sfx_ozel|0.700|1.033
+
+VSES|sfx_oklava|0.800|0.961
+
+VSES|sfx_patla_3|0.750|1.120
+
+VSES|sfx_ozel|0.700|1.002
+
+VSES|sfx_patla|0.750|1.180
+
+VSES|sfx_ozel|0.700|0.977
+
+GUZEL|30|7919|70
+
+VSES|sfx_kaydir|0.600|0.980
+
+VSES|sfx_surahi|0.850|1.000
+
+VSES|sfx_oklava|0.800|0.965
+
+VSES|sfx_bomba|0.950|0.996
+
+VSES|sfx_kasik|0.750|0.988
+
+VSES|sfx_patla_2|0.750|1.000
+
+VSES|sfx_bal|0.750|1.057
+
+VSES|sfx_hedef|0.800|1.000
+
+VSES|sfx_bomba|0.950|1.037
+
+VSES|sfx_oklava|0.800|0.964
+
+VSES|sfx_patla_3|0.750|1.060
+
+VSES|sfx_ozel|0.700|1.001
+
+VSES|sfx_patla|0.750|1.120
+
+GUZEL|420|31676|70
+
+VSES|sfx_kaydir|0.600|0.974
+
+VSES|sfx_patla_2|0.750|1.060
+
+VSES|sfx_kutu|0.750|0.978
+
+VSES|sfx_ozel|0.700|0.970
+
+VSES|sfx_oklava|0.800|0.987
+
+VSES|sfx_kasik|0.750|0.987
+
+VSES|sfx_bomba|0.950|0.961
+
+VSES|sfx_patla_3|0.750|1.120
+
+VSES|sfx_kutu_2|0.750|1.019
+
+VSES|sfx_guvercin|0.800|1.000
+
+VSES|sfx_kasik|0.750|1.024
+
+VSES|sfx_oklava|0.800|1.015
+
+VSES|sfx_bomba|0.950|0.981
+
+VSES|sfx_patla|0.750|1.180
+
+VSES|sfx_kutu|0.750|0.982
+
+VSES|sfx_degirmen|0.750|1.100
+
+VSES|sfx_ozel|0.700|1.010
+
+VSES|sfx_patla_2|0.750|1.240
+
+VSES|sfx_kutu_2|0.750|0.974
+
+VSES|sfx_degirmen|0.750|1.100
+
+VSES|sfx_ozel|0.700|1.020
+
+VSES|sfx_patla_3|0.750|1.300
+
+VSES|sfx_kutu|0.750|0.968
+
+VSES|sfx_degirmen|0.750|1.100
+
+VSES|sfx_guvercin|0.400|1.120
+
+VSES|sfx_hedef|0.800|1.000
+
+VSES|sfx_ozel|0.500|0.880
+
+VSES|sfx_ozel|0.500|0.915
+
+VSES|sfx_ozel|0.500|0.950
+
+VSES|sfx_ozel|0.500|0.985
+
+VSES|sfx_ozel|0.500|1.020
+
+VSES|sfx_ozel|0.500|1.055
+
+VSES|sfx_ozel|0.500|1.090
+
+VSES|sfx_ozel|0.500|1.125
+
+VSES|sfx_ozel|0.500|1.160
+
+VSES|sfx_ozel|0.500|1.195
+
+VSES|sfx_ozel|0.500|1.230
+
+VSES|sfx_ozel|0.500|1.265
+
+VSES|sfx_ozel|0.500|1.300
+
+VSES|sfx_ozel|0.500|1.335
+
+VSES|sfx_ozel|0.500|1.370
+
+VSES|sfx_ozel|0.500|1.370
+
+VSES|sfx_ozel|0.500|1.370
+
+VSES|sfx_ozel|0.500|1.370
+
+VSES|sfx_ozel|0.500|1.370
+
+VSES|sfx_ozel|0.500|1.370
+
+VSES|sfx_ozel|0.500|1.370
+
+VSES|sfx_oklava|0.800|0.964
+
+VSES|sfx_kasik|0.750|0.991
+
+VSES|sfx_bomba|0.950|0.983
+
+VSES|sfx_surahi|0.850|1.000
+
+VSES|sfx_patla|0.750|1.000
+
+VSES|sfx_kutu_2|0.750|1.015
+
+VSES|sfx_oklava|0.800|1.002
+
+VSES|sfx_patla_2|0.750|1.000
+
+VSES|sfx_patla_3|0.750|1.060
+
+VSES|sfx_kazan|0.950|1.000
+
+VSES|sfx_yildiz|0.850|1.000
+
+VSES|sfx_altin|0.750|1.000
+
+VSES|sfx_altin|0.750|1.000
+
+VSES|sfx_onarim|0.900|1.000
+
+VSES|sfx_tik|0.700|1.000
+
+VSES|sfx_onarim|0.900|1.000
+
+VSES|sfx_tik|0.700|1.000
+
+VSES|sfx_onarim|0.900|1.000
+
+VSES|sfx_tik|0.700|1.000
+
