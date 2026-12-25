@@ -1,0 +1,763 @@
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+
+    "memorysetup-bucket-allocator-granularity=16"
+
+    "memorysetup-bucket-allocator-bucket-count=8"
+
+    "memorysetup-bucket-allocator-block-size=4194304"
+
+    "memorysetup-bucket-allocator-block-count=1"
+
+    "memorysetup-main-allocator-block-size=16777216"
+
+    "memorysetup-thread-allocator-block-size=16777216"
+
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+
+    "memorysetup-cache-allocator-block-size=4194304"
+
+    "memorysetup-typetree-allocator-block-size=2097152"
+
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+
+    "memorysetup-profiler-allocator-block-size=16777216"
+
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+
+    "memorysetup-temp-allocator-size-main=4194304"
+
+    "memorysetup-job-temp-allocator-block-size=2097152"
+
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+
+    "memorysetup-temp-allocator-size-background-worker=32768"
+
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+
+CodeReloadManager initialized
+
+Input System module state changed to: Initialized.
+
+[Physics::Module] Initialized fallback backend.
+
+[Physics::Module] Id: 0xdecafbad
+
+Loading player data from data.unity3d
+
+Initialize engine version: 6000.6.12f1 (ab2f669eaf9f)
+
+[EntityIdStore] init: page-table path, blockCount=262144, entitiesPerBlock=1024, top-level=2097152 bytes, sizeof(Block)=16512 (lazily allocated per committed block)
+
+[Subsystems] Discovering subsystems at path UnitySubsystems
+
+Creating WebGL 2.0 context.
+Renderer: WebKit WebGL
+
+Vendor:   WebKit
+
+Version:  OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium))
+
+GLES:     3
+
+ EXT_clip_control EXT_color_buffer_float EXT_color_buffer_half_float EXT_conservative_depth EXT_depth_clamp EXT_disjoint_timer_query_webgl2 EXT_float_blend EXT_polygon_offset_clamp EXT_texture_compression_bptc EXT_texture_compression_rgtc EXT_texture_filter_anisotropic NV_shader_noperspective_interpolation OES_texture_float_linear WEBGL_clip_cull_distance WEBGL_compressed_texture_astc WEBGL_compressed_texture_etc WEBGL_compressed_texture_etc1 WEBGL_compressed_texture_s3tc WEBGL_compressed_texture_s3tc_srgb WEBGL_debug_renderer_info WEBGL_debug_shaders WEBGL_lose_context WEBGL_multi_draw WEBGL_polygon_mode GL_EXT_clip_control GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_conservative_depth GL_EXT_depth_clamp GL_EXT_disjoint_timer_query_webgl2 GL_EXT_float_blend GL_EXT_polygon_offset_clamp GL_EXT_texture_compression_bptc GL_EXT_texture_compression_rgtc GL_EXT_texture_filter_anisotropic GL_NV_shader_noperspective_interpolation GL_OES_texture_float_linear GL_WEBGL_clip_cull_distance GL_WEBGL_co
+
+mpressed_texture_astc GL_WEBGL_compressed_texture_etc GL_WEBGL_compressed_texture_etc1 GL_WEBGL_compressed_texture_s3tc GL_WEBGL_compressed_texture_s3tc_srgb GL_WEBGL_debug_renderer_info GL_WEBGL_debug_shaders GL_WEBGL_lose_context GL_WEBGL_multi_draw GL_WEBGL_polygon_mode
+
+OPENGL LOG: Creating OpenGL ES 3.0 graphics device ; Context level  <OpenGL ES 3.0> ; Context handle 1
+
+[Physics::Module] Selected backend (deferred post-plugins).
+
+[Physics::Module] Name: PhysX
+
+[Physics::Module] Id: 0xf2b8ea05
+
+[Physics::Module] SDK Version: 4.1.2
+
+[Physics::Module] Integration Version: 1.0.0
+
+[Physics::Module] Threading Mode: Single-Threaded
+
+Input System initialize...
+
+UnloadTime: 1.900001 ms
+
+Manual synchronization of Unity Application.persistentDataPath via JS_FileSystem_Sync() is deprecated and will be later removed in a future Unity version. The persistent data directory will be automatically synchronized instead on file modification. Pass config.autoSyncPersistentDataPath = true; to configuration in createUnityInstance() to opt in to the new behavior.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Audio context resumed after 0.489 seconds.
+VSES|sfx_coin|0.6|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_select|0.55|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VDON|loop_dok|0.289|0.853
+
+VDON|loop_dok|0.579|0.867
+
+VDON|loop_dok|0.620|0.880
+
+VDON|loop_dok|0.620|0.894
+
+VDON|loop_dok|0.620|0.907
+
+VDON|loop_dok|0.620|0.921
+
+VDON|loop_dok|0.620|0.934
+
+VDON|loop_dok|0.620|0.947
+
+VDON|loop_dok|0.620|0.961
+
+VDON|loop_dok|0.620|0.974
+
+VDON|loop_dok|0.620|0.988
+
+VDON|loop_dok|0.620|1.001
+
+VDON|loop_dok|0.620|1.015
+
+VDON|loop_dok|0.620|1.028
+
+VDON|loop_dok|0.620|1.041
+
+VDON|loop_dok|0.620|1.055
+
+VDON|loop_dok|0.620|1.068
+
+VDON|loop_dok|0.620|1.082
+
+VDON|loop_dok|0.620|1.095
+
+VDON|loop_dok|0.620|1.109
+
+VDON|loop_dok|0.620|1.122
+
+VDON|loop_dok|0.537|1.130
+
+VDON|loop_dok|0.331|1.130
+
+VDON|loop_dok|0.124|1.130
+
+VSES|sfx_drop|0.55|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VSES|sfx_select|0.55|1
+
+VDON|loop_dok|0.289|1.138
+
+VDON|loop_dok|0.579|1.147
+
+VDON|loop_dok|0.620|1.155
+
+VDON|loop_dok|0.620|1.164
+
+VDON|loop_dok|0.620|1.172
+
+VDON|loop_dok|0.620|1.181
+
+VDON|loop_dok|0.620|1.189
+
+VDON|loop_dok|0.620|1.198
+
+VDON|loop_dok|0.620|1.206
+
+VDON|loop_dok|0.620|1.215
+
+VDON|loop_dok|0.620|1.223
+
+VDON|loop_dok|0.620|1.232
+
+VDON|loop_dok|0.620|1.240
+
+VDON|loop_dok|0.620|1.249
+
+VDON|loop_dok|0.620|1.257
+
+VDON|loop_dok|0.620|1.266
+
+VDON|loop_dok|0.620|1.274
+
+VDON|loop_dok|0.434|1.275
+
+VDON|loop_dok|0.227|1.275
+
+VDON|loop_dok|0.021|1.275
+
+VSES|sfx_drop|0.55|1
+
+VSES|sfx_select|0.55|1
+
+VDON|loop_dok|0.289|1.138
+
+VDON|loop_dok|0.579|1.147
+
+VDON|loop_dok|0.620|1.155
+
+VDON|loop_dok|0.620|1.164
+
+VDON|loop_dok|0.620|1.172
+
+VDON|loop_dok|0.620|1.181
+
+VDON|loop_dok|0.620|1.189
+
+VDON|loop_dok|0.620|1.198
+
+VDON|loop_dok|0.620|1.206
+
+VDON|loop_dok|0.620|1.215
+
+VDON|loop_dok|0.620|1.223
+
+VDON|loop_dok|0.620|1.232
+
+VDON|loop_dok|0.620|1.240
+
+VDON|loop_dok|0.620|1.249
+
+VDON|loop_dok|0.620|1.257
+
+VDON|loop_dok|0.620|1.266
+
+VDON|loop_dok|0.620|1.274
+
+VDON|loop_dok|0.434|1.275
+
+VDON|loop_dok|0.227|1.275
+
+VDON|loop_dok|0.021|1.275
+
+VSES|sfx_drop|0.55|1
+
+VSES|sfx_select|0.55|1
+
+VDON|loop_dok|0.289|1.138
+
+VDON|loop_dok|0.579|1.147
+
+VDON|loop_dok|0.620|1.155
+
+VDON|loop_dok|0.620|1.164
+
+VDON|loop_dok|0.620|1.172
+
+VDON|loop_dok|0.620|1.181
+
+VDON|loop_dok|0.620|1.189
+
+VDON|loop_dok|0.620|1.198
+
+VDON|loop_dok|0.620|1.206
+
+VDON|loop_dok|0.620|1.215
+
+VDON|loop_dok|0.620|1.223
+
+VDON|loop_dok|0.620|1.232
+
+VDON|loop_dok|0.620|1.240
+
+VDON|loop_dok|0.620|1.249
+
+VDON|loop_dok|0.620|1.257
+
+VDON|loop_dok|0.620|1.266
+
+VDON|loop_dok|0.620|1.274
+
+VDON|loop_dok|0.434|1.275
+
+VDON|loop_dok|0.227|1.275
+
+VDON|loop_dok|0.021|1.275
+
+VSES|sfx_drop|0.55|1
+
+VSES|sfx_select|0.55|1
+
+VDON|loop_dok|0.289|1.283
+
+VDON|loop_dok|0.579|1.292
+
+VDON|loop_dok|0.620|1.300
+
+VDON|loop_dok|0.620|1.309
+
+VDON|loop_dok|0.620|1.317
+
+VDON|loop_dok|0.620|1.326
+
+VDON|loop_dok|0.620|1.334
+
+VDON|loop_dok|0.620|1.343
+
+VDON|loop_dok|0.620|1.351
+
+VDON|loop_dok|0.620|1.360
+
+VDON|loop_dok|0.620|1.368
+
+VDON|loop_dok|0.620|1.377
+
+VDON|loop_dok|0.620|1.385
+
+VDON|loop_dok|0.620|1.394
+
+VDON|loop_dok|0.620|1.402
+
+VDON|loop_dok|0.620|1.411
+
+VDON|loop_dok|0.620|1.419
+
+VDON|loop_dok|0.434|1.420
+
+VDON|loop_dok|0.227|1.420
+
+VDON|loop_dok|0.021|1.420
+
+VSES|sfx_drop|0.55|1
+
+VSES|sfx_kasik|0.7|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VSES|sfx_complete|0.85|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VSES|sfx_select|0.55|1
+
+VDON|loop_dok|0.289|1.143
+
+VDON|loop_dok|0.579|1.157
+
+VDON|loop_dok|0.620|1.170
+
+VDON|loop_dok|0.620|1.184
+
+VDON|loop_dok|0.620|1.197
+
+VDON|loop_dok|0.620|1.211
+
+VSES|sfx_kalk|0.5|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VDON|loop_dok|0.620|1.224
+
+VDON|loop_dok|0.620|1.237
+
+VDON|loop_dok|0.620|1.251
+
+VDON|loop_dok|0.620|1.264
+
+VDON|loop_dok|0.620|1.278
+
+VDON|loop_dok|0.620|1.291
+
+VDON|loop_dok|0.620|1.305
+
+VDON|loop_dok|0.620|1.318
+
+VDON|loop_dok|0.620|1.331
+
+VDON|loop_dok|0.620|1.345
+
+VDON|loop_dok|0.620|1.358
+
+VDON|loop_dok|0.620|1.372
+
+VDON|loop_dok|0.620|1.385
+
+VDON|loop_dok|0.620|1.399
+
+VDON|loop_dok|0.620|1.412
+
+VDON|loop_dok|0.537|1.420
+
+VDON|loop_dok|0.331|1.420
+
+VDON|loop_dok|0.124|1.420
+
+VSES|sfx_tabak|0.6|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VSES|sfx_mutlu|0.55|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VSES|sfx_drop|0.55|1
+
+VSES|sfx_kasik|0.7|1
+
+VSES|sfx_complete|0.85|1.06
+
+VSES|sfx_select|0.55|1
+
+VSES|sfx_kalk|0.3|1
+
+VSES|sfx_hop|0.55|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VDON|loop_dok|0.289|1.283
+
+VDON|loop_dok|0.579|1.292
+
+VDON|loop_dok|0.620|1.300
+
+VDON|loop_dok|0.620|1.309
+
+VDON|loop_dok|0.620|1.317
+
+VDON|loop_dok|0.620|1.326
+
+VSES|sfx_kalk|0.5|1
+
+VDON|loop_dok|0.620|1.334
+
+VDON|loop_dok|0.620|1.343
+
+VDON|loop_dok|0.620|1.351
+
+VDON|loop_dok|0.620|1.360
+
+VDON|loop_dok|0.620|1.368
+
+VDON|loop_dok|0.620|1.377
+
+VDON|loop_dok|0.620|1.385
+
+VDON|loop_dok|0.620|1.394
+
+VDON|loop_dok|0.620|1.402
+
+VDON|loop_dok|0.620|1.411
+
+VDON|loop_dok|0.620|1.419
+
+VDON|loop_dok|0.434|1.420
+
+VDON|loop_dok|0.227|1.420
+
+VDON|loop_dok|0.021|1.420
+
+VSES|sfx_tabak|0.6|1
+
+VSES|sfx_mutlu|0.55|1
+
+VSES|sfx_drop|0.55|1
+
+VSES|sfx_kasik|0.7|1
+
+VSES|sfx_complete|0.85|1.12
+
+VIDEO_BASLA
+
+VSAHNE|dok|0.00
+
+VSES|sfx_kalk|0.3|1
+
+VSAHNE|kazandin|0.27
+
+VSES|sfx_tabak|0.45|1.15
+
+VSES|sfx_ohhk|0.5|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VSES|sfx_win|0.9|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VSES|sfx_hop|0.55|1
+
+VSES|sfx_kalk|0.5|1
+
+VSES|sfx_tabak|0.6|1
+
+VSES|sfx_mutlu|0.55|1
+
+VSES|sfx_tabak|0.45|1.15
+
+VSES|sfx_ohhe|0.5|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_star|0.8|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_kalk|0.3|1
+
+VSES|sfx_star|0.8|1.12
+
+VSES|sfx_coin|0.6|1
+
+VSES|sfx_star|0.8|1.24
+
+VSES|sfx_hop|0.55|1
+
+VSES|sfx_tabak|0.45|1.15
+
+VSES|sfx_ohhe|0.5|1
+
+VSAHNE|sira|4.87
+
+VSES|sfx_select|0.55|1
+
+VDON|loop_dok|0.289|0.848
+
+VSES|sfx_zil|0.28|1
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+VDON|loop_dok|0.579|0.857
+
+VDON|loop_dok|0.620|0.865
+
+VDON|loop_dok|0.620|0.874
+
+VDON|loop_dok|0.620|0.882
+
+VDON|loop_dok|0.620|0.891
+
+VDON|loop_dok|0.620|0.899
+
+VDON|loop_dok|0.620|0.908
+
+VDON|loop_dok|0.620|0.916
+
+VDON|loop_dok|0.620|0.925
+
+VDON|loop_dok|0.620|0.933
+
+VDON|loop_dok|0.620|0.942
+
+VDON|loop_dok|0.620|0.950
+
+VDON|loop_dok|0.620|0.959
+
+VDON|loop_dok|0.620|0.967
+
+VDON|loop_dok|0.620|0.976
+
+VDON|loop_dok|0.620|0.984
+
+VDON|loop_dok|0.434|0.985
+
+VDON|loop_dok|0.227|0.985
+
+VDON|loop_dok|0.021|0.985
+
+VSES|sfx_drop|0.55|1
+
+VSES|sfx_select|0.55|1
+
+VDON|loop_dok|0.289|1.283
+
+VDON|loop_dok|0.579|1.292
+
+VDON|loop_dok|0.620|1.300
+
+VDON|loop_dok|0.620|1.309
+
+VDON|loop_dok|0.620|1.317
+
+VDON|loop_dok|0.620|1.326
+
+VDON|loop_dok|0.620|1.334
+
+VDON|loop_dok|0.620|1.343
+
+VDON|loop_dok|0.620|1.351
+
+VDON|loop_dok|0.620|1.360
+
+VDON|loop_dok|0.620|1.368
+
+VDON|loop_dok|0.620|1.377
+
+VDON|loop_dok|0.620|1.385
+
+VDON|loop_dok|0.620|1.394
+
+VDON|loop_dok|0.620|1.402
+
+VDON|loop_dok|0.620|1.411
+
+VDON|loop_dok|0.620|1.419
+
+VDON|loop_dok|0.434|1.420
+
+VDON|loop_dok|0.227|1.420
+
+VDON|loop_dok|0.021|1.420
+
+VSES|sfx_drop|0.55|1
+
+VSES|sfx_select|0.55|1
+
+VSAHNE|kapak|9.73
+
+Coroutine couldn't be started because the the game object 'AnaSayfa' is inactive!
+
+VSES|sfx_select|0.55|1
+
+VDON|loop_dok|0.289|0.848
+
+VDON|loop_dok|0.579|0.857
+
+VDON|loop_dok|0.620|0.865
+
+VDON|loop_dok|0.620|0.874
+
+VDON|loop_dok|0.620|0.882
+
+VDON|loop_dok|0.620|0.891
+
+VDON|loop_dok|0.620|0.899
+
+VDON|loop_dok|0.620|0.908
+
+VDON|loop_dok|0.620|0.916
+
+VDON|loop_dok|0.620|0.925
+
+VDON|loop_dok|0.620|0.933
+
+VDON|loop_dok|0.620|0.942
+
+VDON|loop_dok|0.620|0.950
+
+VDON|loop_dok|0.620|0.959
+
+VDON|loop_dok|0.620|0.967
+
+VDON|loop_dok|0.620|0.976
+
+VDON|loop_dok|0.620|0.984
+
+VDON|loop_dok|0.434|0.985
+
+VDON|loop_dok|0.227|0.985
+
+VDON|loop_dok|0.021|0.985
+
+VSES|sfx_drop|0.55|1
+
+VSES|sfx_select|0.55|1
+
+VDON|loop_dok|0.289|1.283
+
+VDON|loop_dok|0.579|1.292
+
+VDON|loop_dok|0.620|1.300
+
+VDON|loop_dok|0.620|1.309
+
+VDON|loop_dok|0.620|1.317
+
+VDON|loop_dok|0.620|1.326
+
+VDON|loop_dok|0.620|1.334
+
+VDON|loop_dok|0.620|1.343
+
+VDON|loop_dok|0.620|1.351
+
+VDON|loop_dok|0.620|1.360
+
+VDON|loop_dok|0.620|1.368
+
+VDON|loop_dok|0.620|1.377
+
+VDON|loop_dok|0.620|1.385
+
+VDON|loop_dok|0.620|1.394
+
+VDON|loop_dok|0.620|1.402
+
+VDON|loop_dok|0.620|1.411
+
+VDON|loop_dok|0.620|1.419
+
+VDON|loop_dok|0.434|1.420
+
+VDON|loop_dok|0.227|1.420
+
+VDON|loop_dok|0.021|1.420
+
+VSES|sfx_drop|0.55|1
+
+VSES|sfx_select|0.55|1
+
+VSAHNE|yolculuk|14.40
+
+VSAHNE|siparis|16.80
+
+VSAHNE|ana|19.13
+
+VIDEO_BITTI
+
