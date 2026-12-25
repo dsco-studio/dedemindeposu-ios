@@ -14,8 +14,8 @@
     "play_tr_7.jpg",
     "play_tr_8.jpg"
    ],
-   "kapak": "one_cikan_tr.png",
-   "ikon": "play_ikon_512.png",
+   "kapak": "play_tr_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png",
    "tablet": [
     "tab_tr_1.jpg",
     "tab_tr_2.jpg",
@@ -41,8 +41,8 @@
     "play_en_7.jpg",
     "play_en_8.jpg"
    ],
-   "kapak": "one_cikan_en.png",
-   "ikon": "play_ikon_512.png",
+   "kapak": "play_en_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png",
    "tablet": [
     "tab_en_1.jpg",
     "tab_en_2.jpg",
@@ -68,8 +68,8 @@
     "play_de_7.jpg",
     "play_de_8.jpg"
    ],
-   "kapak": "one_cikan_de.png",
-   "ikon": "play_ikon_512.png",
+   "kapak": "play_de_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png",
    "tablet": [
     "tab_de_1.jpg",
     "tab_de_2.jpg",
@@ -95,8 +95,8 @@
     "play_es_7.jpg",
     "play_es_8.jpg"
    ],
-   "kapak": "one_cikan_es.png",
-   "ikon": "play_ikon_512.png",
+   "kapak": "play_es_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png",
    "tablet": [
     "tab_es_1.jpg",
     "tab_es_2.jpg",
@@ -122,8 +122,8 @@
     "play_es_7.jpg",
     "play_es_8.jpg"
    ],
-   "kapak": "one_cikan_es.png",
-   "ikon": "play_ikon_512.png",
+   "kapak": "play_es_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png",
    "tablet": [
     "tab_es_1.jpg",
     "tab_es_2.jpg",
@@ -149,8 +149,8 @@
     "play_fr_7.jpg",
     "play_fr_8.jpg"
    ],
-   "kapak": "one_cikan_fr.png",
-   "ikon": "play_ikon_512.png",
+   "kapak": "play_fr_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png",
    "tablet": [
     "tab_fr_1.jpg",
     "tab_fr_2.jpg",
@@ -176,8 +176,8 @@
     "play_it_7.jpg",
     "play_it_8.jpg"
    ],
-   "kapak": "one_cikan_it.png",
-   "ikon": "play_ikon_512.png",
+   "kapak": "play_it_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png",
    "tablet": [
     "tab_it_1.jpg",
     "tab_it_2.jpg",
@@ -203,8 +203,8 @@
     "play_pt_7.jpg",
     "play_pt_8.jpg"
    ],
-   "kapak": "one_cikan_pt.png",
-   "ikon": "play_ikon_512.png",
+   "kapak": "play_pt_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png",
    "tablet": [
     "tab_pt_1.jpg",
     "tab_pt_2.jpg",
@@ -230,8 +230,8 @@
     "play_az_7.jpg",
     "play_az_8.jpg"
    ],
-   "kapak": "one_cikan_az.png",
-   "ikon": "play_ikon_512.png",
+   "kapak": "play_az_one_cikan_1024x500.jpg",
+   "ikon": "ikon_512.png",
    "tablet": [
     "tab_az_1.jpg",
     "tab_az_2.jpg",
