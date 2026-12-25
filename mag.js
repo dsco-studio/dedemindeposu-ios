@@ -24,7 +24,7 @@ const {chromium}=require('/opt/npm-tools/node_modules/playwright'); const http=r
    else if(k==='birak'){ await p.mouse.up(); await adim(1); } };
  for(const a of S.bas) await yap(a); console.log('hazir',sn());
  for(const sh of S.sahneler){ try{
-   await boy(...(sh.kur||kur),1); await komut('kenar '+(sh.kenar!==undefined?sh.kenar:S.kenar||0)+' 0'); await komut('dil '+S.diller[0]); await adim(2);
+   await boy(...(sh.kur||kur),1); await komut('kenar '+(sh.kenar!==undefined?sh.kenar:S.kenar||0)+' 0'); if(!S.dilsiz){ await komut('dil '+S.diller[0]); await adim(2); }
    for(const a of sh.adim) await yap(a);
    for(const ad of (sh.boylar||Object.keys(S.boylar))){ const [w,h,d,ust=0,alt=0]=S.boylar[ad]; await boy(w,h,d); await p.waitForTimeout(400); await adim(3,.01); await komut(`kenar ${sh.ust&&sh.ust[ad]!==undefined?sh.ust[ad]:ust} ${alt}`); await adim(9,.01);
      for(const l of S.diller){ if(!S.tekdil){ await komut('dil '+l); await adim(3,.01); } for(const a of (sh.tekrar||[])) await yap(a); if(sh.tekrar) await adim(2,.01); { const r=await cdp.send('Page.captureScreenshot',{format:'jpeg',quality:94,captureBeyondViewport:false}); fs.writeFileSync(path.join(S.cik,`${ad}_${l}_${sh.ad}.jpg`),Buffer.from(r.data,'base64')); } } }
