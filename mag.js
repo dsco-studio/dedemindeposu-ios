@@ -27,7 +27,7 @@ const {chromium}=require('/opt/npm-tools/node_modules/playwright'); const http=r
    await boy(...(sh.kur||kur),1); await komut('kenar '+(sh.kenar!==undefined?sh.kenar:S.kenar||0)+' 0'); await komut('dil '+S.diller[0]); await adim(2);
    for(const a of sh.adim) await yap(a);
    for(const ad of (sh.boylar||Object.keys(S.boylar))){ const [w,h,d,ust=0,alt=0]=S.boylar[ad]; await boy(w,h,d); await komut(`kenar ${sh.ust&&sh.ust[ad]!==undefined?sh.ust[ad]:ust} ${alt}`); await adim(4,.01);
-     for(const l of S.diller){ await komut('dil '+l); await adim(3,.01); for(const a of (sh.tekrar||[])) await yap(a); if(sh.tekrar) await adim(2,.01); { const r=await cdp.send('Page.captureScreenshot',{format:'jpeg',quality:94,captureBeyondViewport:false}); fs.writeFileSync(path.join(S.cik,`${ad}_${l}_${sh.ad}.jpg`),Buffer.from(r.data,'base64')); } } }
+     for(const l of S.diller){ if(!S.tekdil){ await komut('dil '+l); await adim(3,.01); } for(const a of (sh.tekrar||[])) await yap(a); if(sh.tekrar) await adim(2,.01); { const r=await cdp.send('Page.captureScreenshot',{format:'jpeg',quality:94,captureBeyondViewport:false}); fs.writeFileSync(path.join(S.cik,`${ad}_${l}_${sh.ad}.jpg`),Buffer.from(r.data,'base64')); } } }
    await p.mouse.up(); console.log(sh.ad,sn());
  }catch(e){ console.log('HATA',sh.ad,String(e).slice(0,300)); } }
  fs.writeFileSync(path.join(S.cik,'konsol.txt'),log.join('\n')); await b.close(); s.close(); process.exit(0); })();
