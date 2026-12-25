@@ -1,0 +1,434 @@
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+
+    "memorysetup-bucket-allocator-granularity=16"
+
+    "memorysetup-bucket-allocator-bucket-count=8"
+
+    "memorysetup-bucket-allocator-block-size=4194304"
+
+    "memorysetup-bucket-allocator-block-count=1"
+
+    "memorysetup-main-allocator-block-size=16777216"
+
+    "memorysetup-thread-allocator-block-size=16777216"
+
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+
+    "memorysetup-cache-allocator-block-size=4194304"
+
+    "memorysetup-typetree-allocator-block-size=2097152"
+
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+
+    "memorysetup-profiler-allocator-block-size=16777216"
+
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+
+    "memorysetup-temp-allocator-size-main=4194304"
+
+    "memorysetup-job-temp-allocator-block-size=2097152"
+
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+
+    "memorysetup-temp-allocator-size-background-worker=32768"
+
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+
+CodeReloadManager initialized
+
+Input System module state changed to: Initialized.
+
+[Physics::Module] Initialized fallback backend.
+
+[Physics::Module] Id: 0xdecafbad
+
+Loading player data from data.unity3d
+
+Initialize engine version: 6000.6.12f1 (ab2f669eaf9f)
+
+[EntityIdStore] init: page-table path, blockCount=262144, entitiesPerBlock=1024, top-level=2097152 bytes, sizeof(Block)=16512 (lazily allocated per committed block)
+
+[Subsystems] Discovering subsystems at path UnitySubsystems
+
+Creating WebGL 2.0 context.
+Renderer: WebKit WebGL
+
+Vendor:   WebKit
+
+Version:  OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium))
+
+GLES:     3
+
+ EXT_clip_control EXT_color_buffer_float EXT_color_buffer_half_float EXT_conservative_depth EXT_depth_clamp EXT_disjoint_timer_query_webgl2 EXT_float_blend EXT_polygon_offset_clamp EXT_texture_compression_bptc EXT_texture_compression_rgtc EXT_texture_filter_anisotropic NV_shader_noperspective_interpolation OES_texture_float_linear WEBGL_clip_cull_distance WEBGL_compressed_texture_astc WEBGL_compressed_texture_etc WEBGL_compressed_texture_etc1 WEBGL_compressed_texture_s3tc WEBGL_compressed_texture_s3tc_srgb WEBGL_debug_renderer_info WEBGL_debug_shaders WEBGL_lose_context WEBGL_multi_draw WEBGL_polygon_mode GL_EXT_clip_control GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_conservative_depth GL_EXT_depth_clamp GL_EXT_disjoint_timer_query_webgl2 GL_EXT_float_blend GL_EXT_polygon_offset_clamp GL_EXT_texture_compression_bptc GL_EXT_texture_compression_rgtc GL_EXT_texture_filter_anisotropic GL_NV_shader_noperspective_interpolation GL_OES_texture_float_linear GL_WEBGL_clip_cull_distance GL_WEBGL_co
+
+mpressed_texture_astc GL_WEBGL_compressed_texture_etc GL_WEBGL_compressed_texture_etc1 GL_WEBGL_compressed_texture_s3tc GL_WEBGL_compressed_texture_s3tc_srgb GL_WEBGL_debug_renderer_info GL_WEBGL_debug_shaders GL_WEBGL_lose_context GL_WEBGL_multi_draw GL_WEBGL_polygon_mode
+
+OPENGL LOG: Creating OpenGL ES 3.0 graphics device ; Context level  <OpenGL ES 3.0> ; Context handle 1
+
+[Physics::Module] Selected backend (deferred post-plugins).
+
+[Physics::Module] Name: PhysX
+
+[Physics::Module] Id: 0xf2b8ea05
+
+[Physics::Module] SDK Version: 4.1.2
+
+[Physics::Module] Integration Version: 1.0.0
+
+[Physics::Module] Threading Mode: Single-Threaded
+
+Input System initialize...
+
+UnloadTime: 2.500000 ms
+
+Manual synchronization of Unity Application.persistentDataPath via JS_FileSystem_Sync() is deprecated and will be later removed in a future Unity version. The persistent data directory will be automatically synchronized instead on file modification. Pass config.autoSyncPersistentDataPath = true; to configuration in createUnityInstance() to opt in to the new behavior.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Audio context resumed after 0.541 seconds.
+ORTU_SAY|de|ana_sayfa|yazi 11|sekil 25|-
+
+EKRAN_CEK|de_ana_sayfa
+
+ORTU_SAY|de|dukkanlar|yazi 23|sekil 34|SiparisDefteri
+
+EKRAN_CEK|de_dukkanlar
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|dukkan_karti|yazi 10|sekil 12|Teslim
+
+EKRAN_CEK|de_dukkan_karti
+
+ORTU_SAY|de|bolum_haritasi|yazi 4|sekil 44|Bolumler
+
+EKRAN_CEK|de_bolum_haritasi
+
+ORTU_SAY|de|carsi|yazi 27|sekil 64|Carsi
+
+EKRAN_CEK|de_carsi
+
+ORTU_SAY|de|siparis|yazi 9|sekil 17|SiparisDefteri
+
+EKRAN_CEK|de_siparis
+
+ORTU_SAY|de|ayarlar|yazi 23|sekil 40|Ayarlar
+
+EKRAN_CEK|de_ayarlar
+
+ORTU_SAY|de|istatistik|yazi 17|sekil 23|Istatistikler
+
+EKRAN_CEK|de_istatistik
+
+ORTU_SAY|de|nasil_oynanir|yazi 5|sekil 17|NasilOynanir
+
+EKRAN_CEK|de_nasil_oynanir
+
+ORTU_SAY|de|gunun_bulmacasi|yazi 7|sekil 24|GununCayi
+
+EKRAN_CEK|de_gunun_bulmacasi
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|gunun_kazan|yazi 8|sekil 24|GununCayiKazandin
+
+EKRAN_CEK|de_gunun_kazan
+
+ORTU_SAY|de|kazandin|yazi 8|sekil 24|Kazandin
+
+EKRAN_CEK|de_kazandin
+
+ORTU_SAY|de|kutlama|yazi 4|sekil 9|KilometreTasi
+
+EKRAN_CEK|de_kutlama
+
+ORTU_SAY|de|hafta|yazi 11|sekil 46|Hafta
+
+EKRAN_CEK|de_hafta
+
+ORTU_SAY|de|diller|yazi 9|sekil 12|Diller
+
+EKRAN_CEK|de_diller
+
+ORTU_SAY|de|tanitim0|yazi 4|sekil 6|Tanitim
+
+EKRAN_CEK|de_tanitim0
+
+ORTU_SAY|de|tanitim1|yazi 3|sekil 9|Tanitim
+
+EKRAN_CEK|de_tanitim1
+
+ORTU_SAY|de|tanitim2|yazi 3|sekil 6|Tanitim
+
+EKRAN_CEK|de_tanitim2
+
+ORTU_SAY|de|tanitim3|yazi 3|sekil 5|Tanitim
+
+EKRAN_CEK|de_tanitim3
+
+ORTU_SAY|de|tanitim4|yazi 3|sekil 9|Tanitim
+
+EKRAN_CEK|de_tanitim4
+
+ORTU_SAY|de|tanitim5|yazi 3|sekil 8|Tanitim
+
+EKRAN_CEK|de_tanitim5
+
+ORTA|de|bolum_haritasi2|106|Yazi:161 – 180  ·  0 / 40 Level + Ok1
+
+ORTU_SAY|de|bolum_haritasi2|yazi 3|sekil 46|Bolumler
+
+EKRAN_CEK|de_bolum_haritasi2
+
+ORTU_SAY|de|dukkan_karti2|yazi 10|sekil 12|Teslim
+
+EKRAN_CEK|de_dukkan_karti2
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|oyun12_musteri|yazi 10|sekil 24|-
+
+EKRAN_CEK|de_oyun12_musteri
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|oyun12_memnun|yazi 11|sekil 28|-
+
+EKRAN_CEK|de_oyun12_memnun
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|oyun15_gitti|yazi 11|sekil 28|-
+
+EKRAN_CEK|de_oyun15_gitti
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|oyun16_kilit|yazi 11|sekil 25|-
+
+ORTU|de|oyun16_kilit|SIMGE|GuvenliAlan/Hud/ZorRozeti/Yazi|Sutun/GuvenliAlan/Hud/BolumTabelasi(ab_bolum_zor)|89%|SCHWER
+
+EKRAN_CEK|de_oyun16_kilit
+
+ORTU_SAY|de|oyun22_altin|yazi 11|sekil 25|-
+
+EKRAN_CEK|de_oyun22_altin
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|oyun41_vitrin|yazi 11|sekil 25|-
+
+EKRAN_CEK|de_oyun41_vitrin
+
+ORTU_SAY|de|oyun61_ip|yazi 10|sekil 24|-
+
+EKRAN_CEK|de_oyun61_ip
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|oyun340|yazi 0|sekil 0|HamleBitti
+
+EKRAN_CEK|de_oyun340
+
+ORTU_SAY|de|oyun420|yazi 0|sekil 0|HamleBitti
+
+EKRAN_CEK|de_oyun420
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|buyuk_ayarlar|yazi 23|sekil 40|Ayarlar
+
+EKRAN_CEK|de_buyuk_ayarlar
+
+ORTU_SAY|de|buyuk_carsi|yazi 27|sekil 64|Carsi
+
+EKRAN_CEK|de_buyuk_carsi
+
+ORTU_SAY|de|buyuk_siparis|yazi 9|sekil 17|SiparisDefteri
+
+EKRAN_CEK|de_buyuk_siparis
+
+ORTU_SAY|de|buyuk_hafta|yazi 11|sekil 46|Hafta
+
+EKRAN_CEK|de_buyuk_hafta
+
+ORTU_SAY|de|buyuk_nasil|yazi 5|sekil 17|NasilOynanir
+
+EKRAN_CEK|de_buyuk_nasil
+
+ORTU_SAY|de|buyuk_ana|yazi 11|sekil 25|-
+
+EKRAN_CEK|de_buyuk_ana
+
+ORTU_SAY|de|buyuk_son|yazi 11|sekil 25|-
+
+EKRAN_CEK|de_buyuk_son
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|oyun5|yazi 10|sekil 24|-
+
+EKRAN_CEK|de_oyun5
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|oyun10|yazi 11|sekil 25|-
+
+EKRAN_CEK|de_oyun10
+
+ORTU_SAY|de|oyun20|yazi 11|sekil 25|-
+
+EKRAN_CEK|de_oyun20
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|oyun75|yazi 10|sekil 24|-
+
+EKRAN_CEK|de_oyun75
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|oyun150|yazi 11|sekil 25|-
+
+EKRAN_CEK|de_oyun150
+
+ORTU_SAY|de|oyun30_cuval|yazi 11|sekil 25|-
+
+EKRAN_CEK|de_oyun30_cuval
+
+ORTU_SAY|de|raf_doldu|yazi 7|sekil 13|HamleBitti
+
+EKRAN_CEK|de_raf_doldu
+
+ORTU_SAY|de|onay|yazi 5|sekil 10|Onay
+
+EKRAN_CEK|de_onay
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|ogretici|yazi 3|sekil 14|-
+
+EKRAN_CEK|de_ogretici
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|ana_on_guc|yazi 16|sekil 34|-
+
+EKRAN_CEK|de_ana_on_guc
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|mag_raf34|yazi 11|sekil 25|-
+
+EKRAN_CEK|de_mag_raf34
+
+ORTU_SAY|de|mag_raf36|yazi 14|sekil 31|-
+
+EKRAN_CEK|de_mag_raf36
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|mag_raf75|yazi 14|sekil 31|-
+
+EKRAN_CEK|de_mag_raf75
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|mag_raf190|yazi 11|sekil 25|-
+
+EKRAN_CEK|de_mag_raf190
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|mag_raf225|yazi 14|sekil 31|-
+
+EKRAN_CEK|de_mag_raf225
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|mag_raf268|yazi 11|sekil 25|-
+
+EKRAN_CEK|de_mag_raf268
+
+ORTU_SAY|de|mag_raf300|yazi 15|sekil 32|-
+
+EKRAN_CEK|de_mag_raf300
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|mag_raf345|yazi 14|sekil 31|-
+
+EKRAN_CEK|de_mag_raf345
+
+ORTU_SAY|de|mag_raf385|yazi 10|sekil 24|-
+
+EKRAN_CEK|de_mag_raf385
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|mag_raf430|yazi 11|sekil 25|-
+
+EKRAN_CEK|de_mag_raf430
+
+ORTU_SAY|de|mag_raf480|yazi 15|sekil 32|-
+
+EKRAN_CEK|de_mag_raf480
+
+Trying to get length of sound which is not loaded yet.
+Trying to get metadata of sound which is not loaded.
+ORTU_SAY|de|mag_ana|yazi 16|sekil 34|-
+
+EKRAN_CEK|de_mag_ana
+
+ORTU_SAY|de|mag_dukkanlar|yazi 23|sekil 39|SiparisDefteri
+
+EKRAN_CEK|de_mag_dukkanlar
+
+ORTU_SAY|de|mag_hafta|yazi 11|sekil 46|Hafta
+
+EKRAN_CEK|de_mag_hafta
+
+ORTU_SAY|de|mag_siparis|yazi 9|sekil 17|SiparisDefteri
+
+EKRAN_CEK|de_mag_siparis
+
+ORTU_SAY|de|mag_kazandin|yazi 8|sekil 24|Kazandin
+
+EKRAN_CEK|de_mag_kazandin
+
+ORTU_BITTI|1
+
+TASMA_BITTI|1
