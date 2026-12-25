@@ -1,0 +1,268 @@
+12-25 16:40:39.018  3261  3285 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-25 16:40:39.018  3261  3285 E BugleRcsEngine: 	at libcore.io.Linux.open(Native Method)
+12-25 16:40:39.018  3261  3285 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-25 16:40:39.018  3261  3285 E BugleRcsEngine: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-25 16:40:39.018  3261  3285 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-25 16:40:39.018  3261  3285 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-25 16:40:40.205  4799  4873 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-25 16:40:41.269   519  1831 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity} from uid 2000
+12-25 16:40:41.426   519   566 I ActivityManager: Start proc 5021:com.dsco.vizir/u0a167 for pre-top-activity {com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity}
+12-25 16:40:43.158  5021  5021 V Unity   : Context Type: GameActivity
+12-25 16:40:43.217  5021  5208 I Unity   : UnityApplication::CreateInstance
+12-25 16:40:43.218  5021  5208 I Unity   : GameActivity Package Version '4.4.0'
+12-25 16:40:43.225  5021  5208 I Unity   : Starting Game Loop
+12-25 16:40:43.232  5021  5208 I Unity   : Handle cmd APP_CMD_START(11)
+12-25 16:40:43.235  5021  5208 I Unity   : Handle cmd APP_CMD_RESUME(12)
+12-25 16:40:43.241  5021  5208 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-25 16:40:43.262  5021  5208 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-25 16:40:43.310  5021  5208 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+12-25 16:40:43.311  5021  5208 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+12-25 16:40:43.368   519   564 D ArtManagerInternalImpl: /data/misc/iorapd/com.dsco.vizir/21/com.unity3d.player.UnityPlayerGameActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-25 16:40:43.372   519   564 I ActivityTaskManager: Displayed com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity: +2s94ms
+12-25 16:40:43.462  5021  5208 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+12-25 16:40:43.463  5021  5208 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+12-25 16:40:43.983  5021  5208 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~l2RrtukYx0PhHCp_KGmAJg==/com.dsco.vizir-ockf3yslM5dcN3Jad6pl2w==/base.apk"],nativeLibraryDirectories=[/data/app/~~l2RrtukYx0PhHCp_KGmAJg==/com.dsco.vizir-ockf3yslM5dcN3Jad6pl2w==/lib/arm, /data/app/~~l2RrtukYx0PhHCp_KGmAJg==/com.dsco.vizir-ockf3yslM5dcN3Jad6pl2w==/base.apk!/lib/armeabi-v7a, /system/lib]]
+12-25 16:40:43.995  5021  5208 I Unity   : SystemInfo CPU = x86-64 SSE3 SSE4.1 SSE4.2 AVX AVX2, Cores = 1, Memory = 5939mb
+12-25 16:40:43.996  5021  5208 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+12-25 16:40:44.001  5021  5208 I Unity   : ApplicationInfo 'com.dsco.vizir', Version '2.0.0', Min API Level '26', Target API Level '36'
+12-25 16:40:44.001  5021  5208 I Unity   : Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch, Version '6000.6.12f1 (ab2f669eaf9f)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'armeabi-v7a', Stripping 'Enabled'
+12-25 16:40:44.002  5021  5208 I Unity   : Device Model 'Google sdk_gphone_x86_64', OS 'Android OS 11 (API 30)'
+12-25 16:40:45.215  5445  5500 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-25 16:40:45.443  5021  5208 I Unity   : Company Name: D&S Co.
+12-25 16:40:45.443  5021  5208 I Unity   : Product Name: Vizir
+12-25 16:40:45.666  5021  5208 I chatty  : uid=10167(com.dsco.vizir) Unity Main Thre identical 1 line
+12-25 16:40:45.685  5021  5208 I chatty  : uid=10167(com.dsco.vizir) Unity Main Thre identical 4 lines
+12-25 16:40:45.766  2973  4217 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 16:40:45.766  2973  4217 E libc    : Access denied finding property "service.adb.tls.port"
+12-25 16:40:46.280   441   441 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-25 16:40:50.114  5021  5208 I Unity   :     HasWindow = 1, HasFocus = 0
+12-25 16:40:50.115  5021  5208 I Unity   : Handle cmd APP_CMD_WINDOW_RESIZED(3)
+12-25 16:40:50.119  5021  5208 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+12-25 16:40:50.120  5021  5208 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-25 16:40:50.122  5021  5208 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+12-25 16:40:50.131  5021  5208 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-25 16:40:50.482  5825  5861 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-25 16:41:07.413   519   564 I ActivityTaskManager: Fully drawn com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity: +26s144ms
+12-25 16:41:24.758  6180  6227 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-25 16:41:36.425  2973  4217 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 16:41:36.425  2973  4217 E libc    : Access denied finding property "service.adb.tls.port"
+12-25 16:42:03.727  5021  5208 W UnityNotifications: No custom_notification_android_activity found, attempting to find app activity class
+12-25 16:42:05.140  5021  5208 W Unity   : Vizir IAP baglanti koptu: GooglePlayStore connection failed
+12-25 16:42:05.140  5021  5208 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-25 16:42:05.140  5021  5208 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+12-25 16:42:05.140  5021  5208 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+12-25 16:42:05.140  5021  5208 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:SendDisconnectionEvent(StoreConnectionFailureDescription)
+12-25 16:42:05.140  5021  5208 W Unity   : UnityEngine.Purchasing.<OnStoreConnectionFailed>d__12:MoveNext()
+12-25 16:42:05.140  5021  5208 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+12-25 16:42:05.140  5021  5208 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:OnStoreConnectionFailed(StoreConnectionFailureDescription)
+12-25 16:42:05.140  5021  5208 W Unity   : UnityEngine.Purchasing.BillingClientStateListener:HandleBillingSetupFinished(AndroidJavaObject)
+12-25 16:42:05.140  5021  5208 W Unity   : System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+12-25 16:42:05.140  5021  5208 W Unity   : System.Reflection.MethodBase:Invoke(Object, Object[])
+12-25 16:42:05.140  5021  5208 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, Object[])
+12-25 16:42:05.140  5021  5208 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, IntPtr)
+12-25 16:42:05.140  5021  5208 W Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+12-25 16:42:05.140  5021  5208 W Unity   : 
+12-25 16:42:05.153  5021  5208 W Unity   : Vizir IAP urun alinamadi: Product Service couldn't execute its task, store connection state: Disconnected
+12-25 16:42:05.153  5021  5208 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-25 16:42:05.153  5021  5208 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+12-25 16:42:05.153  5021  5208 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+12-25 16:42:05.153  5021  5208 W Unity   : Vizir.<Init>d__16:MoveNext()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+12-25 16:42:05.153  5021  5208 W Unity   : Unity.Services.Core.<InitializeAsync>d__27:MoveNext()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+12-25 16:42:05.153  5021  5208 W Unity   : Unity.Services.Core.Internal.<InitializeAsync>d__27:MoveNext()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+12-25 16:42:05.153  5021  5208 W Unity   : Unity.Services.Core.Internal.<InitializeServicesAsync>d__33:MoveNext()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+12-25 16:42:05.153  5021  5208 W Unity   : Unity.Services.Core.Internal.<<InitializeServicesAsync>g__InitializePackagesAsync|1>d:MoveNext()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+12-25 16:42:05.153  5021  5208 W Unity   : Unity.Services.Core.Internal.<InitializeRegistryAsync>d__3:MoveNext()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+12-25 16:42:05.153  5021  5208 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boo
+12-25 16:42:45.027  2973  4217 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 16:42:45.027  2973  4217 E libc    : Access denied finding property "service.adb.tls.port"
+12-25 16:46:04.853  2973  4217 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 16:46:04.853  2973  4217 E libc    : Access denied finding property "service.adb.tls.port"
+12-25 16:46:36.422  7360  7360 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-25 16:47:43.818  7464  7464 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:47:43.822  7464  7464 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:47:43.822  7464  7464 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:47:43.822  7464  7464 I AndroidRuntime: Using default boot image
+12-25 16:47:43.822  7464  7464 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:47:43.822  7464  7464 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:47:43.822  7464  7464 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:47:43.930  7464  7464 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:47:43.976  7464  7464 D AndroidRuntime: Shutting down VM
+12-25 16:48:00.538  7496  7496 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:48:00.546  7496  7496 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:48:00.546  7496  7496 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:48:00.546  7496  7496 I AndroidRuntime: Using default boot image
+12-25 16:48:00.546  7496  7496 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:48:00.546  7496  7496 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:48:00.546  7496  7496 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:48:00.675  7496  7496 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:48:00.734  7496  7496 D AndroidRuntime: Shutting down VM
+12-25 16:48:01.708  7511  7511 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:48:01.713  7511  7511 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:48:01.713  7511  7511 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:48:01.713  7511  7511 I AndroidRuntime: Using default boot image
+12-25 16:48:01.714  7511  7511 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:48:01.714  7511  7511 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:48:01.714  7511  7511 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:48:01.924  7511  7511 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:48:01.958  7511  7511 D AndroidRuntime: Shutting down VM
+12-25 16:48:02.979  7527  7527 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:48:02.990  7527  7527 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:48:02.990  7527  7527 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:48:02.990  7527  7527 I AndroidRuntime: Using default boot image
+12-25 16:48:02.990  7527  7527 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:48:02.990  7527  7527 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:48:02.990  7527  7527 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:48:03.156  7527  7527 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:48:03.228  7527  7527 D AndroidRuntime: Shutting down VM
+12-25 16:48:04.197  7542  7542 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:48:04.201  7542  7542 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:48:04.206  7542  7542 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:48:04.206  7542  7542 I AndroidRuntime: Using default boot image
+12-25 16:48:04.206  7542  7542 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:48:04.206  7542  7542 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:48:04.206  7542  7542 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:48:04.313  7542  7542 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:48:04.341  7542  7542 D AndroidRuntime: Shutting down VM
+12-25 16:48:06.294  7566  7566 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:48:06.300  7566  7566 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:48:06.300  7566  7566 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:48:06.300  7566  7566 I AndroidRuntime: Using default boot image
+12-25 16:48:06.300  7566  7566 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:48:06.300  7566  7566 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:48:06.300  7566  7566 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:48:06.431  7566  7566 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:48:06.462  7566  7566 D AndroidRuntime: Shutting down VM
+12-25 16:48:15.095  7589  7589 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:48:15.097  7589  7589 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:48:15.097  7589  7589 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:48:15.097  7589  7589 I AndroidRuntime: Using default boot image
+12-25 16:48:15.097  7589  7589 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:48:15.097  7589  7589 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:48:15.097  7589  7589 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:48:15.226  7589  7589 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:48:15.252  7589  7589 D AndroidRuntime: Shutting down VM
+12-25 16:48:16.237  7604  7604 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:48:16.249  7604  7604 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:48:16.249  7604  7604 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:48:16.249  7604  7604 I AndroidRuntime: Using default boot image
+12-25 16:48:16.249  7604  7604 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:48:16.249  7604  7604 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:48:16.249  7604  7604 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:48:16.382  7604  7604 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:48:16.404  7604  7604 D AndroidRuntime: Shutting down VM
+12-25 16:48:17.368  7619  7619 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:48:17.369  7619  7619 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:48:17.369  7619  7619 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:48:17.369  7619  7619 I AndroidRuntime: Using default boot image
+12-25 16:48:17.369  7619  7619 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:48:17.369  7619  7619 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:48:17.369  7619  7619 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:48:17.470  7619  7619 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:48:17.482  7619  7619 D AndroidRuntime: Shutting down VM
+12-25 16:48:18.405  7634  7634 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:48:18.407  7634  7634 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:48:18.409  7634  7634 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:48:18.409  7634  7634 I AndroidRuntime: Using default boot image
+12-25 16:48:18.409  7634  7634 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:48:18.409  7634  7634 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:48:18.410  7634  7634 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:48:18.501  7634  7634 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:48:18.602  7634  7634 D AndroidRuntime: Shutting down VM
+12-25 16:48:20.460  7655  7655 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:48:20.468  7655  7655 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:48:20.468  7655  7655 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:48:20.468  7655  7655 I AndroidRuntime: Using default boot image
+12-25 16:48:20.468  7655  7655 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:48:20.468  7655  7655 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:48:20.468  7655  7655 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:48:20.585  7655  7655 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:48:20.594  7655  7655 D AndroidRuntime: Shutting down VM
+12-25 16:48:36.036  7682  7682 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:48:36.037  7682  7682 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:48:36.038  7682  7682 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:48:36.038  7682  7682 I AndroidRuntime: Using default boot image
+12-25 16:48:36.038  7682  7682 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:48:36.038  7682  7682 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:48:36.038  7682  7682 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:48:36.116  7682  7682 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:48:36.136  7682  7682 D AndroidRuntime: Shutting down VM
+12-25 16:48:52.303  7709  7709 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:48:52.310  7709  7709 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:48:52.310  7709  7709 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:48:52.310  7709  7709 I AndroidRuntime: Using default boot image
+12-25 16:48:52.310  7709  7709 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:48:52.310  7709  7709 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:48:52.310  7709  7709 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:48:52.428  7709  7709 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:48:52.454  7709  7709 D AndroidRuntime: Shutting down VM
+12-25 16:49:03.853  7730  7730 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:49:03.855  7730  7730 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:49:03.855  7730  7730 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:49:03.855  7730  7730 I AndroidRuntime: Using default boot image
+12-25 16:49:03.855  7730  7730 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:49:03.855  7730  7730 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:49:03.855  7730  7730 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:49:03.952  7730  7730 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:49:03.990  7730  7730 D AndroidRuntime: Shutting down VM
+12-25 16:49:13.379  7753  7753 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:49:13.381  7753  7753 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:49:13.381  7753  7753 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:49:13.381  7753  7753 I AndroidRuntime: Using default boot image
+12-25 16:49:13.381  7753  7753 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:49:13.381  7753  7753 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:49:13.382  7753  7753 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:49:13.521  7753  7753 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:49:13.556  7753  7753 D AndroidRuntime: Shutting down VM
+12-25 16:49:15.124  7768  7768 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 16:49:15.126  7768  7768 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 16:49:15.129  7768  7768 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 16:49:15.129  7768  7768 I AndroidRuntime: Using default boot image
+12-25 16:49:15.129  7768  7768 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 16:49:15.129  7768  7768 I AndroidRuntime: Leaving lock profiling enabled
+12-25 16:49:15.129  7768  7768 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 16:49:15.243  7768  7768 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 16:49:15.275  7768  7768 D AndroidRuntime: Shutting down VM
