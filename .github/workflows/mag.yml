@@ -1,0 +1,40 @@
+# Magaza goruntuleri ve tanitim videosu kareleri: hazir web derlemesini basliksiz Chrome'da acar, plan/<is>.json'u oynatir, sonucu mag-<is> dalina koyar.
+name: Magaza cekimi
+on:
+  push:
+    branches: [mag]
+permissions: { contents: write }
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs: { isler: "${{ steps.l.outputs.isler }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "isler=$(python3 -c 'import json;print(json.dumps(json.load(open("isler.json"))))')" >> $GITHUB_OUTPUT
+  cek:
+    needs: liste
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy: { fail-fast: false, matrix: { is: "${{ fromJson(needs.liste.outputs.isler) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hazirla
+        run: |
+          IS=${{ matrix.is }}; O=${IS%%-*}; case $O in hali) D=dedemindeposu;; cay) D=cayocagi;; esac
+          git clone -q --depth 1 -b v3-webgl https://github.com/dsco-studio/$D.git oyun; git -C oyun log -1 --format=%s; ls oyun; nproc; free -g | head -2
+          sudo mkdir -p /opt/npm-tools && sudo chown $USER /opt/npm-tools && cd /opt/npm-tools && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i --no-audit --no-fund playwright >/dev/null 2>&1; google-chrome --version
+          case $IS in *-video-*) (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) >/dev/null 2>&1; ffmpeg -version | head -1;; esac
+      - name: Cek
+        run: |
+          IS=${{ matrix.is }}; mkdir -p cik
+          case $IS in
+            *-video-*) L=${IS##*-}; NODE_PATH=/opt/npm-tools/node_modules node video.js oyun $L cik ;;
+            *-kesif*)  node kare.js oyun plan/$IS.json ;;
+            *)         node mag.js oyun plan/$IS.json ;;
+          esac
+      - name: Sonucu koy
+        if: always()
+        run: |
+          mkdir -p cik; cd cik; ls | wc -l; du -sh .; git init -q -b mag-${{ matrix.is }}; git add -A; git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "cekim ${{ matrix.is }} ${{ github.run_number }}" --allow-empty
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" mag-${{ matrix.is }}
