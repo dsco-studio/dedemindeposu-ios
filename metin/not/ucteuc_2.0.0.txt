@@ -1,0 +1,18 @@
+What changed in 2.0.0: the whole game is now drawn in 3D (tiles, shelf, market stalls, street and characters); the rules, purchases, ads and data collection are the same as in 1.0.0. Also new since 1.0.0: eight new shops with 96 new items and new levels, customers who arrive in the middle of a level, new obstacles (chain, glass case, rope pairs, golden tile), the Shop of the Week, four new languages, a larger text option and iPad support (portrait, landscape and resizable windows; in wide windows the game stays in a centered column and scenery fills the sides).
+
+1. Purpose and audience: Triple Bazaar (Üçte Üç) is a relaxing single-player tile-matching puzzle for a general audience. Items sold in a Turkish bazaar are stacked on a counter. The player taps uncovered items to send them to a 7-slot shelf; three of the same item disappear. A level is won when the counter is empty and lost when the shelf is full. Later levels add obstacles such as sacks, chains and glass, customers who ask for a set of items, and a new shop every week.
+
+2. Setup and access: no account, login or setup is required. Launch the app and tap the large yellow 'Oyna' (Play) button. The language (Turkish, English, German, Azerbaijani, Spanish, French, Italian, Portuguese) can be changed in Settings.
+
+3. Where to find things: the shop is the 'Çarşı' (Bazaar) tile at the bottom left of the home screen. 'Alımları geri yükle' (Restore purchases) is at the bottom of the shop. The privacy policy is in Settings.
+
+4. External services: Google AdMob (Google Mobile Ads SDK) for optional rewarded ads and interstitial ads (interstitials only after level 10, at most one every 3 levels and never more than one in 2 minutes), Google UMP for ad consent, and Apple StoreKit through Unity IAP for in-app purchases. The app asks for App Tracking Transparency permission at first launch, before any ad is requested. Firebase Analytics and Crashlytics are used for usage statistics and crash reports, and the Meta SDK measures installs that come from ads. The device's advertising identifier is used only after the player allows it in the App Tracking Transparency prompt. Progress is stored on the device and in the player's own iCloud (key-value storage), so it survives a reinstall. There is no login, server of our own, other payment processor or AI service.
+
+5. Regional differences: the app works the same way in every region. The only difference is the ad consent form shown in the EEA, UK and Switzerland as required by law.
+
+6. Regulated industry / third-party material: not a regulated industry. The artwork, music and texts were made for this game by the developer (D&S Co.). The only third-party content is the ads served by Google AdMob.
+
+7. In-app purchases (all optional, the whole game can be played for free):
+- com.dsco.ucteuc.noads (non-consumable): removes interstitial ads. Optional rewarded ads stay available.
+- com.dsco.ucteuc.master (non-consumable): removes interstitial ads and gives 4,000 coins and 3 of each booster once.
+- com.dsco.ucteuc.akce_small / akce_medium / akce_large (consumable): 1,500 / 5,000 / 15,000 in-game coins, used for boosters.

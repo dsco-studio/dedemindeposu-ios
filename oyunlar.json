@@ -100,11 +100,11 @@
   ],
   "enaz_derleme": 8,
   "sonraki": {
-   "surum": "1.1.0",
-   "enaz_derleme": 13,
+   "surum": "2.0.0",
+   "enaz_derleme": 21,
    "gorsel": [
     "ucteuc",
-    "magaza-uu11"
+    "magaza200-uu"
    ],
    "kisa": {
     "tr": "tr",
@@ -220,11 +220,11 @@
   ],
   "enaz_derleme": 6,
   "sonraki": {
-   "surum": "1.1.0",
-   "enaz_derleme": 12,
+   "surum": "2.0.0",
+   "enaz_derleme": 21,
    "gorsel": [
     "ucteuc",
-    "magaza-vz11"
+    "magaza200-vz"
    ],
    "kisa": {
     "tr": "tr",
