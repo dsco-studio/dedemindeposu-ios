@@ -1,0 +1,57 @@
+acilis com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity
+Starting: Intent { cmp=com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity (has extras) }
+UYARI
+h01 11313 ms pid 5078
+h02 11776 ms pid 5078
+h03 12189 ms pid 5078
+h04 12603 ms pid 5078
+h05 13002 ms pid 5078
+h06 13470 ms pid 5078
+h07 13893 ms pid 5078
+h08 14327 ms pid 5078
+h09 14699 ms pid 5078
+h10 15112 ms pid 5078
+h11 15595 ms pid 5078
+h12 16003 ms pid 5078
+h13 16551 ms pid 5078
+h14 18272 ms pid 5078
+h15 20312 ms pid 5078
+h16 21845 ms pid 5078
+h17 23224 ms pid 5078
+h18 23807 ms pid 5078
+h19 24194 ms pid 5078
+h20 24558 ms pid 5078
+h21 24943 ms pid 5078
+h22 25492 ms pid 5078
+h23 25894 ms pid 5078
+h24 26319 ms pid 5078
+h25 26747 ms pid 5078
+h26 27083 ms pid 5078
+h27 27505 ms pid 5078
+h28 28066 ms pid 5078
+h29 28913 ms pid 5078
+h30 39115 ms pid 
+h31 128312 ms pid 
+h32 128326 ms pid 
+h33 128333 ms pid 
+h34 128340 ms pid 
+a1 136352 ms pid 
+a2 144362 ms pid 
+a3 152372 ms pid 
+a4 160383 ms pid 
+a5 168393 ms pid 
+a6 176404 ms pid 
+boy 
+o1 192419 ms pid 
+o2 192427 ms pid 
+o3 200437 ms pid 
+b1 203480 ms pid 
+b2 206523 ms pid 
+b3 220534 ms pid 
+b4 230545 ms pid 
+c1 242557 ms pid 
+g1 250570 ms pid 
+g2 253582 ms pid 
+g3 256595 ms pid 
+g4 261611 ms pid 
+g5 265623 ms pid 
