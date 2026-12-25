@@ -19,6 +19,6 @@ case $OYUN in
   t 228 560 b1 4; t 760 560 b2 10; t 492 560 b3 4; t 228 560 b4 10; t 760 560 b5 4; t 492 560 b6 12; sleep 8; cek b7; sleep 8; cek b8; geri g0 14; t 500 630 c1 16; cek c2; geri g1 10; geri g2 3; sleep 5; adb shell 'input keyevent 4; sleep 1; input keyevent 4'; sleep 5; cek g5; adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | tee -a cik/sonuc.txt;;
  hali)
   t 820 845 o1 16; cek o2; sleep 8; cek o3
-  for k in 1 2; do for y in 300 335 370 405 440 475 510 545 580 615; do s 120 $y 860 $((y+12)) 900; s 860 $((y+12)) 120 $((y+24)) 900; done; sleep 3; cek b$k; done; sleep 14; cek b3; sleep 14; cek b4; sleep 14; cek b5; geri g0 16; geri g1 10; geri g2 3; sleep 5; adb shell 'input keyevent 4; sleep 1; input keyevent 4'; sleep 5; cek g5; adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | tee -a cik/sonuc.txt;;
+  for k in 1 2 3; do for y in 232 268 304 340 376 412 448 484 520 556 592 628 664; do s 70 $y 930 $((y+12)) 800; s 930 $((y+12)) 70 $((y+24)) 800; done; sleep 3; cek b$k; done; sleep 14; cek b4; sleep 14; cek b5; sleep 14; cek b6; geri g0 16; geri g1 10; geri g2 3; sleep 5; adb shell 'input keyevent 4; sleep 1; input keyevent 4'; sleep 5; cek g5; adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | tee -a cik/sonuc.txt;;
 esac
 adb logcat -d > cik/log.txt; grep -E "Unity|AndroidRuntime|DEBUG|FATAL|libc|Vulkan" cik/log.txt | head -400 > cik/unity.txt; adb shell dumpsys meminfo $PAKET | head -40 > cik/bellek.txt; gzip -9 cik/log.txt; exit 0
