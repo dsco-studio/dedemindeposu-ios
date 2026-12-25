@@ -1,0 +1,18 @@
+What changed in 2.0.0: the whole game is now drawn in 3D (board, sweets, workshop and characters); the rules, purchases and ads are the same as in 1.0.0. Also new since 1.0.0: Tray of the Day (one special level a day with a streak reward), the weekly Spin Festival, 12 Master Badges, five new languages, larger text and reduced motion options, and rebalanced levels.
+
+1. Purpose and audience: Delight Master (Lokum Ustası) is a single-player match-3 puzzle for a general audience, set in an old Turkish delight shop. The player swaps sweets to match three or more, collects the goals of the level within a limited number of moves and earns stars, which rebuild the shop area by area. A gauge fills while playing; when it is full, the player can spin the copper tray left or right and all sweets fall in the new direction.
+
+2. Setup and access: no login is required. Launch the app, tap the large green 'Bölüm 1' (Level 1) button on the home screen, then 'Bölüm 1' on the map and 'OYNA' (Play). The language (Turkish, English, German, Spanish, French, Italian, Portuguese) can be changed in Settings.
+
+3. Where to find things: the shop is the 'Çarşı' (Bazaar) button at the bottom left of the home screen. 'Satın almaları geri yükle' (Restore purchases) and the privacy policy are in Settings (the gear button at the top right).
+
+4. External services: Google AdMob (Google Mobile Ads SDK) for optional rewarded ads and interstitial ads (interstitials only after level 15, at most one every 3 levels and never more than one in 90 seconds), Google UMP for ad consent, and Apple StoreKit through Unity IAP for in-app purchases. Unity Gaming Services (Authentication, Cloud Save, Analytics) keep a backup of the player's progress and measure usage; signing in happens silently with Game Center or an anonymous ID, there is no account to create. Firebase Analytics and Crashlytics are used for usage statistics and crash reports, and the Meta SDK measures installs that come from ads. The app asks for App Tracking Transparency permission at first launch, before any ad is requested, and uses the device's advertising identifier only after the player allows it. There is no server of our own, other payment processor or AI service.
+
+5. Regional differences: the app works the same way in every region. The only difference is the ad consent form shown in the EEA, UK and Switzerland as required by law.
+
+6. Regulated industry / third-party material: not a regulated industry. The artwork, music and texts were made for this game by the developer (D&S Co.). The only third-party content is the ads served by Google AdMob.
+
+7. In-app purchases (all optional, the whole game can be played for free):
+- lu_remove_ads (non-consumable): removes interstitial ads. Optional rewarded ads stay available.
+- lu_master_pack (non-consumable): removes interstitial ads and gives 6,000 coins and 3 of each booster once.
+- lu_coins_small / lu_coins_medium / lu_coins_large (consumable): 2,000 / 6,500 / 20,000 in-game coins, used for boosters and extra moves.

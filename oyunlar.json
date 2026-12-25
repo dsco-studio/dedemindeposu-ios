@@ -221,7 +221,7 @@
   "enaz_derleme": 6,
   "sonraki": {
    "surum": "2.0.0",
-   "enaz_derleme": 21,
+   "enaz_derleme": 23,
    "gorsel": [
     "ucteuc",
     "magaza200-vz"
@@ -552,6 +552,32 @@
   }
  },
  "lokum": {
-  "paket": "com.dsco.lokumustasi"
+  "paket": "com.dsco.lokumustasi",
+  "sonraki": {
+   "surum": "2.0.0",
+   "enaz_derleme": 31,
+   "gorsel": [
+    "lokumustasi",
+    "magaza200-lk"
+   ],
+   "kisa": {
+    "tr": "tr",
+    "en-US": "en",
+    "en-GB": "en",
+    "de-DE": "de",
+    "es-ES": "es",
+    "es-MX": "es",
+    "fr-FR": "fr",
+    "it": "it",
+    "pt-BR": "pt"
+   },
+   "adres": {
+    "gizlilik": "https://dsco-studio.github.io/lokumustasi/privacy.html?lang=en",
+    "gizlilik_tr": "https://dsco-studio.github.io/lokumustasi/privacy.html?lang=tr",
+    "destek": "https://dsco-studio.github.io/lokumustasi/support.html?lang=en",
+    "destek_tr": "https://dsco-studio.github.io/lokumustasi/support.html?lang=tr",
+    "site": "https://dsco-studio.github.io/lokumustasi/"
+   }
+  }
  }
 }
