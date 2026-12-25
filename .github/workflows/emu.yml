@@ -8,15 +8,15 @@ jobs:
   dene:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    strategy: { fail-fast: false, matrix: { include: [ {is: hali-vk, api: 30, hedef: google_apis}, {is: cay-vk, api: 30, hedef: google_apis}, {is: hali-gl, api: 30, hedef: google_apis}, {is: cay-gl, api: 30, hedef: google_apis} ] } }
+    strategy: { fail-fast: false, matrix: { include: [ {is: cay-211, dal: android} ] } }
     steps:
       - uses: actions/checkout@v4
       - name: Paketi hazirla
         run: |
           IS=${{ matrix.is }}; O=${IS%%-*}
           case $O in hali) D=dedemindeposu; P=com.dsco.dedemindeposu;; cay) D=cayocagi; P=com.dsco.cayocagi;; esac
-          echo "PAKET=$P" >> $GITHUB_ENV; echo "API=${IS##*-}" >> $GITHUB_ENV
-          git clone -q --depth 1 -b v3-android https://github.com/dsco-studio/$D.git aab
+          echo "PAKET=$P" >> $GITHUB_ENV; echo "OYUN=$O" >> $GITHUB_ENV; echo "API=${IS##*-}" >> $GITHUB_ENV
+          git clone -q --depth 1 -b ${{ matrix.dal }} https://github.com/dsco-studio/$D.git aab
           cat aab/*.aab.part-* > app.aab 2>/dev/null || cp aab/*.aab app.aab; ls -la app.aab
           curl -sSL -o bundletool.jar https://github.com/google/bundletool/releases/download/1.18.1/bundletool-all-1.18.1.jar
           keytool -genkeypair -keystore d.ks -storepass android -keypass android -alias a -keyalg RSA -keysize 2048 -validity 3000 -dname "CN=deneme"
@@ -29,8 +29,8 @@ jobs:
       - name: Emulator
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: ${{ matrix.api }}
-          target: ${{ matrix.hedef }}
+          api-level: 30
+          target: google_apis
           arch: x86_64
           profile: pixel_6
           cores: 4
