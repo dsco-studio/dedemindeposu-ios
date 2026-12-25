@@ -8,7 +8,7 @@ jobs:
   dene:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    strategy: { fail-fast: false, matrix: { include: [ {is: hali-vk, api: 30, hedef: google_apis}, {is: cay-vk, api: 30, hedef: google_apis}, {is: hali-gl, api: 33, hedef: google_apis_playstore}, {is: cay-gl, api: 33, hedef: google_apis_playstore} ] } }
+    strategy: { fail-fast: false, matrix: { include: [ {is: hali-vk, api: 30, hedef: google_apis}, {is: cay-vk, api: 30, hedef: google_apis}, {is: hali-gl, api: 30, hedef: google_apis}, {is: cay-gl, api: 30, hedef: google_apis} ] } }
     steps:
       - uses: actions/checkout@v4
       - name: Paketi hazirla

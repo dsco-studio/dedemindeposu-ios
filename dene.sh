@@ -3,7 +3,7 @@
 mkdir -p cik; adb shell getprop ro.product.cpu.abilist | tee cik/abi.txt; adb install -r universal.apk || { echo KURULAMADI > cik/sonuc.txt; exit 0; }
 adb shell settings put global window_animation_scale 0; adb logcat -c
 EK=""; [ "$API" = gl ] && EK='-e unity -force-gles31'
-adb shell am start -W -n $PAKET/com.unity3d.player.UnityPlayerActivity $EK || adb shell monkey -p $PAKET -c android.intent.category.LAUNCHER 1
+AK=$(adb shell cmd package resolve-activity --brief $PAKET | tail -1 | tr -d '\r'); echo "acilis $AK" >> cik/sonuc.txt; adb shell am start -n "$AK" $EK | tee -a cik/sonuc.txt
 cek(){ adb exec-out screencap -p > cik/$1.png; echo "$1 $(adb shell pidof $PAKET)" >> cik/sonuc.txt; }
 for i in 1 2 3 4 5 6; do sleep 12; cek a$i; done
 # izin/riza pencereleri icin ortadaki ve alttaki dugmelere dokun
