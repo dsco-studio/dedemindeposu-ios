@@ -1,0 +1,30 @@
+acilis com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity
+Starting: Intent { cmp=com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity }
+h1 243 ms pid 4384
+h2 1737 ms pid 4384
+h3 2640 ms pid 4384
+h4 3075 ms pid 4384
+h5 3515 ms pid 4384
+h6 4006 ms pid 4384
+h7 4341 ms pid 4384
+h8 4881 ms pid 4384
+a1 17908 ms pid 4384
+a2 29538 ms pid 4384
+a3 43577 ms pid 4384
+a4 57134 ms pid 4384
+a5 71055 ms pid 4384
+a6 84781 ms pid 4384
+a7 98261 ms pid 4384
+a8 112168 ms pid 4384
+boy 1080x2400
+b1 118575 ms pid 4384
+b2 131124 ms pid 4384
+b3 137646 ms pid 4384
+b4 150102 ms pid 4384
+b5 156596 ms pid 4384
+b6 174517 ms pid 4384
+b7 185354 ms pid 4384
+g1 195005 ms pid 4384
+g2 203222 ms pid 4384
+g3 207022 ms pid 4384
+g4 211828 ms pid 4384
