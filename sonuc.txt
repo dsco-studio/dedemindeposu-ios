@@ -1,0 +1,55 @@
+acilis com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity
+Starting: Intent { cmp=com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity (has extras) }
+UYARI
+h01 11539 ms pid 4926
+h02 12290 ms pid 4926
+h03 12982 ms pid 4926
+h04 13636 ms pid 4926
+h05 14422 ms pid 4926
+h06 14996 ms pid 4926
+h07 15475 ms pid 4926
+h08 15947 ms pid 4926
+h09 16376 ms pid 4926
+h10 16800 ms pid 4926
+h11 17305 ms pid 4926
+h12 17727 ms pid 4926
+h13 18195 ms pid 4926
+h14 19082 ms pid 4926
+h15 19654 ms pid 4926
+h16 20119 ms pid 4926
+h17 20611 ms pid 4926
+h18 21067 ms pid 4926
+h19 21512 ms pid 4926
+h20 21952 ms pid 4926
+h21 22510 ms pid 4926
+h22 22981 ms pid 4926
+h23 23531 ms pid 4926
+h24 24129 ms pid 4926
+h25 36779 ms pid 4926
+h26 46176 ms pid 4926
+h27 54499 ms pid 4926
+h28 65115 ms pid 4926
+h29 66499 ms pid 4926
+h30 67336 ms pid 4926
+h31 75736 ms pid 4926
+h32 76351 ms pid 4926
+h33 77026 ms pid 4926
+h34 78073 ms pid 4926
+a1 86882 ms pid 4926
+a2 96413 ms pid 4926
+a3 105462 ms pid 4926
+a4 114531 ms pid 4926
+a5 123736 ms pid 4926
+a6 132795 ms pid 4926
+boy 540x1200
+b1 137970 ms pid 4926
+b2 148711 ms pid 4926
+b3 153409 ms pid 4926
+b4 164350 ms pid 4926
+b5 169196 ms pid 4926
+b6 184636 ms pid 4926
+b7 193522 ms pid 4926
+g1 201552 ms pid 4926
+g2 208178 ms pid 4926
+g3 212598 ms pid 4926
+g4 218544 ms pid 4926
