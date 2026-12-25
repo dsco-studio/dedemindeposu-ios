@@ -1,0 +1,17 @@
+1. What changed in 3.0.0: the whole game is now drawn in 3D: the courtyard, the rugs (pile, raised mud, foam and water), the tools and Pamuk the cat, who watches from the courtyard. The washed rug is rinsed and hung on the line at the end of a level. New sounds for every tool, a rearranged home screen, a new opening screen, and a level now ends when about 93% of the dirt is gone. Purchases, ads and data collection are the same as in 2.1.1.
+
+2. Purpose and audience: A relaxing rug-washing puzzle game for a general audience. Each level is a dirty rug; the player swipes to clean it with tools (brush, hose, spray, roller, scraper, steamer, comb, needle) using a limited water tank. Levels are grouped into customer orders in an "Order Book"; coins decorate Pamuk's shop and courtyard.
+
+3. Setup and access: No account, login or setup. Launch the app, follow the short tutorial and tap "Yıka" (Wash) on the home screen. Language: Settings ("Ayarlar") > "Dil": Turkish, English, German, Azerbaijani, Spanish, French, Italian, Portuguese. The in-app purchases are in "Çarşı" (Bazaar, right side of the home screen); "Alımları geri yükle" (Restore purchases) is at the bottom of the Bazaar.
+
+4. External services: Google AdMob (rewarded and interstitial ads) with Google UMP consent; Apple App Tracking Transparency prompt at first launch before any ad is requested; Firebase Analytics, Firebase Crashlytics and the Meta (Facebook) SDK for install/ad measurement and crash reports; Apple StoreKit for purchases; iCloud key-value storage to back up progress; optional local notifications. No login, no server of our own, no AI services.
+
+5. Regional differences: Identical in all regions, except the ad consent message shown in the EEA/UK/Switzerland.
+
+6. Third-party material: Not a regulated industry. All artwork, music and text are owned by the developer (D&S Co.).
+
+7. In-App Purchases (optional; the whole game can be played without paying):
+- dd_remove_ads (non-consumable): removes interstitial ads permanently.
+- dd_master_pack (non-consumable): removes interstitial ads, gives 6,000 coins and 3 of each booster once.
+- dd_coins_small / dd_coins_medium / dd_coins_large (consumable): 2,000 / 6,500 / 20,000 coins.
+Non-consumables can be restored with "Restore purchases" in the Bazaar.

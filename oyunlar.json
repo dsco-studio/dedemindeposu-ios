@@ -245,11 +245,11 @@
  },
  "cayocagi": {
   "paket": "com.dsco.cayocagi",
-  "surum": "2.1.1",
-  "enaz_derleme": 24,
+  "surum": "3.0.0",
+  "enaz_derleme": 41,
   "gorsel": [
    "cayocagi",
-   "magaza211"
+   "magaza300"
   ],
   "kisa": {
    "tr": "tr",
@@ -526,11 +526,11 @@
  },
  "pirilhali": {
   "paket": "com.dsco.dedemindeposu",
-  "surum": "2.1.1",
-  "enaz_derleme": 25,
+  "surum": "3.0.0",
+  "enaz_derleme": 37,
   "gorsel": [
    "dedemindeposu",
-   "magaza211"
+   "magaza300"
   ],
   "kisa": {
    "tr": "tr",
