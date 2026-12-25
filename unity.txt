@@ -1,0 +1,400 @@
+12-25 13:21:54.201   777  4433 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-25 13:21:54.201   777  4433 E BackupHelper: 	at libcore.io.Linux.open(Native Method)
+12-25 13:21:54.201   777  4433 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-25 13:21:54.201   777  4433 E BackupHelper: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-25 13:21:54.201   777  4433 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-25 13:21:54.201   777  4433 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-25 13:21:54.378  2602  2637 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-25 13:21:54.378  2602  2637 E BugleRcsEngine: 	at libcore.io.Linux.open(Native Method)
+12-25 13:21:54.378  2602  2637 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-25 13:21:54.378  2602  2637 E BugleRcsEngine: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-25 13:21:54.378  2602  2637 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-25 13:21:54.378  2602  2637 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-25 13:21:54.979  2602  2637 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-25 13:21:54.979  2602  2637 E BugleRcsEngine: 	at libcore.io.Linux.open(Native Method)
+12-25 13:21:54.979  2602  2637 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-25 13:21:54.979  2602  2637 E BugleRcsEngine: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-25 13:21:54.979  2602  2637 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-25 13:21:54.979  2602  2637 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-25 13:21:57.133   529  4557 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity} from uid 2000
+12-25 13:21:57.200   529   576 I ActivityManager: Start proc 4674:com.dsco.cayocagi/u0a167 for pre-top-activity {com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity}
+12-25 13:21:57.352  4644  4644 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-25 13:21:58.469  3017  4848 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 13:21:58.469  3017  4848 E libc    : Access denied finding property "service.adb.tls.port"
+12-25 13:21:58.527  4674  4674 V Unity   : Context Type: GameActivity
+12-25 13:21:58.561  4674  4989 I Unity   : UnityApplication::CreateInstance
+12-25 13:21:58.562  4674  4989 I Unity   : GameActivity Package Version '4.4.0'
+12-25 13:21:58.567  4674  4989 I Unity   : Starting Game Loop
+12-25 13:21:58.570  4674  4989 I Unity   : Handle cmd APP_CMD_START(11)
+12-25 13:21:58.575  4674  4989 I Unity   : Handle cmd APP_CMD_RESUME(12)
+12-25 13:21:58.586  4674  4989 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-25 13:21:58.609  4674  4989 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-25 13:21:58.653  4674  4989 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+12-25 13:21:58.655  4674  4989 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+12-25 13:21:58.709  3017  3376 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 13:21:58.709  3017  3376 E libc    : Access denied finding property "service.adb.tls.port"
+12-25 13:21:58.722   529   574 D ArtManagerInternalImpl: /data/misc/iorapd/com.dsco.cayocagi/15/com.unity3d.player.UnityPlayerGameActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-25 13:21:58.726   529   574 I ActivityTaskManager: Displayed com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity: +1s587ms
+12-25 13:21:58.876  4674  4989 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+12-25 13:21:58.876  4674  4989 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+12-25 13:21:59.121  5021  5073 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-25 13:21:59.190  4674  4989 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~f7B0_HI774OvClyANSm_kw==/com.dsco.cayocagi-IxiQFarg4uQD9vsTYfIuiA==/base.apk"],nativeLibraryDirectories=[/data/app/~~f7B0_HI774OvClyANSm_kw==/com.dsco.cayocagi-IxiQFarg4uQD9vsTYfIuiA==/lib/arm, /data/app/~~f7B0_HI774OvClyANSm_kw==/com.dsco.cayocagi-IxiQFarg4uQD9vsTYfIuiA==/base.apk!/lib/armeabi-v7a, /system/lib]]
+12-25 13:21:59.217  4674  4989 I Unity   : SystemInfo CPU = x86-64 SSE3 SSE4.1 SSE4.2 AVX AVX2, Cores = 1, Memory = 5939mb
+12-25 13:21:59.217  4674  4989 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+12-25 13:21:59.226  4674  4989 I Unity   : ApplicationInfo 'com.dsco.cayocagi', Version '3.0.0', Min API Level '26', Target API Level '36'
+12-25 13:21:59.226  4674  4989 I Unity   : Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch, Version '6000.6.12f1 (ab2f669eaf9f)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'armeabi-v7a', Stripping 'Enabled'
+12-25 13:21:59.226  4674  4989 I Unity   : Device Model 'Google sdk_gphone_x86_64', OS 'Android OS 11 (API 30)'
+12-25 13:21:59.989  4674  4989 I chatty  : uid=10167(com.dsco.cayocagi) Unity Main Thre identical 2 lines
+12-25 13:22:00.022  4674  4989 I chatty  : uid=10167(com.dsco.cayocagi) Unity Main Thre identical 2 lines
+12-25 13:22:00.174  3017  3376 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 13:22:00.174  3017  3376 E libc    : Access denied finding property "service.adb.tls.port"
+12-25 13:22:00.212  4674  4989 I Unity   : Company Name: D&S Co.
+12-25 13:22:00.212  4674  4989 I Unity   : Product Name: Cay Ocagi
+12-25 13:22:00.375  4674  4989 I chatty  : uid=10167(com.dsco.cayocagi) Unity Main Thre identical 2 lines
+12-25 13:22:00.412  4674  4989 I chatty  : uid=10167(com.dsco.cayocagi) Unity Main Thre identical 4 lines
+12-25 13:22:01.096  5388  5436 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-25 13:22:02.140   448   448 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-25 13:22:02.177   457  4657 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.dsco.cayocagi/15/com.unity3d.player.UnityPlayerGameActivity/raw_traces/1798204922176473923.perfetto_trace.pb
+12-25 13:22:02.435  4674  4989 I Unity   :     HasWindow = 1, HasFocus = 0
+12-25 13:22:02.436  4674  4989 I Unity   : Handle cmd APP_CMD_WINDOW_RESIZED(3)
+12-25 13:22:02.437  4674  4989 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+12-25 13:22:02.438  4674  4989 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+12-25 13:22:02.438  4674  4989 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-25 13:22:02.443  4674  4989 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-25 13:22:04.059  5677  5719 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-25 13:22:04.613  4674  4989 I Unity   : ACILIS|motor|1.91
+12-25 13:22:04.613  4674  4989 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-25 13:22:04.613  4674  4989 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+12-25 13:22:04.613  4674  4989 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+12-25 13:22:04.613  4674  4989 I Unity   : CayOcagi.COApp:Sure(String)
+12-25 13:22:04.613  4674  4989 I Unity   : CayOcagi.<OnAcilis>d__38:MoveNext()
+12-25 13:22:04.613  4674  4989 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-25 13:22:04.613  4674  4989 I Unity   : 
+12-25 13:22:17.595   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2974622722040004608 seems implausible relative to expectedPresent 56939071165
+12-25 13:22:17.922   529   574 I ActivityTaskManager: Fully drawn com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity: +20s788ms
+12-25 13:22:17.928   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4859267226361921536 seems implausible relative to expectedPresent 57264071152
+12-25 13:22:18.128   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6315773520714399744 seems implausible relative to expectedPresent 57464071144
+12-25 13:22:18.262   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7201551894915842048 seems implausible relative to expectedPresent 57597404472
+12-25 13:22:18.462   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7817441155666149376 seems implausible relative to expectedPresent 57797404464
+12-25 13:22:18.545   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8453593771471273984 seems implausible relative to expectedPresent 57880737794
+12-25 13:22:18.554  4674  4989 I Unity   : ACILIS|resim|15.89
+12-25 13:22:18.554  4674  4989 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-25 13:22:18.554  4674  4989 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+12-25 13:22:18.554  4674  4989 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+12-25 13:22:18.554  4674  4989 I Unity   : CayOcagi.COApp:Sure(String)
+12-25 13:22:18.554  4674  4989 I Unity   : CayOcagi.<OnAcilis>d__38:MoveNext()
+12-25 13:22:18.554  4674  4989 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-25 13:22:18.554  4674  4989 I Unity   : 
+12-25 13:22:19.791  4674  4989 I Unity   : ACILIS|kurulum|17.14
+12-25 13:22:19.791  4674  4989 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-25 13:22:19.791  4674  4989 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+12-25 13:22:19.791  4674  4989 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+12-25 13:22:19.791  4674  4989 I Unity   : CayOcagi.COApp:Sure(String)
+12-25 13:22:19.791  4674  4989 I Unity   : CayOcagi.<OnAcilis>d__38:MoveNext()
+12-25 13:22:19.791  4674  4989 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-25 13:22:19.791  4674  4989 I Unity   : 
+12-25 13:22:20.012   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8964538603015241728 seems implausible relative to expectedPresent 59347404402
+12-25 13:22:20.191  4674  4989 W Unity   : Cay Ocagi IAP baglanti koptu: GooglePlayStore connection failed
+12-25 13:22:20.191  4674  4989 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-25 13:22:20.191  4674  4989 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+12-25 13:22:20.191  4674  4989 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+12-25 13:22:20.191  4674  4989 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:SendDisconnectionEvent(StoreConnectionFailureDescription)
+12-25 13:22:20.191  4674  4989 W Unity   : UnityEngine.Purchasing.<OnStoreConnectionFailed>d__12:MoveNext()
+12-25 13:22:20.191  4674  4989 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+12-25 13:22:20.191  4674  4989 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:OnStoreConnectionFailed(StoreConnectionFailureDescription)
+12-25 13:22:20.191  4674  4989 W Unity   : UnityEngine.Purchasing.BillingClientStateListener:HandleBillingSetupFinished(AndroidJavaObject)
+12-25 13:22:20.191  4674  4989 W Unity   : System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+12-25 13:22:20.191  4674  4989 W Unity   : System.Reflection.MethodBase:Invoke(Object, Object[])
+12-25 13:22:20.191  4674  4989 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, Object[])
+12-25 13:22:20.191  4674  4989 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, IntPtr)
+12-25 13:22:20.191  4674  4989 W Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+12-25 13:22:20.191  4674  4989 W Unity   : 
+12-25 13:22:20.196  4674  4989 W Unity   : Cay Ocagi IAP urun alinamadi: Product Service couldn't execute its task, store connection state: Disconnected
+12-25 13:22:20.196  4674  4989 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-25 13:22:20.196  4674  4989 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+12-25 13:22:20.196  4674  4989 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+12-25 13:22:20.196  4674  4989 W Unity   : CayOcagi.<Init>d__16:MoveNext()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+12-25 13:22:20.196  4674  4989 W Unity   : Unity.Services.Core.<InitializeAsync>d__27:MoveNext()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+12-25 13:22:20.196  4674  4989 W Unity   : Unity.Services.Core.Internal.<InitializeAsync>d__27:MoveNext()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+12-25 13:22:20.196  4674  4989 W Unity   : Unity.Services.Core.Internal.<InitializeServicesAsync>d__33:MoveNext()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+12-25 13:22:20.196  4674  4989 W Unity   : Unity.Services.Core.Internal.<<InitializeServicesAsync>g__InitializePackagesAsync|1>d:MoveNext()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+12-25 13:22:20.196  4674  4989 W Unity   : Unity.Services.Core.Internal.<InitializeRegistryAsync>d__3:MoveNext()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+12-25 13:22:20.196  4674  4989 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Ta
+12-25 13:22:20.475  4674  4989 I Unity   : ACILIS|kapak|17.82
+12-25 13:22:20.475  4674  4989 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-25 13:22:20.475  4674  4989 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+12-25 13:22:20.475  4674  4989 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+12-25 13:22:20.475  4674  4989 I Unity   : CayOcagi.COApp:Sure(String)
+12-25 13:22:20.475  4674  4989 I Unity   : CayOcagi.<Acilis>d__40:MoveNext()
+12-25 13:22:20.475  4674  4989 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-25 13:22:20.475  4674  4989 I Unity   : 
+12-25 13:22:22.179   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1209624599151509504 seems implausible relative to expectedPresent 61514070982
+12-25 13:22:22.204  4674  4989 I Unity   : ACILIS|sahne|19.55
+12-25 13:22:22.204  4674  4989 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-25 13:22:22.204  4674  4989 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+12-25 13:22:22.204  4674  4989 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+12-25 13:22:22.204  4674  4989 I Unity   : CayOcagi.COApp:Sure(String)
+12-25 13:22:22.204  4674  4989 I Unity   : CayOcagi.<Acilis>d__40:MoveNext()
+12-25 13:22:22.204  4674  4989 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-25 13:22:22.204  4674  4989 I Unity   : 
+12-25 13:22:22.645   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5481387282067881984 seems implausible relative to expectedPresent 61980737630
+12-25 13:22:23.145   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7647355983978561536 seems implausible relative to expectedPresent 62480737610
+12-25 13:22:26.166   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1910650840536842240 seems implausible relative to expectedPresent 65497404156
+12-25 13:22:26.745   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4015402145216987136 seems implausible relative to expectedPresent 66080737466
+12-25 13:22:26.963   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7016127269005426688 seems implausible relative to expectedPresent 66297404124
+12-25 13:22:27.212   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8099395467906908160 seems implausible relative to expectedPresent 66547404114
+12-25 13:22:27.462   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9190129578394255360 seems implausible relative to expectedPresent 66797404104
+12-25 13:22:30.011   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 318970526536040448 seems implausible relative to expectedPresent 69330737336
+12-25 13:22:30.261   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2802339983090778112 seems implausible relative to expectedPresent 69580737326
+12-25 13:22:30.395   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3814575435870633984 seems implausible relative to expectedPresent 69714070654
+12-25 13:22:30.528   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4328000576668303360 seems implausible relative to expectedPresent 69847403982
+12-25 13:22:30.711   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4991053727994478592 seems implausible relative to expectedPresent 70047403974
+12-25 13:22:30.878   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5758011376685547520 seems implausible relative to expectedPresent 70214070634
+12-25 13:22:31.045   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6479707732298432512 seems implausible relative to expectedPresent 70380737294
+12-25 13:22:31.228   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7245113957197807616 seems implausible relative to expectedPresent 70564070620
+12-25 13:22:31.362   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7993576596244004864 seems implausible relative to expectedPresent 70697403948
+12-25 13:22:31.528   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8523959290128498688 seems implausible relative to expectedPresent 70864070608
+12-25 13:22:31.712   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9197590314544529408 seems implausible relative to expectedPresent 71047403934
+12-25 13:22:33.619  4674  4989 I Unity   : ACILIS|ana sayfa|30.97
+12-25 13:22:33.619  4674  4989 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+12-25 13:22:33.619  4674  4989 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+12-25 13:22:33.619  4674  4989 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+12-25 13:22:33.619  4674  4989 I Unity   : CayOcagi.COApp:Sure(String)
+12-25 13:22:33.619  4674  4989 I Unity   : CayOcagi.<Acilis>d__40:MoveNext()
+12-25 13:22:33.619  4674  4989 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+12-25 13:22:33.619  4674  4989 I Unity   : 
+12-25 13:22:33.946   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 487374665203843072 seems implausible relative to expectedPresent 73280737178
+12-25 13:22:34.095   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1190953817970049024 seems implausible relative to expectedPresent 73430737172
+12-25 13:22:34.262   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1753461136356802560 seems implausible relative to expectedPresent 73597403832
+12-25 13:22:34.412   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2484666888865447936 seems implausible relative to expectedPresent 73747403826
+12-25 13:22:34.578   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3192913197908623360 seems implausible relative to expectedPresent 73914070486
+12-25 13:22:34.728   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3917278347414994944 seems implausible relative to expectedPresent 74064070480
+12-25 13:22:34.879   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4476743355782397952 seems implausible relative to expectedPresent 74214070474
+12-25 13:22:35.046   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5203311376835018752 seems implausible relative to expectedPresent 74380737134
+12-25 13:22:35.197   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5940822167103995904 seems implausible relative to expectedPresent 74530737128
+12-25 13:22:35.329   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6484087516608593920 seems implausible relative to expectedPresent 74664070456
+12-25 13:22:35.479   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7047968756378632192 seems implausible relative to expectedPresent 74814070450
+12-25 13:22:35.613   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7770359767117070336 seems implausible relative to expectedPresent 74947403778
+12-25 13:22:35.779   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8344804337217699840 seems implausible relative to expectedPresent 75114070438
+12-25 13:22:35.948   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9064326683464564736 seems implausible relative to expectedPresent 75280737098
+12-25 13:22:38.195   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 338203493166743552 seems implausible relative to expectedPresent 77530737008
+12-25 13:22:38.329   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 942344596728315904 seems implausible relative to expectedPresent 77664070336
+12-25 13:22:38.478   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1496511913259958272 seems implausible relative to expectedPresent 77814070330
+12-25 13:22:38.646   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2208853203036930048 seems implausible relative to expectedPresent 77980736990
+12-25 13:22:38.812   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2926196085309308928 seems implausible relative to expectedPresent 78147403650
+12-25 13:22:38.962   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3778700128097927168 seems implausible relative to expectedPresent 78297403644
+12-25 13:22:39.112   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4359526212146561024 seems implausible relative to expectedPresent 78447403638
+12-25 13:22:39.279   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5076246508844613632 seems implausible relative to expectedPresent 78614070298
+12-25 13:22:39.429   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5798187699068207104 seems implausible relative to expectedPresent 78764070292
+12-25 13:22:39.562   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6359317647212937216 seems implausible relative to expectedPresent 78897403620
+12-25 13:22:39.730   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6944104425547890688 seems implausible relative to expectedPresent 79064070280
+12-25 13:22:39.879   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7646446932675526656 seems implausible relative to expectedPresent 79214070274
+12-25 13:22:39.995   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8377838953620832256 seems implausible relative to expectedPresent 79330736936
+12-25 13:22:40.166   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8927142327063937024 seems implausible relative to expectedPresent 79497403596
+12-25 13:22:42.529   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 666647240089010176 seems implausible relative to expectedPresent 81864070168
+12-25 13:22:42.662   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1248256623093219328 seems implausible relative to expectedPresent 81997403496
+12-25 13:22:42.795   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1922912267792285696 seems implausible relative to expectedPresent 82130736824
+12-25 13:22:42.946   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2366819050757029888 seems implausible relative to expectedPresent 82280736818
+12-25 13:22:43.079   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3099652771964518400 seems implausible relative to expectedPresent 82414070146
+12-25 13:22:43.229   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3681662080848494592 seems implausible relative to expectedPresent 82564070140
+12-25 13:22:43.380   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4236341799863451648 seems implausible relative to expectedPresent 82714070134
+12-25 13:22:43.512   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4940179062984278016 seems implausible relative to expectedPresent 82847403462
+12-25 13:22:43.645   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5540346372609277952 seems implausible relative to expectedPresent 82980736790
+12-25 13:22:43.779   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6119904487822852096 seems implausible relative to expectedPresent 83114070118
+12-25 13:22:43.913   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6670336716110299136 seems implausible relative to expectedPresent 83247403446
+12-25 13:22:44.045   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7228588396216582144 seems implausible relative to expectedPresent 83380736774
+12-25 13:22:44.196   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7824012803521380352 seems implausible relative to expectedPresent 83530736768
+12-25 13:22:44.362   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8394192677255512064 seems implausible relative to expectedPresent 83697403428
+12-25 13:22:44.512   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9098135360348618752 seems implausible relative to expectedPresent 83847403422
+12-25 13:22:44.556  6318  6357 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-25 13:22:46.746   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 346644916379582464 seems implausible relative to expectedPresent 86080736666
+12-25 13:22:46.899   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1007885591506845696 seems implausible relative to expectedPresent 86230736660
+12-25 13:22:47.063   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1557995989304868864 seems implausible relative to expectedPresent 86397403320
+12-25 13:22:47.214   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2235370000409952256 seems implausible relative to expectedPresent 86547403314
+12-25 13:22:47.365   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2989432353392164864 seems implausible relative to expectedPresent 86697403308
+12-25 13:22:47.545   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3582973245738975232 seems implausible relative to expectedPresent 86880736634
+12-25 13:22:47.695   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4327812306776883200 seems implausible relative to expectedPresent 87030736628
+12-25 13:22:47.829   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5057892112134045696 seems implausible relative to expectedPresent 87164069956
+12-25 13:22:47.963   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5625364794967064576 seems implausible relative to expectedPresent 87297403284
+12-25 13:22:48.129   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6171945481267052544 seems implausible relative to expectedPresent 87464069944
+12-25 13:22:48.262   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6885757157392777216 seems implausible relative to expectedPresent 87597403272
+12-25 13:22:48.395   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7493237340328951808 seems implausible relative to expectedPresent 87730736600
+12-25 13:22:48.545   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8086608332359467008 seems implausible relative to expectedPresent 87880736594
+12-25 13:22:48.695   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8640164616778809344 seems implausible relative to expectedPresent 88030736588
+12-25 13:22:49.233  6470  6470 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 13:22:49.238  6470  6470 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 13:22:49.238  6470  6470 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 13:22:49.238  6470  6470 I AndroidRuntime: Using default boot image
+12-25 13:22:49.238  6470  6470 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 13:22:49.238  6470  6470 I AndroidRuntime: Leaving lock profiling enabled
+12-25 13:22:49.238  6470  6470 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 13:22:49.314  6470  6470 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 13:22:49.330  6470  6470 D AndroidRuntime: Shutting down VM
+12-25 13:22:50.997   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 64050744206032896 seems implausible relative to expectedPresent 90330736496
+12-25 13:22:51.145   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 771384428533383168 seems implausible relative to expectedPresent 90480736490
+12-25 13:22:51.311   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1466174798311718912 seems implausible relative to expectedPresent 90647403150
+12-25 13:22:51.495   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2141241454201143296 seems implausible relative to expectedPresent 90830736476
+12-25 13:22:51.647   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2931045940905115648 seems implausible relative to expectedPresent 90980736470
+12-25 13:22:51.778   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3568021073012195328 seems implausible relative to expectedPresent 91114069798
+12-25 13:22:51.928   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4176984028982804480 seems implausible relative to expectedPresent 91264069792
+12-25 13:22:52.063   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4785652668024487936 seems implausible relative to expectedPresent 91397403120
+12-25 13:22:52.212   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5324764419081633792 seems implausible relative to expectedPresent 91547403114
+12-25 13:22:52.362   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5972602485552971776 seems implausible relative to expectedPresent 91697403108
+12-25 13:22:52.529   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6642283166553866240 seems implausible relative to expectedPresent 91864069768
+12-25 13:22:52.679   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7333789724596764672 seems implausible relative to expectedPresent 92014069762
+12-25 13:22:52.845   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8010372027200307200 seems implausible relative to expectedPresent 92180736422
+12-25 13:22:53.045   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8713938295064625152 seems implausible relative to expectedPresent 92380736414
+12-25 13:22:53.139  3017  3351 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 13:22:53.139  3017  3351 E libc    : Access denied finding property "service.adb.tls.port"
+12-25 13:22:55.529   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 874243737016860672 seems implausible relative to expectedPresent 94864069648
+12-25 13:22:55.762   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1786685049148538880 seems implausible relative to expectedPresent 95097402972
+12-25 13:22:55.962   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2799517721425870848 seems implausible relative to expectedPresent 95297402964
+12-25 13:22:56.179   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3624857268593360896 seems implausible relative to expectedPresent 95514069622
+12-25 13:22:56.378   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4580454042748059648 seems implausible relative to expectedPresent 95714069614
+12-25 13:22:56.562   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5451394181115150336 seems implausible relative to expectedPresent 95897402940
+12-25 13:22:56.812   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6248159594330193920 seems implausible relative to expectedPresent 96147402930
+12-25 13:22:57.029   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7300051828773748736 seems implausible relative to expectedPresent 96364069588
+12-25 13:22:57.246   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8240390035824705536 seems implausible relative to expectedPresent 96580736246
+12-25 13:22:57.462   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9172103815401308160 seems implausible relative to expectedPresent 96797402904
+12-25 13:22:59.712   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 587715194411548672 seems implausible relative to expectedPresent 99047402814
+12-25 13:22:59.895   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1380541057464270848 seems implausible relative to expectedPresent 99230736140
+12-25 13:23:00.097   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2044464699877097472 seems implausible relative to expectedPresent 99430736132
+12-25 13:23:00.246   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2975661017498910720 seems implausible relative to expectedPresent 99580736126
+12-25 13:23:00.395   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3601876062528602112 seems implausible relative to expectedPresent 99730736120
+12-25 13:23:00.530   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4183536096082132992 seems implausible relative to expectedPresent 99864069448
+12-25 13:23:00.679   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4786410098392039424 seems implausible relative to expectedPresent 100014069442
+12-25 13:23:00.846   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5441213854493179904 seems implausible relative to expectedPresent 100180736102
+12-25 13:23:01.048   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6180600046526922752 seems implausible relative to expectedPresent 100380736094
+12-25 13:23:01.195   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6919458786511945728 seems implausible relative to expectedPresent 100530736088
+12-25 13:23:01.364   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7636689007497183232 seems implausible relative to expectedPresent 100697402748
+12-25 13:23:01.529   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8402887250135744512 seems implausible relative to expectedPresent 100864069408
+12-25 13:23:01.697   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9088925305493520384 seems implausible relative to expectedPresent 101030736068
+12-25 13:23:03.895   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 52604613412519936 seems implausible relative to expectedPresent 103230735980
+12-25 13:23:04.097   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 764797121227390976 seems implausible relative to expectedPresent 103430735972
+12-25 13:23:04.262   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1635612559514009600 seems implausible relative to expectedPresent 103597402632
+12-25 13:23:04.446   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2353605141489254400 seems implausible relative to expectedPresent 103780735958
+12-25 13:23:04.631   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3205676818510118912 seems implausible relative to expectedPresent 103964069284
+12-25 13:23:04.828   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3930284436100218880 seems implausible relative to expectedPresent 104164069276
+12-25 13:23:05.062   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4777654996537704448 seems implausible relative to expectedPresent 104397402600
+12-25 13:23:05.100  6707  6707 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 13:23:05.104  6707  6707 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 13:23:05.104  6707  6707 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 13:23:05.104  6707  6707 I AndroidRuntime: Using default boot image
+12-25 13:23:05.104  6707  6707 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 13:23:05.104  6707  6707 I AndroidRuntime: Leaving lock profiling enabled
+12-25 13:23:05.104  6707  6707 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 13:23:05.185  6707  6707 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 13:23:05.257  6707  6707 D AndroidRuntime: Shutting down VM
+12-25 13:23:05.262   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5777262884690067456 seems implausible relative to expectedPresent 104597402592
+12-25 13:23:05.462   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6648021586458705920 seems implausible relative to expectedPresent 104797402584
+12-25 13:23:05.595   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7499636154405224448 seems implausible relative to expectedPresent 104930735912
+12-25 13:23:05.745   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8203353446204571648 seems implausible relative to expectedPresent 105080735906
+12-25 13:23:05.895   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8787791017928556544 seems implausible relative to expectedPresent 105230735900
+12-25 13:23:08.278   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 487815328848412672 seems implausible relative to expectedPresent 107614069138
+12-25 13:23:08.429   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1214046379651891200 seems implausible relative to expectedPresent 107764069132
+12-25 13:23:08.595   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1806090561795391488 seems implausible relative to expectedPresent 107930735792
+12-25 13:23:08.745   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2519557635515088896 seems implausible relative to expectedPresent 108080735786
+12-25 13:23:08.929   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3227846958655733760 seems implausible relative to expectedPresent 108264069112
+12-25 13:23:09.079   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3940407811455844352 seems implausible relative to expectedPresent 108414069106
+12-25 13:23:09.246   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4646138931815907328 seems implausible relative to expectedPresent 108580735766
+12-25 13:23:09.414   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5375952131373137920 seems implausible relative to expectedPresent 108747402426
+12-25 13:23:09.579   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6075667888042147840 seems implausible relative to expectedPresent 108914069086
+12-25 13:23:09.745   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6799787039001673728 seems implausible relative to expectedPresent 109080735746
+12-25 13:23:09.929   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7386589638762168320 seems implausible relative to expectedPresent 109264069072
+12-25 13:23:10.128   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8264708467072172032 seems implausible relative to expectedPresent 109464069064
+12-25 13:23:10.299   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9177605724342059008 seems implausible relative to expectedPresent 109630735724
+12-25 13:23:10.305  6728  6728 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 13:23:10.306  6728  6728 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 13:23:10.306  6728  6728 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 13:23:10.306  6728  6728 I AndroidRuntime: Using default boot image
+12-25 13:23:10.306  6728  6728 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 13:23:10.306  6728  6728 I AndroidRuntime: Leaving lock profiling enabled
+12-25 13:23:10.306  6728  6728 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 13:23:10.409  6728  6728 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 13:23:10.459  6728  6728 D AndroidRuntime: Shutting down VM
+12-25 13:23:12.449   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 28402476994527232 seems implausible relative to expectedPresent 111780735638
+12-25 13:23:12.601   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 593040575901466624 seems implausible relative to expectedPresent 111930735632
+12-25 13:23:12.745   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1305334530843869184 seems implausible relative to expectedPresent 112080735626
+12-25 13:23:12.897   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1888640812477054976 seems implausible relative to expectedPresent 112230735620
+12-25 13:23:13.045   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2465515341929775104 seems implausible relative to expectedPresent 112380735614
+12-25 13:23:13.212   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3171125550370521088 seems implausible relative to expectedPresent 112547402274
+12-25 13:23:13.362   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3888393279305154560 seems implausible relative to expectedPresent 112697402268
+12-25 13:23:13.512   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4612294782796955648 seems implausible relative to expectedPresent 112847402262
+12-25 13:23:13.662   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5190191282537889792 seems implausible relative to expectedPresent 112997402256
+12-25 13:23:13.829   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5885291688825454592 seems implausible relative to expectedPresent 113164068916
+12-25 13:23:13.979   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6616525423046033408 seems implausible relative to expectedPresent 113314068910
+12-25 13:23:14.146   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7200663532470272000 seems implausible relative to expectedPresent 113480735570
+12-25 13:23:14.329   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7896150958260879360 seems implausible relative to expectedPresent 113664068896
+12-25 13:23:14.495   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8717525576304295936 seems implausible relative to expectedPresent 113830735556
+12-25 13:23:16.762   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 61687189343305728 seems implausible relative to expectedPresent 116097402132
+12-25 13:23:16.945   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 765312732051275776 seems implausible relative to expectedPresent 116280735458
+12-25 13:23:17.079   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1487800370963939328 seems implausible relative to expectedPresent 116414068786
+12-25 13:23:17.229   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2045320257362460672 seems implausible relative to expectedPresent 116564068780
+12-25 13:23:17.396   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2756015342009450496 seems implausible relative to expectedPresent 116730735440
+12-25 13:23:17.595   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3476156979590725632 seems implausible relative to expectedPresent 116930735432
+12-25 13:23:17.778   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4352698708794540032 seems implausible relative to expectedPresent 117114068758
+12-25 13:23:17.928   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5082540572963504128 seems implausible relative to expectedPresent 117264068752
+12-25 13:23:18.078   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5765789528098865152 seems implausible relative to expectedPresent 117414068746
+12-25 13:23:18.212   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6320123523721330688 seems implausible relative to expectedPresent 117547402074
+12-25 13:23:18.381   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7030954556968140800 seems implausible relative to expectedPresent 117714068734
+12-25 13:23:18.545   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7650858538398384128 seems implausible relative to expectedPresent 117880735394
+12-25 13:23:18.745   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8478313442858500096 seems implausible relative to expectedPresent 118080735386
+12-25 13:23:21.195   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 533435432084439040 seems implausible relative to expectedPresent 120530735288
+12-25 13:23:21.379   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1341225583966683136 seems implausible relative to expectedPresent 120714068614
+12-25 13:23:21.528  6753  6753 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 13:23:21.530  6753  6753 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-25 13:23:21.530  6753  6753 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-25 13:23:21.530  6753  6753 I AndroidRuntime: Using default boot image
+12-25 13:23:21.530  6753  6753 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-25 13:23:21.530  6753  6753 I AndroidRuntime: Leaving lock profiling enabled
+12-25 13:23:21.530  6753  6753 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-25 13:23:21.566   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2200247372770967552 seems implausible relative to expectedPresent 120897401940
+12-25 13:23:21.594  6753  6753 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-25 13:23:21.609  6753  6753 D AndroidRuntime: Shutting down VM
+12-25 13:23:21.779   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2966450644816232448 seems implausible relative to expectedPresent 121114068598
+12-25 13:23:21.945   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3889160802845851648 seems implausible relative to expectedPresent 121280735258
+12-25 13:23:22.130   393   393 W BufferQueueLayer: [SurfaceView - com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4595709070798749696 seems implausible relative to expectedPresent 121464068584
