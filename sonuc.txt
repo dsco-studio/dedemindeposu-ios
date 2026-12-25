@@ -1,0 +1,79 @@
+acilis com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity
+Starting: Intent { cmp=com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity }
+h01 158 ms pid 4797
+h02 1783 ms pid 4797
+h03 2020 ms pid 4797
+h04 2604 ms pid 4797
+h05 2922 ms pid 4797
+h06 3970 ms pid 4797
+h07 4558 ms pid 4797
+h08 5204 ms pid 4797
+h09 5772 ms pid 4797
+h10 6407 ms pid 4797
+h11 7145 ms pid 4797
+h12 8135 ms pid 4797
+h13 8990 ms pid 4797
+h14 9818 ms pid 4797
+h15 10577 ms pid 4797
+h16 11161 ms pid 4797
+h17 11821 ms pid 4797
+h18 12410 ms pid 4797
+h19 12952 ms pid 4797
+h20 13597 ms pid 4797
+h21 14358 ms pid 4797
+h22 14889 ms pid 4797
+h23 15420 ms pid 4797
+h24 15784 ms pid 4797
+h25 16166 ms pid 4797
+h26 16894 ms pid 4797
+h27 17881 ms pid 4797
+h28 19136 ms pid 4797
+h29 20364 ms pid 4797
+h30 21484 ms pid 4797
+h31 22895 ms pid 4797
+h32 24035 ms pid 4797
+h33 25206 ms pid 4797
+h34 26462 ms pid 4797
+a01 35602 ms pid 4797
+a02 44633 ms pid 4797
+a03 53072 ms pid 4797
+a04 61566 ms pid 4797
+a05 70036 ms pid 4797
+a06 78600 ms pid 4797
+a07 87136 ms pid 4797
+a08 95407 ms pid 4797
+a09 103899 ms pid 4797
+a10 112372 ms pid 4797
+a11 120812 ms pid 4797
+a12 129311 ms pid 4797
+a13 137825 ms pid 4797
+a14 146285 ms pid 4797
+a15 154803 ms pid 4797
+a16 163350 ms pid 4797
+a17 171851 ms pid 4797
+a18 181976 ms pid 4797
+a19 190896 ms pid 4797
+a20 199640 ms pid 4797
+a21 208720 ms pid 4797
+ACILIS|motor|3.31
+ACILIS|resim|22.32
+ACILIS|kurulum|23.86
+ACILIS|kapak|153.65
+ACILIS|sahne|157.52
+ACILIS|ana sayfa|196.91
+ev 221627 ms pid 4797
+boy 540x1200
+o1 239246 ms pid 4797
+o2 240242 ms pid 4797
+o3 249315 ms pid 4797
+b1 291071 ms pid 4797
+b2 333167 ms pid 4797
+b3 374501 ms pid 4797
+b4 389422 ms pid 4797
+b5 404283 ms pid 4797
+b6 419229 ms pid 4797
+g0 436757 ms pid 4797
+g1 448125 ms pid 4797
+g2 452550 ms pid 4797
+g5 465826 ms pid 4797
+    mResumedActivity: ActivityRecord{f20064 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t8}
