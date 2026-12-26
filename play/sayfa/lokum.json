@@ -14,7 +14,17 @@
     "play_tr_7.jpg",
     "play_tr_8.jpg"
    ],
-   "kapak": "play_tr_one_cikan_1024x500.jpg"
+   "kapak": "play_tr_one_cikan_1024x500.jpg",
+   "tablet": [
+    "play_tr_1.jpg",
+    "play_tr_2.jpg",
+    "play_tr_3.jpg",
+    "play_tr_4.jpg",
+    "play_tr_5.jpg",
+    "play_tr_6.jpg",
+    "play_tr_7.jpg",
+    "play_tr_8.jpg"
+   ]
   },
   "en-US": {
    "title": "Delight Master: Sweet Match",
@@ -30,7 +40,17 @@
     "play_en_7.jpg",
     "play_en_8.jpg"
    ],
-   "kapak": "play_en_one_cikan_1024x500.jpg"
+   "kapak": "play_en_one_cikan_1024x500.jpg",
+   "tablet": [
+    "play_en_1.jpg",
+    "play_en_2.jpg",
+    "play_en_3.jpg",
+    "play_en_4.jpg",
+    "play_en_5.jpg",
+    "play_en_6.jpg",
+    "play_en_7.jpg",
+    "play_en_8.jpg"
+   ]
   },
   "de-DE": {
    "title": "Delight Master: 3er-Puzzle",
@@ -46,7 +66,17 @@
     "play_de_7.jpg",
     "play_de_8.jpg"
    ],
-   "kapak": "play_de_one_cikan_1024x500.jpg"
+   "kapak": "play_de_one_cikan_1024x500.jpg",
+   "tablet": [
+    "play_de_1.jpg",
+    "play_de_2.jpg",
+    "play_de_3.jpg",
+    "play_de_4.jpg",
+    "play_de_5.jpg",
+    "play_de_6.jpg",
+    "play_de_7.jpg",
+    "play_de_8.jpg"
+   ]
   },
   "es-ES": {
    "title": "Delight Master: Match 3 Dulce",
@@ -62,7 +92,17 @@
     "play_es_7.jpg",
     "play_es_8.jpg"
    ],
-   "kapak": "play_es_one_cikan_1024x500.jpg"
+   "kapak": "play_es_one_cikan_1024x500.jpg",
+   "tablet": [
+    "play_es_1.jpg",
+    "play_es_2.jpg",
+    "play_es_3.jpg",
+    "play_es_4.jpg",
+    "play_es_5.jpg",
+    "play_es_6.jpg",
+    "play_es_7.jpg",
+    "play_es_8.jpg"
+   ]
   },
   "es-419": {
    "title": "Delight Master: Match 3 Dulce",
@@ -78,7 +118,17 @@
     "play_es_7.jpg",
     "play_es_8.jpg"
    ],
-   "kapak": "play_es_one_cikan_1024x500.jpg"
+   "kapak": "play_es_one_cikan_1024x500.jpg",
+   "tablet": [
+    "play_es_1.jpg",
+    "play_es_2.jpg",
+    "play_es_3.jpg",
+    "play_es_4.jpg",
+    "play_es_5.jpg",
+    "play_es_6.jpg",
+    "play_es_7.jpg",
+    "play_es_8.jpg"
+   ]
   },
   "fr-FR": {
    "title": "Delight Master : Match 3",
@@ -94,7 +144,17 @@
     "play_fr_7.jpg",
     "play_fr_8.jpg"
    ],
-   "kapak": "play_fr_one_cikan_1024x500.jpg"
+   "kapak": "play_fr_one_cikan_1024x500.jpg",
+   "tablet": [
+    "play_fr_1.jpg",
+    "play_fr_2.jpg",
+    "play_fr_3.jpg",
+    "play_fr_4.jpg",
+    "play_fr_5.jpg",
+    "play_fr_6.jpg",
+    "play_fr_7.jpg",
+    "play_fr_8.jpg"
+   ]
   },
   "it-IT": {
    "title": "Delight Master: Match 3 Dolce",
@@ -110,7 +170,17 @@
     "play_it_7.jpg",
     "play_it_8.jpg"
    ],
-   "kapak": "play_it_one_cikan_1024x500.jpg"
+   "kapak": "play_it_one_cikan_1024x500.jpg",
+   "tablet": [
+    "play_it_1.jpg",
+    "play_it_2.jpg",
+    "play_it_3.jpg",
+    "play_it_4.jpg",
+    "play_it_5.jpg",
+    "play_it_6.jpg",
+    "play_it_7.jpg",
+    "play_it_8.jpg"
+   ]
   },
   "pt-BR": {
    "title": "Delight Master: Combine 3",
@@ -126,7 +196,17 @@
     "play_pt_7.jpg",
     "play_pt_8.jpg"
    ],
-   "kapak": "play_pt_one_cikan_1024x500.jpg"
+   "kapak": "play_pt_one_cikan_1024x500.jpg",
+   "tablet": [
+    "play_pt_1.jpg",
+    "play_pt_2.jpg",
+    "play_pt_3.jpg",
+    "play_pt_4.jpg",
+    "play_pt_5.jpg",
+    "play_pt_6.jpg",
+    "play_pt_7.jpg",
+    "play_pt_8.jpg"
+   ]
   }
  }
 }
