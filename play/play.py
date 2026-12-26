@@ -72,6 +72,17 @@ def olcum(I):
     t = belirtec(["https://www.googleapis.com/auth/devstorage.read_only"]); b = {"Authorization": "Bearer " + t}
     for k in ("pubsite_prod_5274085646006560264", "pubsite_prod_rev_5274085646006560264"): print("KOVA", k, json.dumps(dene(f"https://storage.googleapis.com/storage/v1/b/{k}/o?prefix=stats/installs/&maxResults=50", bas=b), ensure_ascii=False)[:900])
 
+def uretim_dene(P, I):
+    """Uretim izni var mi (hicbir sey yayinlanmaz): duzenleme acilir, uretim kanalina surum yazilir, yalniz DOGRULANIR ve duzenleme silinir."""
+    for o in I["oyunlar"]:
+        p = PAKET[o]; e = P.duzenle(p); print("==", o); kod = str(I["kod"][o])
+        for k in ("production", "alpha"):
+            u = dene(API + p + f"/edits/{e}/countryAvailability/{k}", bas=P.b); print("  ulke", k, u.get("HATA") or (len(u.get("countries", [])), "digerleri", u.get("restOfWorld"), "eslitest", u.get("syncWithProduction"), " ".join(c["countryCode"] for c in u.get("countries", []))[:900]))
+        try: r = P.gonder(p, f"/edits/{e}/tracks/production", {"track": "production", "releases": [{"versionCodes": [kod], "status": "completed"}]}, "PUT"); print("  kanal", json.dumps(r)[:300]); print("  dogrulama", json.dumps(P.gonder(p, f"/edits/{e}:validate"))[:300])
+        except SystemExit as x: print("  ", str(x)[:900])
+        try: http(API + p + f"/edits/{e}", bas=P.b, yontem="DELETE", ham=True); print("  duzenleme silindi")
+        except SystemExit as x: print(x)
+
 KAYNAK = {"cay": ("cayocagi", "android"), "hali": ("dedemindeposu", "android"), "ucteuc": ("dedemindeposu", "imzali-ucteuc"), "vizir": ("dedemindeposu", "imzali-vizir"), "pati": ("dedemindeposu", "imzali-pati")}
 YUK = "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/"
 
@@ -143,6 +154,7 @@ if __name__ == "__main__":
     if I["islem"] == "olcum": olcum(I); sys.exit()
     P = Play()
     if I["islem"] == "durum": durum(P, oy)
+    if I["islem"] == "uretim_dene": uretim_dene(P, I)
     if I["islem"] == "yukle": yukle(P, I)
     if I["islem"] == "sayfa": sayfa(P, I)
     if I["islem"] == "ikisi": e = P.duzenle(PAKET[I["oyun"]]); sayfa(P, I, e); yukle(P, I, e); kaydet(P, PAKET[I["oyun"]], e)
