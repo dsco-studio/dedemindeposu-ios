@@ -4,7 +4,7 @@ on: { push: { branches: ["denetim-*"] }, workflow_dispatch: {} }
 permissions: { contents: read }
 jobs:
   ios:
-    runs-on: macos-26
+    runs-on: macos-15-intel
     timeout-minutes: 80
     steps:
       - uses: actions/checkout@v4
