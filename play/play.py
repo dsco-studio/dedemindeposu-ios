@@ -55,6 +55,23 @@ def firebase(oyunlar):
                 c = http(F + a["name"] + "/config", bas=b)
                 print(f"DOSYA {o} {c['configFilename']} {a['appId']} {c['configFileContents']}")
 
+def dene(url, data=None, bas=None):
+    try: return http(url, data, bas)
+    except SystemExit as x: return {"HATA": str(x)[:700]}
+
+def olcum(I):
+    """Reklam ve yukleme sayilari (yalniz okuma): GA4 (Google Ads baglantili) + Play yukleme raporlari."""
+    t = belirtec(["https://www.googleapis.com/auth/analytics.readonly"]); b = {"Authorization": "Bearer " + t}; M = {"hali": "571093633", "pati": "571327750", "cay": "571069778"}
+    print("HESAP", json.dumps(dene("https://analyticsadmin.googleapis.com/v1beta/accountSummaries", bas=b), ensure_ascii=False)[:1500])
+    for o in I.get("oyunlar", list(M)):
+        u = f"https://analyticsdata.googleapis.com/v1beta/properties/{M[o]}:runReport"; g = [{"startDate": I.get("bas", "2026-12-20"), "endDate": "today"}]
+        for ad, d, m, f in (("reklam", ["date", "sessionCampaignName"], ["advertiserAdCost", "advertiserAdClicks", "advertiserAdImpressions"], None), ("ilk", ["date", "platform", "firstUserCampaignName", "country"], ["newUsers"], None)):
+            r = dene(u, {"dateRanges": g, "dimensions": [{"name": x} for x in d], "metrics": [{"name": x} for x in m], "limit": 500, "orderBys": [{"dimension": {"dimensionName": "date"}}]}, b)
+            print("==", o, ad, r.get("HATA", ""))
+            for q in r.get("rows", []): print("  ", " | ".join(x["value"] for x in q["dimensionValues"]), "||", " | ".join(x["value"] for x in q["metricValues"]))
+    t = belirtec(["https://www.googleapis.com/auth/devstorage.read_only"]); b = {"Authorization": "Bearer " + t}
+    for k in ("pubsite_prod_5274085646006560264", "pubsite_prod_rev_5274085646006560264"): print("KOVA", k, json.dumps(dene(f"https://storage.googleapis.com/storage/v1/b/{k}/o?prefix=stats/installs/&maxResults=50", bas=b), ensure_ascii=False)[:900])
+
 KAYNAK = {"cay": ("cayocagi", "android"), "hali": ("dedemindeposu", "android"), "ucteuc": ("dedemindeposu", "imzali-ucteuc"), "vizir": ("dedemindeposu", "imzali-vizir"), "pati": ("dedemindeposu", "imzali-pati")}
 YUK = "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/"
 
@@ -123,6 +140,7 @@ def urunler(P, oyunlar):
 if __name__ == "__main__":
     I = json.load(open("play_istek.json")); oy = I.get("oyunlar") or list(PAKET)
     if I["islem"] == "firebase": firebase(oy); sys.exit()
+    if I["islem"] == "olcum": olcum(I); sys.exit()
     P = Play()
     if I["islem"] == "durum": durum(P, oy)
     if I["islem"] == "yukle": yukle(P, I)
