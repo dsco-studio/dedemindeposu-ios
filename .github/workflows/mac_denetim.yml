@@ -1,0 +1,38 @@
+# Yalniz derleme denetimi: Xcode projesi imzasiz arsivlenir, hicbir yere YUKLENMEZ, gizli anahtar kullanilmaz.
+name: Mac denetim
+on: { push: { branches: ["denetim-*"] }, workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  ios:
+    runs-on: macos-26
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: latest-stable }
+      - name: Xcode projesini al ve ac
+        run: |
+          set -e
+          . ./oyun.env
+          git clone -q --depth 1 -b "$DAL" "https://github.com/dsco-studio/$DEPO.git" "$HOME/kaynak"
+          P="$HOME/proj"; mkdir -p "$P"; cd "$HOME/kaynak"
+          for pkg in $(ls xcode/*.tgz.part-* | sed 's/\.part-[0-9]*$//' | sort -u); do echo "Aciliyor: $pkg"; cat "$pkg".part-* | tar -xzf - -C "$P"; done
+          rm -rf "$HOME/kaynak/xcode"; cd "$P"; test -f Unity-iPhone.xcodeproj/project.pbxproj
+          chmod +x *.sh usymtool usymtoolarm64 2>/dev/null || true
+          find Il2CppOutputProject/IL2CPP/build -type f ! -name "*.dll" ! -name "*.pdb" ! -name "*.json" ! -name "*.xml" -exec chmod +x {} + || true
+          for k in CFBundleIdentifier CFBundleDisplayName CFBundleShortVersionString CFBundleVersion GADApplicationIdentifier ITSAppUsesNonExemptEncryption NSUserTrackingUsageDescription UISupportedInterfaceOrientations UIRequiresFullScreen MinimumOSVersion LSMinimumSystemVersion; do echo "$k = $(/usr/libexec/PlistBuddy -c "Print :$k" Info.plist 2>/dev/null | tr '\n' ' ' || echo YOK)"; done
+          grep -m4 "PRODUCT_BUNDLE_IDENTIFIER\|TARGETED_DEVICE_FAMILY" Unity-iPhone.xcodeproj/project.pbxproj; ls; ls *.entitlements Unity-iPhone/*.entitlements 2>/dev/null || true
+      - name: CocoaPods
+        run: |
+          cd "$HOME/proj"
+          if [ -f Podfile ]; then sed -i '' '/github.com\/CocoaPods\/Specs/d' Podfile; cat Podfile; pod install; else echo "Podfile yok"; fi
+          if [ -f Pods/Pods.xcodeproj/project.pbxproj ]; then sed -i '' -E 's/IPHONEOS_DEPLOYMENT_TARGET = ([0-9]|1[0-4])(\.[0-9]+)*;/IPHONEOS_DEPLOYMENT_TARGET = 15.0;/' Pods/Pods.xcodeproj/project.pbxproj; fi
+      - name: Imzasiz arsiv
+        run: |
+          set -e
+          cd "$HOME/proj"
+          if [ -d Unity-iPhone.xcworkspace ]; then SRC="-workspace Unity-iPhone.xcworkspace"; else SRC="-project Unity-iPhone.xcodeproj"; fi
+          xcodebuild $SRC -scheme Unity-iPhone -configuration Release -destination 'generic/platform=iOS' -archivePath "$HOME/oyun.xcarchive" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" archive > "$HOME/arsiv.log" 2>&1 || { grep -n "error:" "$HOME/arsiv.log" | head -40; tail -60 "$HOME/arsiv.log"; exit 1; }
+          tail -3 "$HOME/arsiv.log"; A=$(ls -d "$HOME"/oyun.xcarchive/Products/Applications/*.app | head -1); du -sh "$A"; ls "$A/Frameworks" 2>/dev/null || true; du -sh "$A"/* | sort -h | tail -12
+          plutil -p "$A/Info.plist" | grep -i "bundle\|minimum\|orientation\|GAD\|Facebook\|FB\|Tracking" | head -40
+          grep -c "warning:" "$HOME/arsiv.log" || true
