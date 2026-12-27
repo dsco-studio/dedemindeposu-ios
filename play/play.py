@@ -127,6 +127,14 @@ def sayfa(P, I, e=None):
     if tek: kaydet(P, p, e)
     return e
 
+def gorsel_oku(P, I):
+    """Magaza gorsellerinin ozetleri (yalniz okur): her dilde ikon ve one cikan gorselin sha256 degeri."""
+    for o in I["oyunlar"]:
+        p = PAKET[o]; e = P.duzenle(p); print("==", o)
+        for l in P.al(p, f"/edits/{e}/listings").get("listings", []):
+            d = l["language"]; print("  ", d, l["title"], "|", {t: [(x.get("sha256") or x.get("sha1") or "")[:16] for x in P.al(p, f"/edits/{e}/listings/{d}/{t}").get("images", [])] for t in ("icon", "featureGraphic")}, "| video", l.get("video", "yok"))
+        http(API + p + f"/edits/{e}", bas=P.b, yontem="DELETE", ham=True)
+
 EEA_UK = "AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE GB".split()
 def uretime_al(P, I):
     """Kapali testteki (alpha) surumu uretime tasir; yalniz Serkan'in o surum icin acik onayindan sonra. {"oyun","kod","ad","notlar"?:{dil:metin}}
@@ -196,6 +204,7 @@ if __name__ == "__main__":
     if I["islem"] == "sayfa": sayfa(P, I)
     if I["islem"] == "uretime_al": uretime_al(P, I)
     if I["islem"] == "sayfa_oku": sayfa_oku(P, oy)
+    if I["islem"] == "gorsel_oku": gorsel_oku(P, dict(I, oyunlar=oy))
     if I["islem"] == "anadil": anadil(P, dict(I, oyunlar=oy))
     if I["islem"] == "ikisi": e = P.duzenle(PAKET[I["oyun"]]); sayfa(P, I, e); yukle(P, I, e); kaydet(P, PAKET[I["oyun"]], e)
     if I["islem"] == "urunler": urunler(P, oy)
