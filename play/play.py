@@ -40,6 +40,7 @@ def durum(P, oyunlar):
         print("==", o, p)
         for t in P.al(p, f"/edits/{e}/tracks").get("tracks", []):
             for r in t.get("releases", []): print("  ", t["track"], r.get("status"), r.get("name"), r.get("versionCodes"), [n["language"] for n in r.get("releaseNotes", [])])
+        print("   varsayilan dil", P.al(p, f"/edits/{e}/details").get("defaultLanguage"))
         L = P.al(p, f"/edits/{e}/listings").get("listings", [])
         for l in L: print("   sayfa", l["language"], "|", l.get("title"), "|", l.get("shortDescription", "")[:60], "| video", l.get("video", "") or "yok")
         try: http(API + p + f"/edits/{e}", bas=P.b, yontem="DELETE", ham=True)

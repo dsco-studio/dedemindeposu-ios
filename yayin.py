@@ -33,7 +33,7 @@ def metin(yol,kod):
 def durum(o):
     a=app(o['paket'])
     if not a: print('  KAYIT YOK: App Store Connect web sitesinde uygulama kaydi acilmali'); return None
-    print('  uygulama',a['id'],a['attributes']['name'])
+    print('  uygulama',a['id'],a['attributes']['name'],'| ana dil',a['attributes'].get('primaryLocale'))
     for v in call('GET',f"/v1/apps/{a['id']}/appStoreVersions",params={'limit':3})['data']: print('  surum',v['attributes']['versionString'],v['attributes']['appStoreState'])
     for b in call('GET','/v1/builds',params={'filter[app]':a['id'],'sort':'-uploadedDate','limit':2})['data']: print('  derleme',b['attributes']['version'],b['attributes']['processingState'],b['attributes']['uploadedDate'])
     beyanlar(a); u=call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':20},sert=False)
