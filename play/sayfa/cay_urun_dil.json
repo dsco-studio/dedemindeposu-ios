@@ -1,0 +1,142 @@
+{
+ "cay": {
+  "com.dsco.cayocagi.master": {
+   "en-US": [
+    "Master Bundle",
+    "No ads between levels, plus 6000 sugar and 3 of every booster."
+   ],
+   "de-DE": [
+    "Meister-Paket",
+    "Keine Werbung zwischen den Leveln, dazu 6000 Zucker und 3 Stück von jedem Booster."
+   ],
+   "az-AZ": [
+    "Usta Paketi",
+    "Mərhələlər arasında reklam yoxdur, üstəlik 6000 qənd və hər gücləndiricidən 3 ədəd."
+   ],
+   "es-ES": [
+    "Pack del maestro",
+    "Sin anuncios entre niveles, además de 6000 terrones de azúcar y 3 potenciadores de cada tipo."
+   ],
+   "fr-FR": [
+    "Pack du maître",
+    "Aucune pub entre les niveaux, plus 6000 sucres et 3 bonus de chaque type."
+   ],
+   "it-IT": [
+    "Pacchetto maestro",
+    "Niente annunci tra i livelli, più 6000 zollette e 3 potenziamenti di ogni tipo."
+   ],
+   "pt-BR": [
+    "Pacote do mestre",
+    "Sem anúncios entre os níveis, mais 6000 torrões de açúcar e 3 reforços de cada tipo."
+   ]
+  },
+  "com.dsco.cayocagi.noads": {
+   "es-ES": [
+    "Quitar anuncios",
+    "Elimina para siempre los anuncios entre niveles. Los anuncios con recompensa solo aparecen si tú quieres."
+   ],
+   "fr-FR": [
+    "Supprimer les pubs",
+    "Supprime définitivement les pubs entre les niveaux. Les pubs à récompense n'apparaissent que si vous le voulez."
+   ],
+   "it-IT": [
+    "Rimuovi annunci",
+    "Rimuove per sempre gli annunci tra i livelli. Gli annunci con premio appaiono solo se lo vuoi."
+   ],
+   "pt-BR": [
+    "Remover anúncios",
+    "Remove para sempre os anúncios entre os níveis. Os anúncios com recompensa só aparecem se você quiser."
+   ]
+  },
+  "com.dsco.cayocagi.sugar_small": {
+   "en-US": [
+    "2000 Sugar",
+    "2000 sugar cubes for boosters and extra moves."
+   ],
+   "de-DE": [
+    "2000 Zucker",
+    "2000 Zuckerwürfel für Booster und zusätzliche Züge."
+   ],
+   "az-AZ": [
+    "2000 qənd",
+    "2000 qənd: gücləndiricilər və əlavə gedişlər üçün."
+   ],
+   "es-ES": [
+    "2000 de azúcar",
+    "2000 terrones de azúcar para potenciadores y movimientos extra."
+   ],
+   "fr-FR": [
+    "2000 sucres",
+    "2000 sucres pour les bonus et les coups supplémentaires."
+   ],
+   "it-IT": [
+    "2000 zollette",
+    "2000 zollette di zucchero per potenziamenti e mosse extra."
+   ],
+   "pt-BR": [
+    "2000 de açúcar",
+    "2000 torrões de açúcar para reforços e jogadas extras."
+   ]
+  },
+  "com.dsco.cayocagi.sugar_medium": {
+   "en-US": [
+    "6500 Sugar",
+    "6500 sugar cubes for boosters and extra moves."
+   ],
+   "de-DE": [
+    "6500 Zucker",
+    "6500 Zuckerwürfel für Booster und zusätzliche Züge."
+   ],
+   "az-AZ": [
+    "6500 qənd",
+    "6500 qənd: gücləndiricilər və əlavə gedişlər üçün."
+   ],
+   "es-ES": [
+    "6500 de azúcar",
+    "6500 terrones de azúcar para potenciadores y movimientos extra."
+   ],
+   "fr-FR": [
+    "6500 sucres",
+    "6500 sucres pour les bonus et les coups supplémentaires."
+   ],
+   "it-IT": [
+    "6500 zollette",
+    "6500 zollette di zucchero per potenziamenti e mosse extra."
+   ],
+   "pt-BR": [
+    "6500 de açúcar",
+    "6500 torrões de açúcar para reforços e jogadas extras."
+   ]
+  },
+  "com.dsco.cayocagi.sugar_large": {
+   "en-US": [
+    "20000 Sugar",
+    "20000 sugar cubes for boosters and extra moves."
+   ],
+   "de-DE": [
+    "20000 Zucker",
+    "20000 Zuckerwürfel für Booster und zusätzliche Züge."
+   ],
+   "az-AZ": [
+    "20000 qənd",
+    "20000 qənd: gücləndiricilər və əlavə gedişlər üçün."
+   ],
+   "es-ES": [
+    "20000 de azúcar",
+    "20000 terrones de azúcar para potenciadores y movimientos extra."
+   ],
+   "fr-FR": [
+    "20000 sucres",
+    "20000 sucres pour les bonus et les coups supplémentaires."
+   ],
+   "it-IT": [
+    "20000 zollette",
+    "20000 zollette di zucchero per potenziamenti e mosse extra."
+   ],
+   "pt-BR": [
+    "20000 de açúcar",
+    "20000 torrões de açúcar para reforços e jogadas extras."
+   ]
+  }
+ }
+}
