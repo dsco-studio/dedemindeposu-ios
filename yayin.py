@@ -302,7 +302,15 @@ def anadil(o):
         L=[x['attributes']['locale'] for x in call('GET',f"/v1/appInfos/{i['id']}/appInfoLocalizations")['data']]; print('  bilgi',i['attributes'].get('appStoreState'),sorted(L)); tam&=(h or 'en-US') in L
     print('  dil butun kayitlarda var' if tam else '  DIL EKSIK')
     if h and tam and a['attributes']['primaryLocale']!=h: yaz('apps',a['id'],{'primaryLocale':h}); print('  yeni ana dil',app(o['paket'])['attributes']['primaryLocale'])
+def tfolcu(o):
+    """TestFlight kullanimi: son derlemelerin yukleme / oturum / cokme sayilari (yalniz okur, kisi bilgisi yazdirmaz)."""
+    a=app(o['paket'])
+    for b in call('GET','/v1/builds',params={'filter[app]':a['id'],'sort':'-uploadedDate','limit':3})['data']:
+        r=call('GET',f"/v1/builds/{b['id']}/metrics/betaBuildUsages",sert=False) or {}
+        print('  derleme',b['attributes']['version'],[p['values'] for d in r.get('data',[]) for p in d.get('dataPoints',[])])
+    c=call('GET',f"/v1/apps/{a['id']}/betaFeedbackCrashSubmissions",params={'limit':5},sert=False) or {}; print('  cokme bildirimi',len(c.get('data',[])),[ (x['attributes'].get('createdDate'),x['attributes'].get('deviceModel'),x['attributes'].get('osVersion')) for x in c.get('data',[])])
+    c=call('GET',f"/v1/apps/{a['id']}/betaFeedbackScreenshotSubmissions",params={'limit':5},sert=False) or {}; print('  ekran geri bildirimi',len(c.get('data',[])),[(x['attributes'].get('createdDate'),x['attributes'].get('comment')) for x in c.get('data',[])])
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'tf':tf,'tfgrup':tfgrup,'anadil':anadil,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'tf':tf,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
