@@ -77,6 +77,14 @@ jobs:
             '<key>method</key><string>app-store-connect</string>' '<key>destination</key><string>upload</string>' "<key>teamID</key><string>$TEAM_ID</string>" \
             '<key>signingStyle</key><string>automatic</string>' '<key>uploadSymbols</key><true/>' '<key>manageAppVersionAndBuildNumber</key><false/>' '</dict></plist>' > "$HOME/ExportOptions.plist"
           plutil -lint "$HOME/ExportOptions.plist"
-          xcodebuild -exportArchive -archivePath "$HOME/oyun.xcarchive" -exportOptionsPlist "$HOME/ExportOptions.plist" -exportPath "$HOME/out" \
-            -allowProvisioningUpdates -authenticationKeyPath "$HOME/keys/AuthKey_$ASC_KEY_ID.p8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" 2>&1 | tail -40
-          echo "Yuklendi: $OYUN $APP_VERSION ($BN)"
+          # Apple bazen "Account credentials have expired" deyip geri ceviriyor (27 Ara 2026): bes kez denenir, sonuc "EXPORT SUCCEEDED" ile dogrulanir
+          for n in 1 2 3 4 5; do
+            rm -rf "$HOME/out"
+            xcodebuild -exportArchive -archivePath "$HOME/oyun.xcarchive" -exportOptionsPlist "$HOME/ExportOptions.plist" -exportPath "$HOME/out" \
+              -allowProvisioningUpdates -authenticationKeyPath "$HOME/keys/AuthKey_$ASC_KEY_ID.p8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" > "$HOME/yukle.log" 2>&1 || true
+            tail -30 "$HOME/yukle.log"
+            if grep -q "EXPORT SUCCEEDED" "$HOME/yukle.log"; then echo "Yuklendi: $OYUN $APP_VERSION ($BN), deneme $n"; exit 0; fi
+            if [ $n -gt 1 ] && grep -qiE "previously uploaded|already been used|already exists" "$HOME/yukle.log"; then echo "Onceki deneme Apple'a ulasmis: $OYUN $APP_VERSION ($BN)"; exit 0; fi
+            echo "Deneme $n olmadi, bekleniyor"; sleep $((n * 40))
+          done
+          echo "YUKLENEMEDI: $OYUN $APP_VERSION ($BN)"; exit 1
