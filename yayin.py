@@ -287,7 +287,15 @@ def tf(o):
         t=g['attributes']; n=len(call('GET',f"/v1/betaGroups/{g['id']}/betaTesters",params={'limit':50})['data']); print('  grup',t['name'],'ic' if t['isInternalGroup'] else 'dis','tum derlemeler' if t.get('hasAccessToAllBuilds') else 'secilen derlemeler','kisi',n)
     for b in call('GET','/v1/builds',params={'filter[app]':a['id'],'sort':'-uploadedDate','limit':2})['data']:
         d=call('GET',f"/v1/builds/{b['id']}/buildBetaDetail")['data']['attributes']; print('  derleme',b['attributes']['version'],b['attributes']['processingState'],'ic:',d.get('internalBuildState'),'dis:',d.get('externalBuildState'))
+def tfgrup(o):
+    """TestFlight ic test grubu "Ben" (tum derlemeler) yoksa acar, Lokum'daki "Ben" grubunun kisisini ekler. E-posta yazdirilmaz."""
+    a=app(o['paket']); G=lambda x:next((g for g in call('GET',f"/v1/apps/{x['id']}/betaGroups",params={'limit':20})['data'] if g['attributes']['isInternalGroup']),None)
+    g=G(a) or yeni('betaGroups',{'name':'Ben','isInternalGroup':True,'hasAccessToAllBuilds':True},{'app':ref('apps',a['id'])})['data']; print('  grup',g['id'],g['attributes']['name'],'tum derlemeler' if g['attributes'].get('hasAccessToAllBuilds') else 'secilen')
+    K=[t['id'] for t in call('GET',f"/v1/betaGroups/{G(app(J['lokum']['paket']))['id']}/betaTesters",params={'limit':50})['data']]; V=[t['id'] for t in call('GET',f"/v1/betaGroups/{g['id']}/betaTesters",params={'limit':50})['data']]
+    E=[k for k in K if k not in V]
+    if E: q=call('POST',f"/v1/betaGroups/{g['id']}/relationships/betaTesters",{'data':[ref('betaTesters',k)['data'] for k in E]},sert=False)
+    print('  kisi',len(call('GET',f"/v1/betaGroups/{g['id']}/betaTesters",params={'limit':50})['data']))
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'tf':tf,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'tf':tf,'tfgrup':tfgrup,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
