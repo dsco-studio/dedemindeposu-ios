@@ -295,7 +295,14 @@ def tfgrup(o):
     for t in K:
         if t.get('email') and t['email'] not in V: q=call('POST','/v1/betaTesters',{'data':{'type':'betaTesters','attributes':{z:t[z] for z in ('email','firstName','lastName') if t.get(z)},'relationships':{'betaGroups':{'data':[ref('betaGroups',g['id'])['data']]}}}},sert=False); print('  kisi eklendi' if q else '  KISI EKLENEMEDI')
     print('  kisi',len(call('GET',f"/v1/betaGroups/{g['id']}/betaTesters",params={'limit':50})['data']))
+def anadil(o):
+    """Ana dil = magazada cevirisi olmayan ulkelerde (or. Hollanda, Japonya) gorunen dil. istek "anadil":"en-US" varsa degistirir (Serkan'in onayi sart), yoksa yalniz okur. Geri almak: "anadil":"tr"."""
+    a=app(o['paket']); h=I.get('anadil'); print('  ana dil',a['attributes']['primaryLocale'],'| istenen',h or '(yalniz okuma)'); tam=True
+    for i in call('GET',f"/v1/apps/{a['id']}/appInfos")['data']:
+        L=[x['attributes']['locale'] for x in call('GET',f"/v1/appInfos/{i['id']}/appInfoLocalizations")['data']]; print('  bilgi',i['attributes'].get('appStoreState'),sorted(L)); tam&=(h or 'en-US') in L
+    print('  dil butun kayitlarda var' if tam else '  DIL EKSIK')
+    if h and tam and a['attributes']['primaryLocale']!=h: yaz('apps',a['id'],{'primaryLocale':h}); print('  yeni ana dil',app(o['paket'])['attributes']['primaryLocale'])
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'tf':tf,'tfgrup':tfgrup,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'tf':tf,'tfgrup':tfgrup,'anadil':anadil,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)

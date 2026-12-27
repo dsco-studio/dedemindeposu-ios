@@ -174,6 +174,17 @@ def urunler(P, oyunlar):
                     tr = [c for c in s_.get("regionalPricingAndAvailabilityConfigs", []) if c["regionCode"] in ("TR", "US")]; print("  ", x["productId"], s_.get("purchaseOptionId"), s_.get("state"), [(c["regionCode"], c.get("price", {}).get("units"), c.get("price", {}).get("nanos", 0) // 10**7, c.get("price", {}).get("currencyCode")) for c in tr], "ulke", len(s_.get("regionalPricingAndAvailabilityConfigs", [])))
         except SystemExit as x: print("  ", str(x)[:300])
 
+def anadil(P, I):
+    """Varsayilan dil: cevirisi olmayan dillerde gorseller bu dilden gosterilir. istek "anadil":"en-US" varsa degistirir (Serkan'in onayi sart), yoksa yalniz okur."""
+    h = I.get("anadil")
+    for o in I["oyunlar"]:
+        p = PAKET[o]; e = P.duzenle(p); d = P.al(p, f"/edits/{e}/details"); H = h or "en-US"; L = [l["language"] for l in P.al(p, f"/edits/{e}/listings").get("listings", [])]
+        G = {t: len(P.al(p, f"/edits/{e}/listings/{H}/{t}").get("images", [])) for t in ("icon", "featureGraphic", "phoneScreenshots", "sevenInchScreenshots", "tenInchScreenshots")} if H in L else {}
+        print("==", o, "varsayilan dil", d.get("defaultLanguage"), "| istenen", h or "(yalniz okuma)", "|", H, "gorselleri", G)
+        if h and h in L and G["icon"] and G["featureGraphic"] and G["phoneScreenshots"] >= 2 and d.get("defaultLanguage") != h:
+            print("   yeni", P.gonder(p, f"/edits/{e}/details", {"defaultLanguage": h}, "PATCH").get("defaultLanguage")); kaydet(P, p, e)
+        else: http(API + p + f"/edits/{e}", bas=P.b, yontem="DELETE", ham=True)
+
 if __name__ == "__main__":
     I = json.load(open("play_istek.json")); oy = I.get("oyunlar") or list(PAKET)
     if I["islem"] == "firebase": firebase(oy); sys.exit()
@@ -185,6 +196,7 @@ if __name__ == "__main__":
     if I["islem"] == "sayfa": sayfa(P, I)
     if I["islem"] == "uretime_al": uretime_al(P, I)
     if I["islem"] == "sayfa_oku": sayfa_oku(P, oy)
+    if I["islem"] == "anadil": anadil(P, dict(I, oyunlar=oy))
     if I["islem"] == "ikisi": e = P.duzenle(PAKET[I["oyun"]]); sayfa(P, I, e); yukle(P, I, e); kaydet(P, PAKET[I["oyun"]], e)
     if I["islem"] == "urunler": urunler(P, oy)
     if I["islem"] == "fiyat": fiyat(P, I)
