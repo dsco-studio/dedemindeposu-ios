@@ -1,6 +1,6 @@
 Version 3.0.2: offline glass-sorting puzzle themed on Turkish tea culture. No account or sign-in needed. The first launch opens level 1 with a short tutorial. To reach the home screen: tap the gear at the top left of the level, then "Ana sayfa" (Home). "Oyna" (Play) on the home screen starts the next level. Language: Settings (gear) > "Dil": Turkish, English, German, Azerbaijani, Spanish, French, Italian, Portuguese.
 
-What changed: 3.0.2 improves the first levels. A new player now starts directly in level 1, levels 2 to 10 are rearranged so that they get harder step by step, and steamy glasses (level 5) and tea brewing (level 8) are introduced earlier. It also contains the maintenance changes of 3.0.1: the download is smaller, a finished level is saved even if the app is closed while the win scene is playing, the notification permission prompt no longer appears at first launch, and small sound fixes. Purchases, ads and data collection are the same as before.
+What changed: 3.0.2 improves the first levels. A new player now starts directly in level 1, levels 2 to 10 are rearranged so that they get harder step by step, and steamy glasses (level 5) and tea brewing (level 8) are introduced earlier. Purchases, ads and data collection are the same as before.
 
 In-App Purchases (all in the "Çarşı" / Bazaar shop: second button in the bottom row of the home screen; also in Settings and in the "Out of moves" window):
 - com.dsco.cayocagi.master "Master Bundle" (non-consumable): removes interstitial ads and adds 6000 sugar cubes + 3 of every booster.
