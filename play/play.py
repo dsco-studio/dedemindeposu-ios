@@ -201,6 +201,19 @@ def urunler(P, oyunlar):
                     tr = [c for c in s_.get("regionalPricingAndAvailabilityConfigs", []) if c["regionCode"] in ("TR", "US")]; print("  ", x["productId"], s_.get("purchaseOptionId"), s_.get("state"), [(c["regionCode"], c.get("price", {}).get("units"), c.get("price", {}).get("nanos", 0) // 10**7, c.get("price", {}).get("currencyCode")) for c in tr], "ulke", len(s_.get("regionalPricingAndAvailabilityConfigs", [])))
         except SystemExit as x: print("  ", str(x)[:300])
 
+def urun_dil(P, I):
+    """Uygulama ici urunlerin ad ve aciklamalari. Istekte "dosya" yoksa yalniz okur; varsa {oyun:{urun:{dil:[ad,aciklama]}}} dosyasindaki dilleri EKLER, var olan dile dokunmaz."""
+    D = json.load(open(I["dosya"], encoding="utf-8")) if I.get("dosya") else {}
+    for o in I["oyunlar"]:
+        p = PAKET[o]; print("==", o)
+        for x in P.al(p, "/oneTimeProducts?pageSize=100").get("oneTimeProducts", []):
+            u = x["productId"]; L = x.get("listings", []); print("  ", u, json.dumps({l["languageCode"]: [l["title"], l["description"]] for l in L}, ensure_ascii=False))
+            yeni = [{"languageCode": d, "title": t[0], "description": t[1]} for d, t in D.get(o, {}).get(u, {}).items() if d not in {l["languageCode"] for l in L}]
+            for l in yeni:
+                if len(l["title"]) > 55 or len(l["description"]) > 200: raise SystemExit("UZUN " + u)
+            if yeni:
+                x["listings"] = L + yeni; r = P.gonder(p, f"/onetimeproducts/{u}?updateMask=listings&regionsVersion.version={urllib.parse.quote(x['regionsVersion']['version'])}", x, "PATCH"); print("      eklendi ->", [l["languageCode"] for l in r.get("listings", [])])
+
 def anadil(P, I):
     """Varsayilan dil: cevirisi olmayan dillerde gorseller bu dilden gosterilir. istek "anadil":"en-US" varsa degistirir (Serkan'in onayi sart), yoksa yalniz okur."""
     h = I.get("anadil")
@@ -225,6 +238,7 @@ if __name__ == "__main__":
     if I["islem"] == "sayfa_oku": sayfa_oku(P, oy)
     if I["islem"] == "ikon_kopya": ikon_kopya(P, I)
     if I["islem"] == "gorsel_oku": gorsel_oku(P, dict(I, oyunlar=oy))
+    if I["islem"] == "urun_dil": urun_dil(P, dict(I, oyunlar=oy))
     if I["islem"] == "anadil": anadil(P, dict(I, oyunlar=oy))
     if I["islem"] == "ikisi": e = P.duzenle(PAKET[I["oyun"]]); sayfa(P, I, e); yukle(P, I, e); kaydet(P, PAKET[I["oyun"]], e)
     if I["islem"] == "urunler": urunler(P, oy)
