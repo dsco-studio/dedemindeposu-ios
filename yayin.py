@@ -295,6 +295,15 @@ def tfgrup(o):
     for t in K:
         if t.get('email') and t['email'] not in V: q=call('POST','/v1/betaTesters',{'data':{'type':'betaTesters','attributes':{z:t[z] for z in ('email','firstName','lastName') if t.get(z)},'relationships':{'betaGroups':{'data':[ref('betaGroups',g['id'])['data']]}}}},sert=False); print('  kisi eklendi' if q else '  KISI EKLENEMEDI')
     print('  kisi',len(call('GET',f"/v1/betaGroups/{g['id']}/betaTesters",params={'limit':50})['data']))
+def urunbak(o):
+    """Uygulama ici urunlerin eksigi: dil, fiyat, ulke, inceleme goruntusu (yalnizca okur)."""
+    a=app(o['paket'])
+    for x in call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':50})['data']:
+        i=x['id']; y=x['attributes']; print('  URUN',y['productId'],y['state'],y.get('inAppPurchaseType'),'| ad',y.get('name'),'| not',bool(y.get('reviewNote')),'| aile',y.get('familySharable'))
+        L=(call('GET',f'/v2/inAppPurchases/{i}/inAppPurchaseLocalizations',params={'limit':50},sert=False) or {}).get('data') or []; print('    diller',[(z['attributes']['locale'],z['attributes'].get('state'),z['attributes'].get('name')) for z in L])
+        s=(call('GET',f'/v2/inAppPurchases/{i}/appStoreReviewScreenshot',sert=False) or {}).get('data'); print('    goruntu',s and (s['attributes'].get('assetDeliveryState'),s['attributes'].get('fileName')))
+        f=(call('GET',f'/v2/inAppPurchases/{i}/iapPriceSchedule',sert=False) or {}).get('data'); print('    fiyat',f and f['id'], f and len((call('GET',f"/v1/inAppPurchasePriceSchedules/{f['id']}/manualPrices",sert=False) or {}).get('data') or []))
+        u=(call('GET',f'/v2/inAppPurchases/{i}/inAppPurchaseAvailability',sert=False) or {}).get('data'); print('    ulke',u and (u['attributes'], len((call('GET',f"/v1/inAppPurchaseAvailabilities/{u['id']}/availableTerritories",params={'limit':200},sert=False) or {}).get('data') or [])))
 def anadil(o):
     """Ana dil = magazada cevirisi olmayan ulkelerde (or. Hollanda, Japonya) gorunen dil. istek "anadil":"en-US" varsa degistirir (Serkan'in onayi sart), yoksa yalniz okur. Geri almak: "anadil":"tr"."""
     a=app(o['paket']); h=I.get('anadil'); print('  ana dil',a['attributes']['primaryLocale'],'| istenen',h or '(yalniz okuma)'); tam=True
@@ -313,4 +322,4 @@ def tfolcu(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'tf':tf,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'tf':tf,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
