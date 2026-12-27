@@ -59,7 +59,12 @@ def beyanlar(a):
 def hazirla(o):
     a=durum(o)
     if not a: sys.exit(1)
-    k='kaynak/'+o['ad']; v=duzenlenir(a); yaz('appStoreVersions',v['id'],{'versionString':o['surum'],'copyright':'2026 D&S Co.','releaseType':'AFTER_APPROVAL'}); T={l:metin(k+'/magaza/metinler.md',d['bolum']) for l,d in o['diller'].items()}
+    k='kaynak/'+o['ad']; v=duzenlenir(a); yaz('appStoreVersions',v['id'],{'versionString':o['surum'],'copyright':'2026 D&S Co.','releaseType':'AFTER_APPROVAL'}); T=json.load(open(f"metin/{o['ad']}.json")) if o.get('ilk_json') else {l:metin(k+'/magaza/metinler.md',d['bolum']) for l,d in o['diller'].items()}
+    if o.get('ilk_json'):
+        import subprocess
+        for l,t in T.items():
+            for z,m in (('ad',30),('alt',30),('tan',170),('ank',100),('ack',4000)): assert len(t[z])<=m,('UZUN',l,z,len(t[z]))
+        os.path.isdir(k) or subprocess.run(['git','clone','-q','--depth','1','-b',o['gorsel'][1],f"https://github.com/dsco-studio/{o['gorsel'][0]}.git",k],check=True)      # magaza/out, magaza/video
     inf=next(x for x in call('GET',f"/v1/apps/{a['id']}/appInfos")['data'] if x['attributes'].get('appStoreState')!='READY_FOR_SALE'); c=o['kategori']; cat=lambda x:ref('appCategories',x)
     yaz('appInfos',inf['id'],{},{'primaryCategory':cat('GAMES'),'primarySubcategoryOne':cat(c[0]),'primarySubcategoryTwo':cat(c[1])}); print('  kategori',c)
     il={x['attributes']['locale']:x['id'] for x in call('GET',f"/v1/appInfos/{inf['id']}/appInfoLocalizations")['data']}; vl={x['attributes']['locale']:x['id'] for x in call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")['data']}
@@ -69,7 +74,7 @@ def hazirla(o):
         if l not in vl: vl={x['attributes']['locale']:x['id'] for x in call('GET',f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")['data']}   # Apple ad eklenince surum dilini kendi aciyor
         if l in vl: yaz('appStoreVersionLocalizations',vl[l],w)
         else: vl[l]=yeni('appStoreVersionLocalizations',dict(w,locale=l),{'appStoreVersion':ref('appStoreVersions',v['id'])})['data']['id']
-        for tur,kume,oge,alan,tip,dosyalar in (('gorsel','appScreenshotSets','appScreenshots','screenshotDisplayType','APP_IPHONE_67',sorted(glob.glob(f"{k}/magaza/out/ios69_{d['kisa']}_*.jpg"))),('video','appPreviewSets','appPreviews','previewType','IPHONE_67',glob.glob(f"{k}/magaza/video/{o['ad']}_{d['video']}_appstore.mp4"))):
+        for tur,kume,oge,alan,tip,dosyalar in (('gorsel','appScreenshotSets','appScreenshots','screenshotDisplayType','APP_IPHONE_67',sorted(glob.glob(f"{k}/magaza/out/ios69_{d['kisa']}_*.jpg"))),('video','appPreviewSets','appPreviews','previewType','IPHONE_67',glob.glob(f"{k}/magaza/video/{o['ad']}_{d['video']}_appstore.mp4")),('ipad','appScreenshotSets','appScreenshots','screenshotDisplayType','APP_IPAD_PRO_3GEN_129',sorted(glob.glob(f"{k}/magaza/out/ipad_{d['kisa']}_*.jpg")))):
             if not dosyalar: print('  UYARI dosya yok',l,tur); continue
             m={x['attributes'][alan]:x['id'] for x in call('GET',f'/v1/appStoreVersionLocalizations/{vl[l]}/{kume}')['data']}; st=m.get(tip) or yeni(kume,{alan:tip},{'appStoreVersionLocalization':ref('appStoreVersionLocalizations',vl[l])})['data']['id']; var=call('GET',f'/v1/{kume}/{st}/{oge}')['data']
             if len(var)==len(dosyalar) and all(x['attributes']['fileSize']==os.path.getsize(f) for x,f in zip(var,dosyalar)): print('  ayni',l,tur); continue
