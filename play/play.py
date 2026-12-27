@@ -84,7 +84,7 @@ def uretim_dene(P, I):
         try: http(API + p + f"/edits/{e}", bas=P.b, yontem="DELETE", ham=True); print("  duzenleme silindi")
         except SystemExit as x: print(x)
 
-KAYNAK = {"cay": ("cayocagi", "android"), "hali": ("dedemindeposu", "android"), "ucteuc": ("dedemindeposu", "imzali-ucteuc"), "vizir": ("dedemindeposu", "imzali-vizir"), "pati": ("dedemindeposu", "imzali-pati")}
+KAYNAK = {"cay": ("cayocagi", "android"), "hali": ("dedemindeposu", "android"), "ucteuc": ("dedemindeposu", "imzali-ucteuc"), "vizir": ("dedemindeposu", "imzali-vizir"), "pati": ("dedemindeposu", "imzali-pati"), "misafir": ("dedemindeposu", "imzali-misafir")}
 YUK = "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/"
 
 def klon(depo, dal, yol):
