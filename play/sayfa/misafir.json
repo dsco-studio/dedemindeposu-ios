@@ -25,7 +25,8 @@
     "play/tab_tr_8.jpg"
    ],
    "kapak": "play/onecikan_tr.png",
-   "ikon": "play/ikon512.png"
+   "ikon": "play/ikon512.png",
+   "video": "https://www.youtube.com/watch?v=YcGNjN-NV6I"
   },
   "en-US": {
    "title": "Guests Are Coming: Sort & Tidy",
@@ -52,7 +53,8 @@
     "play/tab_en_8.jpg"
    ],
    "kapak": "play/onecikan_en.png",
-   "ikon": "play/ikon512.png"
+   "ikon": "play/ikon512.png",
+   "video": "https://www.youtube.com/watch?v=q7DNK0SGsLE"
   },
   "de-DE": {
    "title": "Besuch kommt: Aufräum-Puzzle",
@@ -79,7 +81,8 @@
     "play/tab_de_8.jpg"
    ],
    "kapak": "play/onecikan_de.png",
-   "ikon": "play/ikon512.png"
+   "ikon": "play/ikon512.png",
+   "video": "https://www.youtube.com/watch?v=q7DNK0SGsLE"
   },
   "es-ES": {
    "title": "Vienen visitas: Ordena la casa",
@@ -106,7 +109,8 @@
     "play/tab_es_8.jpg"
    ],
    "kapak": "play/onecikan_es.png",
-   "ikon": "play/ikon512.png"
+   "ikon": "play/ikon512.png",
+   "video": "https://www.youtube.com/watch?v=q7DNK0SGsLE"
   },
   "fr-FR": {
    "title": "Les invités arrivent : Range !",
@@ -133,7 +137,8 @@
     "play/tab_fr_8.jpg"
    ],
    "kapak": "play/onecikan_fr.png",
-   "ikon": "play/ikon512.png"
+   "ikon": "play/ikon512.png",
+   "video": "https://www.youtube.com/watch?v=q7DNK0SGsLE"
   },
   "pt-BR": {
    "title": "A visita chegou: Arrume tudo",
@@ -160,7 +165,8 @@
     "play/tab_pt_8.jpg"
    ],
    "kapak": "play/onecikan_pt.png",
-   "ikon": "play/ikon512.png"
+   "ikon": "play/ikon512.png",
+   "video": "https://www.youtube.com/watch?v=q7DNK0SGsLE"
   },
   "it-IT": {
    "title": "Arrivano ospiti: Riordina!",
@@ -187,7 +193,8 @@
     "play/tab_it_8.jpg"
    ],
    "kapak": "play/onecikan_it.png",
-   "ikon": "play/ikon512.png"
+   "ikon": "play/ikon512.png",
+   "video": "https://www.youtube.com/watch?v=q7DNK0SGsLE"
   }
  }
 }
