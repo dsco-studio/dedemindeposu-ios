@@ -106,7 +106,7 @@ def hazirla(o):
     for x in call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':50})['data']:
         i=x['id']
         if not (call('GET',f'/v2/inAppPurchases/{i}/inAppPurchaseAvailability',sert=False) or {}).get('data'): call('POST','/v1/inAppPurchaseAvailabilities',{'data':{'type':'inAppPurchaseAvailabilities','attributes':{'availableInNewTerritories':False},'relationships':{'inAppPurchase':ref('inAppPurchases',i),'availableTerritories':{'data':[{'type':'territories','id':k} for k in acik]}}}},sert=False)
-        if not (call('GET',f'/v2/inAppPurchases/{i}/appStoreReviewScreenshot',sert=False) or {}).get('data'): yukle('inAppPurchaseAppStoreReviewScreenshots',k+'/magaza/out/iap.jpg',{'inAppPurchaseV2':ref('inAppPurchases',i)})
+        urun_goruntu(i,k+'/magaza/out/iap.jpg')
         yaz2=call('PATCH',f'/v2/inAppPurchases/{i}',{'data':{'type':'inAppPurchases','id':i,'attributes':{'reviewNote':'Prices on the screenshot come from the editor test store; real prices are loaded from the App Store.'}}},sert=False)
     for x in call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':50})['data']: print('  urun',x['attributes']['productId'],x['attributes']['state'])
     b=next((x for x in call('GET','/v1/builds',params={'filter[app]':a['id'],'sort':'-uploadedDate','limit':10})['data'] if x['attributes']['processingState']=='VALID'),None)
@@ -295,6 +295,17 @@ def tfgrup(o):
     for t in K:
         if t.get('email') and t['email'] not in V: q=call('POST','/v1/betaTesters',{'data':{'type':'betaTesters','attributes':{z:t[z] for z in ('email','firstName','lastName') if t.get(z)},'relationships':{'betaGroups':{'data':[ref('betaGroups',g['id'])['data']]}}}},sert=False); print('  kisi eklendi' if q else '  KISI EKLENEMEDI')
     print('  kisi',len(call('GET',f"/v1/betaGroups/{g['id']}/betaTesters",params={'limit':50})['data']))
+def urun_goruntu(i,dosya):
+    """Urunun inceleme goruntusu: yoksa ya da Apple reddettiyse (FAILED, or. IMAGE_INCORRECT_DIMENSIONS) yukler. Boy bir iPhone ekran boyu olmali (1170x2532)."""
+    s=(call('GET',f'/v2/inAppPurchases/{i}/appStoreReviewScreenshot',sert=False) or {}).get('data')
+    if s and ((s['attributes'].get('assetDeliveryState') or {}).get('state')=='FAILED'): call('DELETE',f"/v1/inAppPurchaseAppStoreReviewScreenshots/{s['id']}",sert=False); s=None
+    if not s: yukle('inAppPurchaseAppStoreReviewScreenshots',dosya,{'inAppPurchaseV2':ref('inAppPurchases',i)}); print('    inceleme goruntusu yuklendi',i)
+def urungorsel(o):
+    """Yalniz urunlerin inceleme goruntusunu onarir, sonra urunleri okur."""
+    import subprocess
+    a=app(o['paket']); k='kaynak/'+o['ad']; os.path.isdir(k) or subprocess.run(['git','clone','-q','--depth','1','-b',o['gorsel'][1],f"https://github.com/dsco-studio/{o['gorsel'][0]}.git",k],check=True)
+    for x in call('GET',f"/v1/apps/{a['id']}/inAppPurchasesV2",params={'limit':50})['data']: urun_goruntu(x['id'],k+'/magaza/out/iap.jpg')
+    time.sleep(60); urunbak(o)
 def urunbak(o):
     """Uygulama ici urunlerin eksigi: dil, fiyat, ulke, inceleme goruntusu (yalnizca okur)."""
     a=app(o['paket'])
@@ -322,4 +333,4 @@ def tfolcu(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'tf':tf,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'tf':tf,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
