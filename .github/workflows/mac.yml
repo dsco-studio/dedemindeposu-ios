@@ -2,7 +2,8 @@
 name: Mac
 on: { push: { branches: ["mac-*"] }, workflow_dispatch: {} }
 permissions: { contents: read, actions: read }
-jobs:   # Mac makineleri bazen bulunamiyor: uc tur birden siraya girer, ilk baslayan derler, digerleri ilk adimda cikar
+jobs:   # Mac makineleri bazen bulunamiyor: dort tur birden siraya girer, ilk baslayan derler, digerleri ilk adimda cikar
   m1: { uses: ./.github/workflows/mac_is.yml, with: { makine: macos-15-intel }, secrets: inherit }
   m2: { uses: ./.github/workflows/mac_is.yml, with: { makine: macos-26 }, secrets: inherit }
   m3: { uses: ./.github/workflows/mac_is.yml, with: { makine: macos-15 }, secrets: inherit }
+  m4: { uses: ./.github/workflows/mac_is.yml, with: { makine: macos-26-intel }, secrets: inherit }
