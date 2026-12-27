@@ -126,6 +126,31 @@ def sayfa(P, I, e=None):
     if tek: kaydet(P, p, e)
     return e
 
+EEA_UK = "AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE GB".split()
+def uretime_al(P, I):
+    """Kapali testteki (alpha) surumu uretime tasir; yalniz Serkan'in o surum icin acik onayindan sonra. {"oyun","kod","ad","notlar"?:{dil:metin}}
+    Ulke listesine DOKUNMAZ; once Avrupa Ekonomik Alani + Birlesik Krallik'in kapali oldugunu denetler (8 Ara karari)."""
+    o = I["oyun"]; p = PAKET[o]; kod = str(I["kod"]); e = P.duzenle(p)
+    T = {t["track"]: t.get("releases", []) for t in P.al(p, f"/edits/{e}/tracks").get("tracks", [])}
+    for k in ("production", "alpha"): print("  ", k, [(r.get("name"), r.get("versionCodes"), r.get("status")) for r in T.get(k, [])])
+    if not any(kod in r.get("versionCodes", []) for r in T.get("alpha", [])): raise SystemExit("DUR: bu kod kapali testte yok " + kod)
+    if any(int(k) >= int(kod) for r in T.get("production", []) for k in r.get("versionCodes", [])): raise SystemExit("DUR: uretimde ayni ya da daha yeni kod var")
+    u = P.al(p, f"/edits/{e}/countryAvailability/production"); U = {c["countryCode"] for c in u.get("countries", [])}; ac = sorted(U & set(EEA_UK)); print("   uretim ulkesi", len(U), "digerleri", u.get("restOfWorld"), "| acik AEA/BK:", ac or "yok")
+    if ac or not U: raise SystemExit("DUR: ulke listesi beklenen gibi degil")
+    N = I.get("notlar") or json.load(open(f"play/sayfa/{o}_not.json", encoding="utf-8"))
+    P.gonder(p, f"/edits/{e}/tracks/production", {"track": "production", "releases": [{"name": I["ad"], "versionCodes": [kod], "status": "completed", "releaseNotes": [{"language": d, "text": t[:500]} for d, t in N.items()]}]}, "PUT")
+    if I.get("dene"): print("  dogrulama", json.dumps(P.gonder(p, f"/edits/{e}:validate"))[:300]); http(API + p + f"/edits/{e}", bas=P.b, yontem="DELETE", ham=True); print("  yalniz denendi, kaydedilmedi"); return
+    kaydet(P, p, e)
+
+def sayfa_oku(P, oyunlar):
+    """Magazadaki sayfa metinleri hazir dosyayla ayni mi (yalniz okur)."""
+    for o in oyunlar:
+        p = PAKET[o]; e = P.duzenle(p); D = json.load(open(f"play/sayfa/{o}.json", encoding="utf-8")); D = D.get("diller", D); L = {l["language"]: l for l in P.al(p, f"/edits/{e}/listings").get("listings", [])}; print("==", o)
+        for d in sorted(set(D) | set(L)):
+            n = {t: len(dene(API + p + f"/edits/{e}/listings/{d}/{t}", bas=P.b).get("images", [])) for t in ("phoneScreenshots", "sevenInchScreenshots", "tenInchScreenshots", "featureGraphic", "icon")} if d in L else {}
+            print("  ", d, {k: ("ayni" if L.get(d, {}).get(k, "").strip() == D.get(d, {}).get(k, "").strip() else "FARKLI %d/%d" % (len(L.get(d, {}).get(k, "")), len(D.get(d, {}).get(k, "")))) for k in ("title", "shortDescription", "fullDescription")}, n)
+        http(API + p + f"/edits/{e}", bas=P.b, yontem="DELETE", ham=True)
+
 def fiyat(P, I):
     """{"degis":{"cay":{"com.dsco.cayocagi.noads":{"TR":"99.99"}}}}: yalniz yazilan ulkenin fiyati degisir, digerleri aynen kalir"""
     for o, U in I["degis"].items():
@@ -157,6 +182,8 @@ if __name__ == "__main__":
     if I["islem"] == "uretim_dene": uretim_dene(P, I)
     if I["islem"] == "yukle": yukle(P, I)
     if I["islem"] == "sayfa": sayfa(P, I)
+    if I["islem"] == "uretime_al": uretime_al(P, I)
+    if I["islem"] == "sayfa_oku": sayfa_oku(P, oy)
     if I["islem"] == "ikisi": e = P.duzenle(PAKET[I["oyun"]]); sayfa(P, I, e); yukle(P, I, e); kaydet(P, PAKET[I["oyun"]], e)
     if I["islem"] == "urunler": urunler(P, oy)
     if I["islem"] == "fiyat": fiyat(P, I)
