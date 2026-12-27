@@ -6,3 +6,4 @@ jobs:   # Mac makineleri bazen bulunamiyor: dort tur birden siraya girer, ilk ba
   m1: { uses: ./.github/workflows/mac_is.yml, with: { makine: macos-15-intel }, secrets: inherit }
   m2: { uses: ./.github/workflows/mac_is.yml, with: { makine: macos-26 }, secrets: inherit }
   m3: { uses: ./.github/workflows/mac_is.yml, with: { makine: macos-15 }, secrets: inherit }
+  m4: { uses: ./.github/workflows/mac_is.yml, with: { makine: macos-26-intel }, secrets: inherit }
