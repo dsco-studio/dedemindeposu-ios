@@ -1,0 +1,11 @@
+name: Windows dosya denemesi
+on: { push: { branches: [win-dene] } }
+permissions: { contents: read }
+jobs:
+  dene:
+    runs-on: windows-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - shell: powershell
+        run: ./dene.ps1
