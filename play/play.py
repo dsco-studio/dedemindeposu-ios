@@ -127,6 +127,25 @@ def sayfa(P, I, e=None):
     if tek: kaydet(P, p, e)
     return e
 
+def ikon_kopya(P, I):
+    """Bir dildeki magaza simgesini baska dile aynen kopyalar. {"oyun","kaynak":"tr-TR","hedef":["en-US"]}"""
+    import hashlib, struct
+    o = I["oyun"]; p = PAKET[o]; e = P.duzenle(p); g = P.al(p, f"/edits/{e}/listings/{I['kaynak']}/icon").get("images", [])
+    if len(g) != 1: raise SystemExit("DUR: kaynak dilde simge yok")
+    veri = None
+    for ek in ("=s0", "=s512", "=w512-h512", ""):
+        try: v = http(g[0]["url"] + ek, bas={}, ham=True)
+        except SystemExit as x: print("  indirilemedi", ek, str(x)[:120]); continue
+        if v[:8] == b"\x89PNG\r\n\x1a\n":
+            en, boy = struct.unpack(">II", v[16:24]); print("  indi", ek or "(eksiz)", en, "x", boy, len(v) // 1024, "KB", hashlib.sha256(v).hexdigest()[:16], "kaynak", g[0].get("sha256", "")[:16])
+            if (en, boy) == (512, 512): veri = v; break
+        else: print("  PNG degil", ek, v[:12])
+    if not veri: raise SystemExit("DUR: 512x512 PNG bulunamadi")
+    for d in I["hedef"]:
+        http(API + p + f"/edits/{e}/listings/{d}/icon", bas=P.b, yontem="DELETE", ham=True)
+        r = http(YUK + p + f"/edits/{e}/listings/{d}/icon?uploadType=media", veri, dict(P.b, **{"Content-Type": "image/png"})); print("  simge", d, (r.get("image") or {}).get("sha256", "")[:16])
+    kaydet(P, p, e)
+
 def gorsel_oku(P, I):
     """Magaza gorsellerinin ozetleri (yalniz okur): her dilde ikon ve one cikan gorselin sha256 degeri."""
     for o in I["oyunlar"]:
@@ -204,6 +223,7 @@ if __name__ == "__main__":
     if I["islem"] == "sayfa": sayfa(P, I)
     if I["islem"] == "uretime_al": uretime_al(P, I)
     if I["islem"] == "sayfa_oku": sayfa_oku(P, oy)
+    if I["islem"] == "ikon_kopya": ikon_kopya(P, I)
     if I["islem"] == "gorsel_oku": gorsel_oku(P, dict(I, oyunlar=oy))
     if I["islem"] == "anadil": anadil(P, dict(I, oyunlar=oy))
     if I["islem"] == "ikisi": e = P.duzenle(PAKET[I["oyun"]]); sayfa(P, I, e); yukle(P, I, e); kaydet(P, PAKET[I["oyun"]], e)
