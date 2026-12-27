@@ -4,7 +4,7 @@ play_istek.json ile calisir: {"islem": "durum|yukle|fiyat|...", ...}"""
 import json, os, sys, urllib.request, urllib.parse, urllib.error, time
 HAVUZ = "projects/463026299413/locations/global/workloadIdentityPools/github/providers/depo"
 ROBOT = "play-yayin@dsco-yayin-robotu.iam.gserviceaccount.com"
-PAKET = {"cay": "com.dsco.cayocagi", "hali": "com.dsco.dedemindeposu", "lokum": "com.dsco.lokumustasi", "ucteuc": "com.dsco.ucteuc", "vizir": "com.dsco.vizir", "pati": "com.dsco.pativapuru"}
+PAKET = {"cay": "com.dsco.cayocagi", "hali": "com.dsco.dedemindeposu", "lokum": "com.dsco.lokumustasi", "ucteuc": "com.dsco.ucteuc", "vizir": "com.dsco.vizir", "pati": "com.dsco.pativapuru", "misafir": "com.dsco.misafir"}
 API = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications/"
 
 def http(url, data=None, bas=None, yontem=None, ham=False, sure=600):
