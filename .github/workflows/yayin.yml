@@ -11,10 +11,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
+        continue-on-error: true      # oyun deposu gizliyse okunamaz: yalniz ilk kayit (hazirla, urungorsel) bunlari ister
         with: { repository: dsco-studio/ucteuc, ref: main, path: kaynak/ucteuc }
       - uses: actions/checkout@v4
+        continue-on-error: true      # oyun deposu gizliyse okunamaz: yalniz ilk kayit (hazirla, urungorsel) bunlari ister
         with: { repository: dsco-studio/ucteuc, ref: vizir, path: kaynak/vizir }
       - uses: actions/checkout@v4
+        continue-on-error: true      # oyun deposu gizliyse okunamaz: yalniz ilk kayit (hazirla, urungorsel) bunlari ister
         with: { repository: dsco-studio/ucteuc, ref: pati, path: kaynak/pati }
       - run: pip install -q pyjwt cryptography requests
       - env:
