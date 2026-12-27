@@ -291,9 +291,9 @@ def tfgrup(o):
     """TestFlight ic test grubu "Ben" (tum derlemeler) yoksa acar, Lokum'daki "Ben" grubunun kisisini ekler. E-posta yazdirilmaz."""
     a=app(o['paket']); G=lambda x:next((g for g in call('GET',f"/v1/apps/{x['id']}/betaGroups",params={'limit':20})['data'] if g['attributes']['isInternalGroup']),None)
     g=G(a) or yeni('betaGroups',{'name':'Ben','isInternalGroup':True,'hasAccessToAllBuilds':True},{'app':ref('apps',a['id'])})['data']; print('  grup',g['id'],g['attributes']['name'],'tum derlemeler' if g['attributes'].get('hasAccessToAllBuilds') else 'secilen')
-    K=[t['id'] for t in call('GET',f"/v1/betaGroups/{G(app(J['lokum']['paket']))['id']}/betaTesters",params={'limit':50})['data']]; V=[t['id'] for t in call('GET',f"/v1/betaGroups/{g['id']}/betaTesters",params={'limit':50})['data']]
-    E=[k for k in K if k not in V]
-    if E: q=call('POST',f"/v1/betaGroups/{g['id']}/relationships/betaTesters",{'data':[ref('betaTesters',k)['data'] for k in E]},sert=False)
+    K=[t['attributes'] for t in call('GET',f"/v1/betaGroups/{G(app(J['lokum']['paket']))['id']}/betaTesters",params={'limit':50})['data']]; V=[t['attributes'].get('email') for t in call('GET',f"/v1/betaGroups/{g['id']}/betaTesters",params={'limit':50})['data']]
+    for t in K:
+        if t.get('email') and t['email'] not in V: q=call('POST','/v1/betaTesters',{'data':{'type':'betaTesters','attributes':{z:t[z] for z in ('email','firstName','lastName') if t.get(z)},'relationships':{'betaGroups':{'data':[ref('betaGroups',g['id'])['data']]}}}},sert=False); print('  kisi eklendi' if q else '  KISI EKLENEMEDI')
     print('  kisi',len(call('GET',f"/v1/betaGroups/{g['id']}/betaTesters",params={'limit':50})['data']))
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
