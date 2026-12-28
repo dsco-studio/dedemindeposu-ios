@@ -1,4 +1,4 @@
-What changed: 2.0.2 shortens the start. A new player now starts directly in level 1, and a hand with one line of text shows the first move instead of three intro cards. It also contains the maintenance changes of 2.0.1: the game opens faster (one splash screen instead of two), a finished level is saved even if the app is closed while the win scene is playing, and small fixes. Purchases, ads and data collection are the same as before.
+What changed: 2.0.2 shortens the start. A new player now starts directly in level 1, and a hand with one line of text shows the first move instead of three intro cards. Purchases, ads and data collection are the same as before.
 
 1. Purpose and audience: Delight Master (Lokum Ustası) is a single-player match-3 puzzle for a general audience, set in an old Turkish delight shop. The player swaps sweets to match three or more, collects the goals of the level within a limited number of moves and earns stars, which rebuild the shop area by area. A gauge fills while playing; when it is full, the player can spin the copper tray left or right and all sweets fall in the new direction.
 
