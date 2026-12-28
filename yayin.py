@@ -333,7 +333,17 @@ def tfolcu(o):
         print('  derleme',b['attributes']['version'],[p['values'] for d in r.get('data',[]) for p in d.get('dataPoints',[])])
     c=call('GET',f"/v1/apps/{a['id']}/betaFeedbackCrashSubmissions",params={'limit':5},sert=False) or {}; print('  cokme bildirimi',len(c.get('data',[])),[ (x['attributes'].get('createdDate'),x['attributes'].get('deviceModel'),x['attributes'].get('osVersion')) for x in c.get('data',[])])
     c=call('GET',f"/v1/apps/{a['id']}/betaFeedbackScreenshotSubmissions",params={'limit':5},sert=False) or {}; print('  ekran geri bildirimi',len(c.get('data',[])),[(x['attributes'].get('createdDate'),x['attributes'].get('comment')) for x in c.get('data',[])])
+def yorum(o):
+    """Magazadaki yazili yorumlar (herkese acik bilgi, yalniz okur)."""
+    a=app(o['paket'])
+    if not a: return
+    r=call('GET',f"/v1/apps/{a['id']}/customerReviews",params={'limit':20,'sort':'-createdDate'},sert=False) or {}; print('  yorum',len(r.get('data',[])))
+    for x in r.get('data',[]): t=x['attributes']; print('   ',t.get('createdDate','')[:10],t.get('territory'),t.get('rating'),'|',t.get('title'),'|',(t.get('body') or '').replace('\n',' ')[:400])
+def surumler(o):
+    """Yalniz surum durumlari (hizli)."""
+    a=app(o['paket'])
+    for v in (call('GET',f"/v1/apps/{a['id']}/appStoreVersions",params={'limit':3})['data'] if a else []): print('  surum',v['attributes']['versionString'],v['attributes']['appStoreState'])
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
-    if I['islem']!='durum' and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'tf':tf,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    if I['islem'] not in ('durum','surumler','yorum') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
+    {'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
