@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="Screenmanager%20Fullscreen%20mode" value="1" />
+    <string name="unity.player_session_count">1</string>
+    <int name="Screenmanager%20Resolution%20Height" value="1200" />
+    <string name="unity_connect.mega_session_id">f965fc34-4315-f6e7-78a3-3d514466963f</string>
+    <string name="unity.player_sessionid">8862585038137360939</string>
+    <string name="UnityInstallationId">81dab2ac-893a-9cec-48fb-2424e8aa1aaf</string>
+    <int name="__UNITY_PLAYERPREFS_VERSION__" value="1" />
+    <string name="unity_connect.installation_id">81dab2ac-893a-9cec-48fb-2424e8aa1aaf</string>
+    <string name="unity_connect.session_id">fab957d6-af02-32ee-5ae1-8c9b8062ace4</string>
+    <int name="Screenmanager%20Resolution%20Width" value="540" />
+    <string name="unity.cloud_userid">db7344a0f24f2c7fab21d73ecad3674c</string>
+</map>

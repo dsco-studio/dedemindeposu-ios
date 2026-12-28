@@ -1,0 +1,74 @@
+acilis com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity
+Starting: Intent { cmp=com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity }
+ilk 330897 ms pid 4708
+total 132
+drwxrwx--x  2 u0_a167 u0_a167 4096 2026-12-28 10:59 .
+drwx------ 13 u0_a167 u0_a167 4096 2026-12-28 10:59 ..
+-rw-rw----  1 u0_a167 u0_a167  127 2026-12-28 10:59 WebViewChromiumPrefs.xml
+-rw-rw----  1 u0_a167 u0_a167 1011 2026-12-28 10:59 __GOOGLE_FUNDING_CHOICE_SDK_INTERNAL__.xml
+-rw-rw----  1 u0_a167 u0_a167 1067 2026-12-28 10:59 admob.xml
+-rw-rw----  1 u0_a167 u0_a167  281 2026-12-28 10:59 app_set_id_storage.xml
+-rw-rw----  1 u0_a167 u0_a167  899 2026-12-28 10:59 com.dsco.pativapuru.v2.playerprefs.xml
+-rw-rw----  1 u0_a167 u0_a167  683 2026-12-28 10:59 com.dsco.pativapuru_preferences.xml
+-rw-rw----  1 u0_a167 u0_a167  174 2026-12-28 10:58 com.facebook.internal.MODEL_STORE.xml
+-rw-rw----  1 u0_a167 u0_a167 6325 2026-12-28 10:58 com.facebook.internal.preferences.APP_GATEKEEPERS.xml
+-rw-rw----  1 u0_a167 u0_a167 3248 2026-12-28 10:58 com.facebook.internal.preferences.APP_SETTINGS.xml
+-rw-rw----  1 u0_a167 u0_a167  139 2026-12-28 10:58 com.facebook.sdk.USER_SETTINGS.xml
+-rw-rw----  1 u0_a167 u0_a167  259 2026-12-28 10:58 com.facebook.sdk.appEventPreferences.xml
+-rw-rw----  1 u0_a167 u0_a167  133 2026-12-28 10:58 com.facebook.sdk.attributionTracking.xml
+-rw-rw----  1 u0_a167 u0_a167  846 2026-12-28 10:58 com.google.android.gms.measurement.prefs.xml
+-rw-rw----  1 u0_a167 u0_a167  333 2026-12-28 10:58 com.google.firebase.crashlytics.xml
+-rw-rw---- 1 u0_a167 u0_a167 990 2026-12-28 11:04 /data/data/com.dsco.pativapuru/shared_prefs/com.dsco.pativapuru.v2.playerprefs.xml
+ev 663952 ms pid 7023
+oyun 681105 ms pid 7023
+k1 760455 ms pid 7023
+r1 777651 ms pid 7023
+k2 856403 ms pid 7023
+r2 873530 ms pid 7023
+k3 952196 ms pid 7023
+REKLAM 952651 ms
+p01 956800 ms pid 7023
+p02 957450 ms pid 7023
+p03 957945 ms pid 7023
+p04 958220 ms pid 7023
+p05 958499 ms pid 7023
+p06 958751 ms pid 7023
+p07 959049 ms pid 7023
+p08 959311 ms pid 7023
+p09 959555 ms pid 7023
+p10 959885 ms pid 7023
+p11 960150 ms pid 7023
+p12 960437 ms pid 7023
+p13 960800 ms pid 7023
+p14 961068 ms pid 7023
+p15 961387 ms pid 7023
+p16 961642 ms pid 7023
+p17 961838 ms pid 7023
+p18 962102 ms pid 7023
+p19 962365 ms pid 7023
+p20 962572 ms pid 7023
+p21 962841 ms pid 7023
+p22 963188 ms pid 7023
+p23 963419 ms pid 7023
+p24 963656 ms pid 7023
+p25 963900 ms pid 7023
+p26 964133 ms pid 7023
+reklam1 989506 ms pid 7023
+q01 990116 ms pid 7023
+q02 990227 ms pid 7023
+q03 990332 ms pid 7023
+q04 990442 ms pid 7023
+q05 990550 ms pid 7023
+q06 990660 ms pid 7023
+q07 990767 ms pid 7023
+q08 990876 ms pid 7023
+q09 990983 ms pid 7023
+q10 991090 ms pid 7023
+    mResumedActivity: ActivityRecord{6fd1406 u0 com.dsco.pativapuru/com.google.android.gms.ads.AdActivity t10}
+x60_45 994742 ms pid 7023
+x940_45 998376 ms pid 7023
+x60_60 1002019 ms pid 7023
+x940_60 1005644 ms pid 7023
+    mResumedActivity: ActivityRecord{6fd1406 u0 com.dsco.pativapuru/com.google.android.gms.ads.AdActivity t10}
+son1 1015795 ms pid 7023
+son2 1024412 ms pid 7023
