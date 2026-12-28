@@ -6,6 +6,31 @@ EK=""; [ "$API" = gl ] && EK='-e unity -force-gles30'
 AK=$(adb shell cmd package resolve-activity --brief $PAKET | tail -1 | tr -d '\r'); echo "acilis $AK" >> cik/sonuc.txt; T0=$(date +%s%N); adb shell am start -n "$AK" $EK | tee -a cik/sonuc.txt
 cek(){ local t=$(( ($(date +%s%N)-T0)/1000000 )); adb exec-out screencap -p > cik/$1.png; echo "$1 $t ms pid $(adb shell pidof $PAKET)" >> cik/sonuc.txt; }
 if [ "$API" = gl ]; then sleep 9; adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; if adb shell cat /sdcard/u.xml 2>/dev/null | grep -q 'hardware requirements'; then echo UYARI >> cik/sonuc.txt; adb shell input tap 430 660; fi; fi
+if [ "$API" = reklam ]; then   # Pati: gercek (emulatorde test) gecis reklami + reklam perdesi. Kayit 13. bolume alinir, uc kez kaybedilip "Yeniden"e basilir.
+  bekle(){ for i in $(seq 1 60); do adb logcat -d -s Unity | grep -q 'ACILIS|ana sayfa' && break; sleep 5; done; sleep ${1:-12}; }
+  D(){ adb shell input tap $((540*$1/1000)) $((1200*$2/1000)); }
+  bekle 25; cek ilk; adb root | tee -a cik/sonuc.txt; sleep 5; adb wait-for-device; adb shell am force-stop $PAKET; sleep 3
+  F=/data/data/$PAKET/shared_prefs/$PAKET.v2.playerprefs.xml; adb shell ls -la /data/data/$PAKET/shared_prefs | tee -a cik/sonuc.txt; adb pull $F p.xml; cp p.xml cik/once.xml
+  python3 - <<'P'
+import re
+s=open('p.xml',encoding='utf-8').read()
+for k,v in {'pv1_bolum':13,'pv1_ogretici':0x7fffffff}.items():
+    s=re.sub(r'\s*<int name="%s" value="[^"]*" ?/>'%k,'',s); s=s.replace('</map>','    <int name="%s" value="%d" />\n</map>'%(k,v))
+open('p.xml','w',encoding='utf-8').write(s)
+P
+  U=$(adb shell stat -c %u:%g $F | tr -d '\r'); adb push p.xml $F; adb shell chown $U $F; adb shell chmod 660 $F; adb shell restorecon $F; adb shell ls -la $F | tee -a cik/sonuc.txt
+  adb logcat -c; adb shell am start -n "$AK"; bekle 20; cek ev; D 500 930; sleep 16; cek oyun
+  for tur in 1 2 3; do
+    for i in $(seq 1 16); do case $((i%3)) in 1) D 256 733;; 2) D 500 733;; 0) D 745 733;; esac; sleep 4; done; sleep 4; cek k$tur
+    if [ $tur != 3 ]; then D 565 643; sleep 16; cek r$tur; fi
+  done
+  echo "REKLAM $(( ($(date +%s%N)-T0)/1000000 )) ms" >> cik/sonuc.txt; for i in 1 2 3 4 5 6; do D 565 643; done   # sabirsiz oyuncu: art arda basar
+  for i in $(seq -w 1 26); do cek p$i; done; adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | tee -a cik/sonuc.txt
+  sleep 25; cek reklam1; adb shell input keyevent 4; for i in $(seq -w 1 10); do cek q$i; done; adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | tee -a cik/sonuc.txt
+  if adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | grep -q AdActivity; then for p in "60 45" "940 45" "60 60" "940 60"; do D $p; sleep 3; cek "x${p/ /_}"; adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | grep -q AdActivity || break; done; adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | tee -a cik/sonuc.txt; fi
+  sleep 10; cek son1; D 256 733; sleep 8; cek son2      # perde kalkti mi, yeni oyun dokunmaya yanit veriyor mu
+  adb logcat -d > cik/log.txt; grep -E " Ads |Unity|AndroidRuntime|FATAL|inter_ad" cik/log.txt | tail -300 > cik/unity.txt; gzip -9 cik/log.txt; exit 0
+fi
 for i in $(seq -w 1 34); do cek h$i; done   # acilis: araliksiz
 # ana sayfa gelene kadar bekle (oyun gunlugu: ACILIS|ana sayfa|sn), en cok 7 dk
 for i in $(seq -w 1 42); do sleep 8; cek a$i; adb logcat -d -s Unity | grep -q 'ACILIS|ana sayfa' && break; done; adb logcat -d -s Unity | grep -o 'ACILIS|.*' | tee -a cik/sonuc.txt; sleep 12; cek ev
