@@ -1,0 +1,400 @@
+12-28 11:37:59.395   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 343906410871914496 seems implausible relative to expectedPresent 979855447632
+12-28 11:37:59.861   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2058436486189023232 seems implausible relative to expectedPresent 980322114280
+12-28 11:38:00.380   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4386342050912534528 seems implausible relative to expectedPresent 980838780926
+12-28 11:38:00.845   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6421797111993466880 seems implausible relative to expectedPresent 981305447574
+12-28 11:38:01.026  8780  8780 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:38:01.029  8780  8780 I AndroidRuntime: Using default boot image
+12-28 11:38:01.029  8780  8780 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:38:01.090  8780  8780 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:38:01.093  8780  8780 D AndroidRuntime: Shutting down VM
+12-28 11:38:01.378   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8505505868651954176 seems implausible relative to expectedPresent 981838780886
+12-28 11:38:03.779   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 737844419033563136 seems implausible relative to expectedPresent 984238780790
+12-28 11:38:04.278   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2817324612885413888 seems implausible relative to expectedPresent 984738780770
+12-28 11:38:04.778   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4919027263879512064 seems implausible relative to expectedPresent 985238780750
+12-28 11:38:05.196  8795  8795 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:38:05.197  8795  8795 I AndroidRuntime: Using default boot image
+12-28 11:38:05.197  8795  8795 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:38:05.245   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7082843053303529472 seems implausible relative to expectedPresent 985705447398
+12-28 11:38:05.273  8795  8795 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:38:05.279  8795  8795 D AndroidRuntime: Shutting down VM
+12-28 11:38:05.745   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9135191492069949440 seems implausible relative to expectedPresent 986205447378
+12-28 11:38:08.062   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 776346941121363968 seems implausible relative to expectedPresent 988522113952
+12-28 11:38:08.562   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2843090186118627328 seems implausible relative to expectedPresent 989022113932
+12-28 11:38:09.012   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4794509311495634944 seems implausible relative to expectedPresent 989472113914
+12-28 11:38:09.405  8810  8810 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:38:09.407  8810  8810 I AndroidRuntime: Using default boot image
+12-28 11:38:09.407  8810  8810 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:38:09.477  8810  8810 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:38:09.486  8810  8810 D AndroidRuntime: Shutting down VM
+12-28 11:38:09.494   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6795468823047700480 seems implausible relative to expectedPresent 989955447228
+12-28 11:38:09.945   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8897787518380933120 seems implausible relative to expectedPresent 990405447210
+12-28 11:38:12.345   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 574579642527121408 seems implausible relative to expectedPresent 992805447114
+12-28 11:38:12.845   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2662970703812231168 seems implausible relative to expectedPresent 993305447094
+12-28 11:38:13.344   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4693728698463944704 seems implausible relative to expectedPresent 993805447074
+12-28 11:38:13.604  8825  8825 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:38:13.608  8825  8825 I AndroidRuntime: Using default boot image
+12-28 11:38:13.608  8825  8825 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:38:13.698  8825  8825 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:38:13.721  8825  8825 D AndroidRuntime: Shutting down VM
+12-28 11:38:13.878   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6996036769204404224 seems implausible relative to expectedPresent 994338780386
+12-28 11:38:14.411   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9154117205330231296 seems implausible relative to expectedPresent 994872113698
+12-28 11:38:16.845   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1472030595377790976 seems implausible relative to expectedPresent 997305446934
+12-28 11:38:17.328   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3507070290171527168 seems implausible relative to expectedPresent 997788780248
+12-28 11:38:17.818  8840  8840 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:38:17.819  8840  8840 I AndroidRuntime: Using default boot image
+12-28 11:38:17.819  8840  8840 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:38:17.828   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5628391376816177152 seems implausible relative to expectedPresent 998288780228
+12-28 11:38:17.874  8840  8840 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:38:17.877  8840  8840 D AndroidRuntime: Shutting down VM
+12-28 11:38:18.312   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7836698504826191872 seems implausible relative to expectedPresent 998772113542
+12-28 11:38:20.878   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 225441660840968192 seems implausible relative to expectedPresent 1001338780106
+12-28 11:38:21.411   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2343572432893247488 seems implausible relative to expectedPresent 1001872113418
+12-28 11:38:21.946   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4424763286449291264 seems implausible relative to expectedPresent 1002405446730
+12-28 11:38:22.005  8855  8855 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:38:22.007  8855  8855 I AndroidRuntime: Using default boot image
+12-28 11:38:22.007  8855  8855 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:38:22.071  8855  8855 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:38:22.079  8855  8855 D AndroidRuntime: Shutting down VM
+12-28 11:38:22.511   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6917495526896173056 seems implausible relative to expectedPresent 1002972113374
+12-28 11:38:23.028   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9155388889312002048 seems implausible relative to expectedPresent 1003488780020
+12-28 11:38:25.545   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1702144411837661184 seems implausible relative to expectedPresent 1006005446586
+12-28 11:38:26.045   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3666211618900934656 seems implausible relative to expectedPresent 1006505446566
+12-28 11:38:26.545   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5885581551873294336 seems implausible relative to expectedPresent 1007005446546
+12-28 11:38:27.061   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8077371760376283136 seems implausible relative to expectedPresent 1007522113192
+12-28 11:38:29.595   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 604020883131990016 seems implausible relative to expectedPresent 1010055446424
+12-28 11:38:30.095   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2828461093716754432 seems implausible relative to expectedPresent 1010555446404
+12-28 11:38:30.611   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4942706449374511104 seems implausible relative to expectedPresent 1011072113050
+12-28 11:38:31.128   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7087250776375951360 seems implausible relative to expectedPresent 1011588779696
+12-28 11:38:31.740  8877  8877 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:38:31.742  8877  8877 I AndroidRuntime: Using default boot image
+12-28 11:38:31.742  8877  8877 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:38:31.824  8877  8877 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:38:31.840  8877  8877 D AndroidRuntime: Shutting down VM
+12-28 11:38:33.812   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 876954475560960000 seems implausible relative to expectedPresent 1014272112922
+12-28 11:38:34.278   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2770894994213437440 seems implausible relative to expectedPresent 1014738779570
+12-28 11:38:34.728   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4575632160274251776 seems implausible relative to expectedPresent 1015188779552
+12-28 11:38:35.195   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6616069426368217088 seems implausible relative to expectedPresent 1015655446200
+12-28 11:38:35.678   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8614603750276857856 seems implausible relative to expectedPresent 1016138779514
+12-28 11:38:38.345   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1945805092020027392 seems implausible relative to expectedPresent 1018805446074
+12-28 11:38:38.778   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3608983039402573824 seems implausible relative to expectedPresent 1019238779390
+12-28 11:38:39.261   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5795030253860552704 seems implausible relative to expectedPresent 1019722112704
+12-28 11:38:39.728   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7554706809190088704 seems implausible relative to expectedPresent 1020188779352
+12-28 11:38:42.563   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1281666628227956736 seems implausible relative to expectedPresent 1023022112572
+12-28 11:38:43.012   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3397378672267624448 seems implausible relative to expectedPresent 1023472112554
+12-28 11:38:43.478   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5307631446645538816 seems implausible relative to expectedPresent 1023938779202
+12-28 11:38:43.978   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7199449276496216064 seems implausible relative to expectedPresent 1024438779182
+12-28 11:38:46.359  8901  8901 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:38:46.360  8901  8901 I AndroidRuntime: Using default boot image
+12-28 11:38:46.360  8901  8901 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:38:46.418  8901  8901 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:38:46.422  8901  8901 D AndroidRuntime: Shutting down VM
+12-28 11:38:46.811   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1176262401297743872 seems implausible relative to expectedPresent 1027272112402
+12-28 11:38:47.261   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3293733041171595264 seems implausible relative to expectedPresent 1027722112384
+12-28 11:38:47.728   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5049848892519088128 seems implausible relative to expectedPresent 1028188779032
+12-28 11:38:48.213   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7296695900242444288 seems implausible relative to expectedPresent 1028672112346
+12-28 11:38:50.517  8916  8916 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:38:50.518  8916  8916 I AndroidRuntime: Using default boot image
+12-28 11:38:50.519  8916  8916 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:38:50.590  8916  8916 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:38:50.595  8916  8916 D AndroidRuntime: Shutting down VM
+12-28 11:38:51.111   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 975731447694360576 seems implausible relative to expectedPresent 1031572112230
+12-28 11:38:51.595   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3098207902016471040 seems implausible relative to expectedPresent 1032055445544
+12-28 11:38:52.061   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5313329923354525696 seems implausible relative to expectedPresent 1032522112192
+12-28 11:38:52.563   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7182127681981382656 seems implausible relative to expectedPresent 1033022112172
+12-28 11:38:54.763  8931  8931 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:38:54.765  8931  8931 I AndroidRuntime: Using default boot image
+12-28 11:38:54.765  8931  8931 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:38:54.847  8931  8931 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:38:54.856  8931  8931 D AndroidRuntime: Shutting down VM
+12-28 11:38:55.561   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1507677471019892736 seems implausible relative to expectedPresent 1036022112052
+12-28 11:38:56.061   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3853504078843740160 seems implausible relative to expectedPresent 1036522112032
+12-28 11:38:56.545   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5864401345854832640 seems implausible relative to expectedPresent 1037005445346
+12-28 11:38:56.995   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7870550608124575744 seems implausible relative to expectedPresent 1037455445328
+12-28 11:38:58.966  8946  8946 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:38:58.968  8946  8946 I AndroidRuntime: Using default boot image
+12-28 11:38:58.969  8946  8946 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:38:59.025  8946  8946 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:38:59.028  8946  8946 D AndroidRuntime: Shutting down VM
+12-28 11:38:59.478   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 184164611354787840 seems implausible relative to expectedPresent 1039938778562
+12-28 11:38:59.945   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2202610339223175168 seems implausible relative to expectedPresent 1040405445210
+12-28 11:39:00.462   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4110310116320870400 seems implausible relative to expectedPresent 1040922111856
+12-28 11:39:00.911   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6340668933573443584 seems implausible relative to expectedPresent 1041372111838
+12-28 11:39:01.411   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8387060428793970688 seems implausible relative to expectedPresent 1041872111818
+12-28 11:39:03.148  8961  8961 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:39:03.154  8961  8961 I AndroidRuntime: Using default boot image
+12-28 11:39:03.156  8961  8961 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:39:03.317  8961  8961 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:39:03.341  8961  8961 D AndroidRuntime: Shutting down VM
+12-28 11:39:03.355  8961  8975 I AndroidRuntime: NOTE: attach of thread 'Binder:8961_2' failed
+12-28 11:39:03.994   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 439334214752534528 seems implausible relative to expectedPresent 1044455445048
+12-28 11:39:04.514   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2983663134276845568 seems implausible relative to expectedPresent 1044972111694
+12-28 11:39:04.995   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5141316264106393600 seems implausible relative to expectedPresent 1045455445008
+12-28 11:39:05.478   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7549194798486257664 seems implausible relative to expectedPresent 1045938778322
+12-28 11:39:07.466  8976  8976 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:39:07.468  8976  8976 I AndroidRuntime: Using default boot image
+12-28 11:39:07.468  8976  8976 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:39:07.570  8976  8976 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:39:07.584  8976  8976 D AndroidRuntime: Shutting down VM
+12-28 11:39:08.512   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1662651277017874432 seems implausible relative to expectedPresent 1048972111534
+12-28 11:39:09.061   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4174556496287236096 seems implausible relative to expectedPresent 1049522111512
+12-28 11:39:09.562   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6415119528769880064 seems implausible relative to expectedPresent 1050022111492
+12-28 11:39:10.045   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8554263144849997824 seems implausible relative to expectedPresent 1050505444806
+12-28 11:39:11.723  8990  8990 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:39:11.726  8990  8990 I AndroidRuntime: Using default boot image
+12-28 11:39:11.729  8990  8990 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:39:11.844  8990  8990 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:39:11.858  8990  8990 D AndroidRuntime: Shutting down VM
+12-28 11:39:12.411   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 245806037821554688 seems implausible relative to expectedPresent 1052872111378
+12-28 11:39:12.861   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2501514593868709888 seems implausible relative to expectedPresent 1053322111360
+12-28 11:39:13.328   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4443558625977303040 seems implausible relative to expectedPresent 1053788778008
+12-28 11:39:13.778   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6379017884810608640 seems implausible relative to expectedPresent 1054238777990
+12-28 11:39:14.245   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8381678250656530432 seems implausible relative to expectedPresent 1054705444638
+12-28 11:39:15.989  9005  9005 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:39:15.991  9005  9005 I AndroidRuntime: Using default boot image
+12-28 11:39:15.991  9005  9005 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:39:16.056  9005  9005 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:39:16.060  9005  9005 D AndroidRuntime: Shutting down VM
+12-28 11:39:17.045   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2025892995001221120 seems implausible relative to expectedPresent 1057505444526
+12-28 11:39:17.534   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4076461474766127104 seems implausible relative to expectedPresent 1057988777840
+12-28 11:39:18.028   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6039313223264501760 seems implausible relative to expectedPresent 1058488777820
+12-28 11:39:18.530   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8039634189143769088 seems implausible relative to expectedPresent 1058988777800
+12-28 11:39:20.158  9020  9020 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:39:20.159  9020  9020 I AndroidRuntime: Using default boot image
+12-28 11:39:20.159  9020  9020 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:39:20.222  9020  9020 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:39:20.230  9020  9020 D AndroidRuntime: Shutting down VM
+12-28 11:39:20.945   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 234641115716780032 seems implausible relative to expectedPresent 1061405444370
+12-28 11:39:21.428   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2129398081882423296 seems implausible relative to expectedPresent 1061888777684
+12-28 11:39:21.961   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4197158065897734144 seems implausible relative to expectedPresent 1062422110996
+12-28 11:39:22.428   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6093426469709545472 seems implausible relative to expectedPresent 1062888777644
+12-28 11:39:22.915   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8530659018203463680 seems implausible relative to expectedPresent 1063372110958
+12-28 11:39:24.354  9035  9035 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:39:24.357  9035  9035 I AndroidRuntime: Using default boot image
+12-28 11:39:24.357  9035  9035 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:39:24.470  9035  9035 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:39:24.487  9035  9035 D AndroidRuntime: Shutting down VM
+12-28 11:39:25.345   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 142712554836197376 seems implausible relative to expectedPresent 1065805444194
+12-28 11:39:25.879   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2540640783862595584 seems implausible relative to expectedPresent 1066338777506
+12-28 11:39:26.345   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4701628779703828480 seems implausible relative to expectedPresent 1066805444154
+12-28 11:39:26.895   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6866049828804100096 seems implausible relative to expectedPresent 1067355444132
+12-28 11:39:27.413   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9032922135999283200 seems implausible relative to expectedPresent 1067872110778
+12-28 11:39:28.602  9050  9050 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:39:28.603  9050  9050 I AndroidRuntime: Using default boot image
+12-28 11:39:28.604  9050  9050 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:39:28.666  9050  9050 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:39:28.675  9050  9050 D AndroidRuntime: Shutting down VM
+12-28 11:39:29.911   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1601296685647003648 seems implausible relative to expectedPresent 1070372110678
+12-28 11:39:30.395   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3746879926582640640 seems implausible relative to expectedPresent 1070855443992
+12-28 11:39:30.878   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5922962430366842880 seems implausible relative to expectedPresent 1071338777306
+12-28 11:39:31.395   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8003371788853575680 seems implausible relative to expectedPresent 1071855443952
+12-28 11:39:33.795   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 30300350028185600 seems implausible relative to expectedPresent 1074255443856
+12-28 11:39:34.282   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2015367176914993152 seems implausible relative to expectedPresent 1074738777170
+12-28 11:39:34.762   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4192502948414095360 seems implausible relative to expectedPresent 1075222110484
+12-28 11:39:35.245   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6134080233541730304 seems implausible relative to expectedPresent 1075705443798
+12-28 11:39:35.728   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8381064856312217600 seems implausible relative to expectedPresent 1076188777112
+12-28 11:39:38.161  9071  9071 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:39:38.161   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 62520447358468096 seems implausible relative to expectedPresent 1078622110348
+12-28 11:39:38.169  9071  9071 I AndroidRuntime: Using default boot image
+12-28 11:39:38.169  9071  9071 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:39:38.221  9071  9071 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:39:38.224  9071  9071 D AndroidRuntime: Shutting down VM
+12-28 11:39:38.227  9071  9085 I AndroidRuntime: NOTE: attach of thread 'Binder:9071_2' failed
+12-28 11:39:38.661   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1954333243507474432 seems implausible relative to expectedPresent 1079122110328
+12-28 11:39:39.162   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4395291843634397184 seems implausible relative to expectedPresent 1079622110308
+12-28 11:39:39.645   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6637598383731113984 seems implausible relative to expectedPresent 1080105443622
+12-28 11:39:40.129   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8922458540673597440 seems implausible relative to expectedPresent 1080588776936
+12-28 11:39:42.428   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 495775857458020352 seems implausible relative to expectedPresent 1082888776844
+12-28 11:39:42.845   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2400957602604253184 seems implausible relative to expectedPresent 1083305443494
+12-28 11:39:43.263   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4042295228969779200 seems implausible relative to expectedPresent 1083722110144
+12-28 11:39:43.728   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5981283383257333760 seems implausible relative to expectedPresent 1084188776792
+12-28 11:39:44.195   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7726794393415319552 seems implausible relative to expectedPresent 1084655443440
+12-28 11:39:46.895   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1170534645796700160 seems implausible relative to expectedPresent 1087355443332
+12-28 11:39:47.361   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2981111983832563712 seems implausible relative to expectedPresent 1087822109980
+12-28 11:39:47.812   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4982211399649329152 seems implausible relative to expectedPresent 1088272109962
+12-28 11:39:48.261   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6908753653541109760 seems implausible relative to expectedPresent 1088722109944
+12-28 11:39:48.728   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8851488479599656960 seems implausible relative to expectedPresent 1089188776592
+12-28 11:39:50.928   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 43257939942703104 seems implausible relative to expectedPresent 1091388776504
+12-28 11:39:51.378   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1995916296528592896 seems implausible relative to expectedPresent 1091838776486
+12-28 11:39:51.795   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3923487530095214592 seems implausible relative to expectedPresent 1092255443136
+12-28 11:39:52.278   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5757657604524343296 seems implausible relative to expectedPresent 1092738776450
+12-28 11:39:52.704  9090  9090 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:39:52.706  9090  9090 I AndroidRuntime: Using default boot image
+12-28 11:39:52.706  9090  9090 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:39:52.728   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7576456802749906944 seems implausible relative to expectedPresent 1093188776432
+12-28 11:39:52.761  9090  9090 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:39:52.765  9090  9090 D AndroidRuntime: Shutting down VM
+12-28 11:39:55.611   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1292597156787519488 seems implausible relative to expectedPresent 1096072109650
+12-28 11:39:56.095   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3583620209547673600 seems implausible relative to expectedPresent 1096555442964
+12-28 11:39:56.545   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5549795566948450304 seems implausible relative to expectedPresent 1097005442946
+12-28 11:39:56.894  9105  9105 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:39:56.896  9105  9105 I AndroidRuntime: Using default boot image
+12-28 11:39:56.896  9105  9105 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:39:56.962  9105  9105 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:39:56.968  9105  9105 D AndroidRuntime: Shutting down VM
+12-28 11:39:56.978   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7730393000483749888 seems implausible relative to expectedPresent 1097438776262
+12-28 11:39:59.795   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1205662633554870272 seems implausible relative to expectedPresent 1100255442816
+12-28 11:40:00.295   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3177814502372540416 seems implausible relative to expectedPresent 1100755442796
+12-28 11:40:00.761   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5183240071242842112 seems implausible relative to expectedPresent 1101222109444
+12-28 11:40:01.060  9120  9120 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:40:01.066  9120  9120 I AndroidRuntime: Using default boot image
+12-28 11:40:01.066  9120  9120 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:40:01.150  9120  9120 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:40:01.164  9120  9120 D AndroidRuntime: Shutting down VM
+12-28 11:40:01.278   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7309579294596923392 seems implausible relative to expectedPresent 1101738776090
+12-28 11:40:04.178   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1492561410931032064 seems implausible relative to expectedPresent 1104638775974
+12-28 11:40:04.595   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3510077158120751104 seems implausible relative to expectedPresent 1105055442624
+12-28 11:40:05.062   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5371971826266144768 seems implausible relative to expectedPresent 1105522109272
+12-28 11:40:05.268  9135  9135 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:40:05.269  9135  9135 I AndroidRuntime: Using default boot image
+12-28 11:40:05.269  9135  9135 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:40:05.332  9135  9135 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:40:05.356  9135  9135 D AndroidRuntime: Shutting down VM
+12-28 11:40:05.578   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7303638186595450880 seems implausible relative to expectedPresent 1106038775918
+12-28 11:40:06.045   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9147106212385390592 seems implausible relative to expectedPresent 1106505442566
+12-28 11:40:08.328   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 822449717077082112 seems implausible relative to expectedPresent 1108788775808
+12-28 11:40:08.812   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2944409254905249792 seems implausible relative to expectedPresent 1109272109122
+12-28 11:40:09.279   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4761028933321752576 seems implausible relative to expectedPresent 1109738775770
+12-28 11:40:09.519  9150  9150 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:40:09.520  9150  9150 I AndroidRuntime: Using default boot image
+12-28 11:40:09.521  9150  9150 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:40:09.608  9150  9150 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:40:09.636  9150  9150 D AndroidRuntime: Shutting down VM
+12-28 11:40:09.796   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6838971258298695680 seems implausible relative to expectedPresent 1110255442416
+12-28 11:40:10.295   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9035247762005819392 seems implausible relative to expectedPresent 1110755442396
+12-28 11:40:12.595   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 588675510444228608 seems implausible relative to expectedPresent 1113055442304
+12-28 11:40:13.045   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2454753725844029440 seems implausible relative to expectedPresent 1113505442286
+12-28 11:40:13.545   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4610123659648958464 seems implausible relative to expectedPresent 1114005442266
+12-28 11:40:13.744  9165  9165 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:40:13.747  9165  9165 I AndroidRuntime: Using default boot image
+12-28 11:40:13.747  9165  9165 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:40:13.842  9165  9165 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:40:13.856  9165  9165 D AndroidRuntime: Shutting down VM
+12-28 11:40:14.078   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6554986259750584320 seems implausible relative to expectedPresent 1114538775578
+12-28 11:40:14.561   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8771090948131127296 seems implausible relative to expectedPresent 1115022108892
+12-28 11:40:16.946   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 925460101035196416 seems implausible relative to expectedPresent 1117405442130
+12-28 11:40:17.412   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2934783198107795456 seems implausible relative to expectedPresent 1117872108778
+12-28 11:40:17.845   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4989219798433923072 seems implausible relative to expectedPresent 1118305442094
+12-28 11:40:18.024  9180  9180 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:40:18.028  9180  9180 I AndroidRuntime: Using default boot image
+12-28 11:40:18.028  9180  9180 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:40:18.120  9180  9180 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:40:18.127  9180  9180 D AndroidRuntime: Shutting down VM
+12-28 11:40:18.311   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6890507962452803584 seems implausible relative to expectedPresent 1118772108742
+12-28 11:40:18.795   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8620730984981069824 seems implausible relative to expectedPresent 1119255442056
+12-28 11:40:21.145   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 411332355127508992 seems implausible relative to expectedPresent 1121605441962
+12-28 11:40:21.545   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2572296458065674240 seems implausible relative to expectedPresent 1122005441946
+12-28 11:40:22.095   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4404493355799543808 seems implausible relative to expectedPresent 1122555441924
+12-28 11:40:22.223  9195  9195 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:40:22.224  9195  9195 I AndroidRuntime: Using default boot image
+12-28 11:40:22.224  9195  9195 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:40:22.285  9195  9195 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:40:22.288  9195  9195 D AndroidRuntime: Shutting down VM
+12-28 11:40:22.295  9195  9209 I AndroidRuntime: NOTE: attach of thread 'Binder:9195_2' failed
+12-28 11:40:22.561   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6464301766212059136 seems implausible relative to expectedPresent 1123022108572
+12-28 11:40:23.030   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8717000688351051776 seems implausible relative to expectedPresent 1123488775220
+12-28 11:40:25.328   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 298800007199326208 seems implausible relative to expectedPresent 1125788775128
+12-28 11:40:25.795   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2180182857522085888 seems implausible relative to expectedPresent 1126255441776
+12-28 11:40:26.262   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3959878564655923200 seems implausible relative to expectedPresent 1126722108424
+12-28 11:40:26.374  9210  9210 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:40:26.376  9210  9210 I AndroidRuntime: Using default boot image
+12-28 11:40:26.376  9210  9210 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:40:26.472  9210  9210 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:40:26.480  9210  9210 D AndroidRuntime: Shutting down VM
+12-28 11:40:26.487  9210  9224 I AndroidRuntime: NOTE: attach of thread 'Binder:9210_2' failed
+12-28 11:40:26.761   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6063813035275845632 seems implausible relative to expectedPresent 1127222108404
+12-28 11:40:27.230   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8317347075150839808 seems implausible relative to expectedPresent 1127688775052
+12-28 11:40:29.995   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1649126390643032064 seems implausible relative to expectedPresent 1130455441608
+12-28 11:40:30.478   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3738867875545350144 seems implausible relative to expectedPresent 1130938774922
+12-28 11:40:30.647  9225  9225 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:40:30.649  9225  9225 I AndroidRuntime: Using default boot image
+12-28 11:40:30.649  9225  9225 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:40:30.759  9225  9225 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:40:30.766  9225  9225 D AndroidRuntime: Shutting down VM
+12-28 11:40:30.774  9225  9239 I AndroidRuntime: NOTE: attach of thread 'Binder:9225_2' failed
+12-28 11:40:30.994   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5638959453085630464 seems implausible relative to expectedPresent 1131455441568
+12-28 11:40:31.496   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7929189264040919040 seems implausible relative to expectedPresent 1131955441548
+12-28 11:40:34.428   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1955194122457317376 seems implausible relative to expectedPresent 1134888774764
+12-28 11:40:34.865  9240  9240 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:40:34.866  9240  9240 I AndroidRuntime: Using default boot image
+12-28 11:40:34.866  9240  9240 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:40:34.938  9240  9240 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:40:34.945   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4197714199738056704 seems implausible relative to expectedPresent 1135405441410
+12-28 11:40:34.954  9240  9240 D AndroidRuntime: Shutting down VM
+12-28 11:40:35.445   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6183562616183455744 seems implausible relative to expectedPresent 1135905441390
+12-28 11:40:35.911   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8633042551684726784 seems implausible relative to expectedPresent 1136372108038
+12-28 11:40:38.428   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 676972985713688576 seems implausible relative to expectedPresent 1138888774604
+12-28 11:40:38.978   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2869354589738500096 seems implausible relative to expectedPresent 1139438774582
+12-28 11:40:39.445   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4969479995597520896 seems implausible relative to expectedPresent 1139905441230
+12-28 11:40:39.945   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7534815123425198080 seems implausible relative to expectedPresent 1140405441210
+12-28 11:40:42.878   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1631204707592568832 seems implausible relative to expectedPresent 1143338774426
+12-28 11:40:43.411   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3738730019980050432 seems implausible relative to expectedPresent 1143872107738
+12-28 11:40:43.912   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5777776902081085440 seems implausible relative to expectedPresent 1144372107718
+12-28 11:40:44.507  9261  9261 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:40:44.510  9261  9261 I AndroidRuntime: Using default boot image
+12-28 11:40:44.510  9261  9261 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:40:44.512   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7992681464929976320 seems implausible relative to expectedPresent 1144972107694
+12-28 11:40:44.596  9261  9261 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:40:44.602  9261  9261 D AndroidRuntime: Shutting down VM
+12-28 11:40:47.462   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1840127855493644288 seems implausible relative to expectedPresent 1147922107576
+12-28 11:40:48.046   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4531713005821362176 seems implausible relative to expectedPresent 1148505440886
+12-28 11:40:48.645   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7134023038948868096 seems implausible relative to expectedPresent 1149105440862
+12-28 11:40:51.544   521  2306 I ActivityTaskManager: START u0 {cmp=com.dsco.pativapuru/com.google.android.gms.ads.AdActivity (has extras)} from uid 10167
+12-28 11:40:51.545   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1825219143540932608 seems implausible relative to expectedPresent 1152005440746
+12-28 11:40:52.023  7061  7129 I Unity   : Handle cmd APP_CMD_PAUSE(14)
+12-28 11:40:52.028   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3918564647170473984 seems implausible relative to expectedPresent 1152488774060
+12-28 11:40:52.463   521   565 I ActivityTaskManager: Displayed com.dsco.pativapuru/com.google.android.gms.ads.AdActivity: +914ms
+12-28 11:40:52.811   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6045612479998853120 seems implausible relative to expectedPresent 1153272107362
+12-28 11:40:52.912  7061  7129 I Unity   : Handle cmd APP_CMD_LOST_FOCUS(8)
+12-28 11:40:55.357  7061  8644 I Ads     : HTTP timeout: 60000 milliseconds.
+12-28 11:41:05.385  7061  8633 I Ads     : HTTP timeout: 60000 milliseconds.
+12-28 11:41:08.082  9427  9427 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:41:08.084  9427  9427 I AndroidRuntime: Using default boot image
+12-28 11:41:08.084  9427  9427 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:41:08.152  9427  9427 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:41:08.270  9427  9427 D AndroidRuntime: Shutting down VM
+12-28 11:41:08.337  7061  7129 I Unity   : Handle cmd APP_CMD_RESUME(12)
+12-28 11:41:08.435  7061  7129 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+12-28 11:41:08.580  7061  7372 I Ads     : This request is sent from a test device.
+12-28 11:41:08.624  7061  9447 I Ads     : SDK version: afma-sdk-a-v263305000.263305000.0
+12-28 11:41:08.624  7061  9447 I Ads     : HTTP timeout: 60000 milliseconds.
+12-28 11:41:09.062   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8209411471805775872 seems implausible relative to expectedPresent 1169522106712
+12-28 11:41:09.628   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5527264464866377728 seems implausible relative to expectedPresent 1170088773356
+12-28 11:41:10.294   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7641647229412835328 seems implausible relative to expectedPresent 1170755439996
+12-28 11:41:12.511   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7583331696771072 seems implausible relative to expectedPresent 1172972106574
+12-28 11:41:13.011   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1791129824903823360 seems implausible relative to expectedPresent 1173472106554
+12-28 11:41:13.512   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3754698029781745664 seems implausible relative to expectedPresent 1173972106534
+12-28 11:41:14.061   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6084670534631555072 seems implausible relative to expectedPresent 1174522106512
+12-28 11:41:14.594   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8194431059669024768 seems implausible relative to expectedPresent 1175055439824
+12-28 11:41:17.395   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1391346709849702400 seems implausible relative to expectedPresent 1177855439712
+12-28 11:41:17.894   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3817659712015433728 seems implausible relative to expectedPresent 1178355439692
+12-28 11:41:18.363   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6321728054783639552 seems implausible relative to expectedPresent 1178822106340
+12-28 11:41:18.795   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8375388322591145984 seems implausible relative to expectedPresent 1179255439656
+12-28 11:41:21.429   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1226571938806104064 seems implausible relative to expectedPresent 1181888772884
+12-28 11:41:21.895   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3247677071769468928 seems implausible relative to expectedPresent 1182355439532
+12-28 11:41:22.346   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5130150951159595008 seems implausible relative to expectedPresent 1182805439514
+12-28 11:41:22.795   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7178240264132100096 seems implausible relative to expectedPresent 1183255439496
+12-28 11:41:23.262   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9018219483692531712 seems implausible relative to expectedPresent 1183722106144
+12-28 11:41:24.263  9541  9541 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:41:24.264  9541  9541 I AndroidRuntime: Using default boot image
+12-28 11:41:24.264  9541  9541 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:41:24.352  9541  9541 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:41:24.370  9541  9541 D AndroidRuntime: Shutting down VM
+12-28 11:41:25.545   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 729447405782564864 seems implausible relative to expectedPresent 1186005439386
+12-28 11:41:25.996   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2651202317327532032 seems implausible relative to expectedPresent 1186455439368
+12-28 11:41:26.411   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4506020197924077568 seems implausible relative to expectedPresent 1186872106018
+12-28 11:41:26.845   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6331820106942775296 seems implausible relative to expectedPresent 1187305439334
+12-28 11:41:27.297   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8178039643401355264 seems implausible relative to expectedPresent 1187755439316
+12-28 11:41:30.095   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1635753421556416512 seems implausible relative to expectedPresent 1190555439204
+12-28 11:41:30.383  9565  9565 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 11:41:30.384  9565  9565 I AndroidRuntime: Using default boot image
+12-28 11:41:30.384  9565  9565 I AndroidRuntime: Leaving lock profiling enabled
+12-28 11:41:30.447  9565  9565 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 11:41:30.452  9565  9565 D AndroidRuntime: Shutting down VM
+12-28 11:41:30.595   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3546993724879798272 seems implausible relative to expectedPresent 1191055439184
+12-28 11:41:31.028   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5701810380997656576 seems implausible relative to expectedPresent 1191488772500
+12-28 11:41:31.495   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7720828228574642176 seems implausible relative to expectedPresent 1191955439148
+12-28 11:41:34.195   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 580255914255187968 seems implausible relative to expectedPresent 1194655439040
+12-28 11:41:34.662   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2837437867423170560 seems implausible relative to expectedPresent 1195122105688
+12-28 11:41:35.145   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4712609997467418624 seems implausible relative to expectedPresent 1195605439002
+12-28 11:41:35.629   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6889161378536357888 seems implausible relative to expectedPresent 1196088772316
+12-28 11:41:36.095   376   376 W BufferQueueLayer: [SurfaceView - com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8897984352437141504 seems implausible relative to expectedPresent 1196555438964

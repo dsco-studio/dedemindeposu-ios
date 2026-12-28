@@ -1,0 +1,75 @@
+acilis com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity
+Starting: Intent { cmp=com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity }
+ilk 329895 ms pid 4482
+restarting adbd as root
+ev 662436 ms pid 7061
+Ak1 731039 ms pid 7061
+Ak2 797383 ms pid 7061
+Ak3 863838 ms pid 7061
+A YENIDEN 864735 ms
+Ap01 864744 ms pid 7061
+Ap02 865170 ms pid 7061
+Ap03 865683 ms pid 7061
+Ap04 866089 ms pid 7061
+Ap05 866397 ms pid 7061
+Ap06 866653 ms pid 7061
+Ap07 867158 ms pid 7061
+Ap08 867672 ms pid 7061
+Ap09 868215 ms pid 7061
+Ap10 868399 ms pid 7061
+Ap11 868696 ms pid 7061
+Ap12 868896 ms pid 7061
+Areklam 887207 ms pid 7061
+Areklam com.dsco.pativapuru/com.google.android.gms.ads.AdActivity
+Aev 892914 ms pid 7061
+Aev com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+Ad01 893254 ms pid 7061
+Ad02 893577 ms pid 7061
+Ad03 893770 ms pid 7061
+Ad04 893884 ms pid 7061
+Ad05 894013 ms pid 7061
+Ad06 894332 ms pid 7061
+Ad07 894697 ms pid 7061
+Ad08 895005 ms pid 7061
+Ad09 895254 ms pid 7061
+Ad10 895515 ms pid 7061
+Ad11 895714 ms pid 7061
+Ad12 895969 ms pid 7061
+Adon com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity
+Abekle 902670 ms pid 7061
+Adokun 908717 ms pid 7061
+Ayeni 917077 ms pid 7061
+Ayeni com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity
+Bk1 968727 ms pid 7061
+Bk2 1035287 ms pid 7061
+Bk3 1101575 ms pid 7061
+B YENIDEN 1102611 ms
+Bp01 1102628 ms pid 7061
+Bp02 1103112 ms pid 7061
+Bp03 1103516 ms pid 7061
+Bp04 1103907 ms pid 7061
+Bp05 1104357 ms pid 7061
+Bp06 1104911 ms pid 7061
+Bp07 1105329 ms pid 7061
+Bp08 1105529 ms pid 7061
+Bp09 1105767 ms pid 7061
+Bp10 1106068 ms pid 7061
+Bp11 1106294 ms pid 7061
+Bp12 1106578 ms pid 7061
+Breklam 1124760 ms pid 7061
+Breklam com.dsco.pativapuru/com.google.android.gms.ads.AdActivity
+Bgeri 1130282 ms pid 7061
+Bgeri com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity
+Bkapat com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity
+Bs1 1131119 ms pid 7061
+Bs2 1131661 ms pid 7061
+Bs3 1132183 ms pid 7061
+Bs4 1132671 ms pid 7061
+Bs5 1133216 ms pid 7061
+Bs6 1133774 ms pid 7061
+Bs7 1134266 ms pid 7061
+Bs8 1134681 ms pid 7061
+Bbekle 1141224 ms pid 7061
+Bdokun 1147422 ms pid 7061
+Bson com.dsco.pativapuru/com.unity3d.player.UnityPlayerGameActivity
+Bson 1154467 ms pid 7061
