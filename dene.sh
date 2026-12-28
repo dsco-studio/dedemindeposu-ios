@@ -6,6 +6,34 @@ EK=""; [ "$API" = gl ] && EK='-e unity -force-gles30'
 AK=$(adb shell cmd package resolve-activity --brief $PAKET | tail -1 | tr -d '\r'); echo "acilis $AK" >> cik/sonuc.txt; T0=$(date +%s%N); adb shell am start -n "$AK" $EK | tee -a cik/sonuc.txt
 cek(){ local t=$(( ($(date +%s%N)-T0)/1000000 )); adb exec-out screencap -p > cik/$1.png; echo "$1 $t ms pid $(adb shell pidof $PAKET)" >> cik/sonuc.txt; }
 if [ "$API" = gl ]; then sleep 9; adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; if adb shell cat /sdcard/u.xml 2>/dev/null | grep -q 'hardware requirements'; then echo UYARI >> cik/sonuc.txt; adb shell input tap 430 660; fi; fi
+if [ "$API" = reklam2 ]; then   # Pati: reklam acikken ana ekrana cikilip oyuna simgeden donulurse perde takiliyor mu; ikinci turda reklami kapatma denemesi
+  bekle(){ for i in $(seq 1 60); do adb logcat -d -s Unity | grep -q 'ACILIS|ana sayfa' && break; sleep 5; done; sleep ${1:-12}; }
+  D(){ adb shell input tap $((540*$1/1000)) $((1200*$2/1000)); }
+  ON(){ adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | grep -oE '[A-Za-z.0-9]+/[A-Za-z.0-9_]+' | sed "s/^/$1 /" >> cik/sonuc.txt; }
+  bekle 25; cek ilk; adb root | tee -a cik/sonuc.txt; sleep 5; adb wait-for-device; adb shell am force-stop $PAKET; sleep 3
+  F=/data/data/$PAKET/shared_prefs/$PAKET.v2.playerprefs.xml; adb pull $F p.xml
+  python3 - <<'P'
+import re
+s=open('p.xml',encoding='utf-8').read()
+for k,v in {'pv1_bolum':13,'pv1_ogretici':0x7fffffff}.items():
+    s=re.sub(r'\s*<int name="%s" value="[^"]*" ?/>'%k,'',s); s=s.replace('</map>','    <int name="%s" value="%d" />\n</map>'%(k,v))
+open('p.xml','w',encoding='utf-8').write(s)
+P
+  U=$(adb shell stat -c %u:%g $F | tr -d '\r'); adb push p.xml $F; adb shell chown $U $F; adb shell chmod 660 $F; adb shell restorecon $F
+  adb logcat -c; adb shell am start -n "$AK"; bekle 20; cek ev; D 500 930; sleep 16
+  kaybet(){ for i in $(seq 1 11); do case $((i%3)) in 1) D 256 733;; 2) D 500 733;; 0) D 745 733;; esac; sleep 3.6; done; sleep 5; cek $1; }
+  uctur(){ for tur in 1 2 3; do kaybet $1k$tur; [ $tur != 3 ] && { D 565 643; sleep 14; }; done; D 565 643; echo "$1 YENIDEN $(( ($(date +%s%N)-T0)/1000000 )) ms" >> cik/sonuc.txt; for i in $(seq -w 1 12); do cek $1p$i; done; sleep 18; cek $1reklam; ON $1reklam; }
+  uctur A
+  adb shell input keyevent 3; sleep 5; cek Aev; ON Aev                                  # reklam acikken ana ekrana cik
+  adb shell monkey -p $PAKET -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; for i in $(seq -w 1 12); do cek Ad$i; done; ON Adon   # simgeye bas
+  sleep 6; cek Abekle; D 500 500; sleep 5; cek Adokun; sleep 8; cek Ayeni; ON Ayeni      # perde duruyorsa dokununca oyun surmeli
+  uctur B
+  adb shell input keyevent 4; sleep 4; cek Bgeri; ON Bgeri
+  for p in "50 30" "950 30" "50 50" "950 50"; do adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | grep -q AdActivity || break; D $p; sleep 4; cek "Bx${p/ /_}"; done; ON Bkapat
+  if adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | grep -q AdActivity; then adb shell am start -n "$AK" --activity-clear-top --activity-single-top >/dev/null; echo "B: reklam ustten kapatildi" >> cik/sonuc.txt; fi
+  for i in $(seq -w 1 8); do cek Bs$i; done; sleep 6; cek Bbekle; D 500 500; sleep 5; cek Bdokun; ON Bson; D 256 733; sleep 6; cek Bson
+  adb logcat -d > cik/log.txt; grep -E " Ads |Unity|AndroidRuntime|FATAL|inter_ad|AdActivity" cik/log.txt | tail -400 > cik/unity.txt; gzip -9 cik/log.txt; exit 0
+fi
 if [ "$API" = reklam ]; then   # Pati: gercek (emulatorde test) gecis reklami + reklam perdesi. Kayit 13. bolume alinir, uc kez kaybedilip "Yeniden"e basilir.
   bekle(){ for i in $(seq 1 60); do adb logcat -d -s Unity | grep -q 'ACILIS|ana sayfa' && break; sleep 5; done; sleep ${1:-12}; }
   D(){ adb shell input tap $((540*$1/1000)) $((1200*$2/1000)); }
