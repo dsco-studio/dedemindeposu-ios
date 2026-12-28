@@ -3,5 +3,5 @@ name: Mac
 on: { push: { branches: ["mac-*"] }, workflow_dispatch: {} }
 permissions: { contents: read, actions: read }
 jobs:   # Mac makineleri bazen bulunamiyor: iki tur birden siraya girer (m2/m3 hic makine bulamadi, sirayi tikiyordu), ilk baslayan derler, oteki ilk adimda cikar
-  m1: { uses: ./.github/workflows/mac_is.yml, with: { makine: macos-15-intel }, secrets: inherit }
-  m4: { uses: ./.github/workflows/mac_is.yml, with: { makine: macos-26-intel }, secrets: inherit }
+  m1: { uses: ./.github/workflows/mac_is.yml, with: { makine: macos-15 }, secrets: inherit }
+  m4: { uses: ./.github/workflows/mac_is.yml, with: { makine: macos-26 }, secrets: inherit }
