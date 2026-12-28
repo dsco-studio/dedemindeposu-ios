@@ -225,12 +225,24 @@ def anadil(P, I):
             print("   yeni", P.gonder(p, f"/edits/{e}/details", {"defaultLanguage": h}, "PATCH").get("defaultLanguage")); kaydet(P, p, e)
         else: http(API + p + f"/edits/{e}", bas=P.b, yontem="DELETE", ham=True)
 
+def yorum(P, oyunlar):
+    """Magazadaki yazili yorumlar (son 7 gun, herkese acik bilgi; ad yazdirilmaz, yalniz okur)."""
+    for o in oyunlar:
+        r = dene(API + PAKET[o] + "/reviews?maxResults=50", bas=P.b); L = (r or {}).get("reviews", []) if isinstance(r, dict) else []
+        print("==", o, "yorum", len(L) if isinstance(r, dict) else r)
+        for x in L:
+            for c in x.get("comments", []):
+                u = c.get("userComment"); d = c.get("developerComment")
+                if u: print("  ", u.get("starRating"), u.get("reviewerLanguage"), u.get("appVersionName"), u.get("androidOsVersion"), "|", (u.get("text") or "").strip().replace("\n", " ")[:400])
+                if d: print("     yanitimiz:", (d.get("text") or "")[:200])
+
 if __name__ == "__main__":
     I = json.load(open("play_istek.json")); oy = I.get("oyunlar") or list(PAKET)
     if I["islem"] == "firebase": firebase(oy); sys.exit()
     if I["islem"] == "olcum": olcum(I); sys.exit()
     P = Play()
     if I["islem"] == "durum": durum(P, oy)
+    if I["islem"] == "yorum": yorum(P, oy)
     if I["islem"] == "uretim_dene": uretim_dene(P, I)
     if I["islem"] == "yukle": yukle(P, I)
     if I["islem"] == "sayfa": sayfa(P, I)
