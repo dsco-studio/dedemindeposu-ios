@@ -343,6 +343,11 @@ def surumler(o):
     """Yalniz surum durumlari (hizli)."""
     a=app(o['paket'])
     for v in (call('GET',f"/v1/apps/{a['id']}/appStoreVersions",params={'limit':3})['data'] if a else []): print('  surum',v['attributes']['versionString'],v['attributes']['appStoreState'])
+def rapbak(o):
+    """yalnizca okur: anahtar indirme/satis raporlarini okuyabiliyor mu (rakam yazdirmaz)"""
+    a=app(o['paket']); r=call('GET',f"/v1/apps/{a['id']}/analyticsReportRequests",sert=False)
+    print('  analiz raporu izni', 'var' if r is not None else 'yok','| acik istek',len((r or {}).get('data',[])))
+    call('GET','/v1/salesReports',params={'filter[frequency]':'DAILY','filter[reportType]':'SALES','filter[reportSubType]':'SUMMARY'},sert=False)
 def derlemebak(o):
     """Derlemelerin suresi, bagli surumu ve gonderimlerin durumu (yalniz okur)."""
     a=app(o['paket'])
@@ -355,4 +360,4 @@ def derlemebak(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem'] not in ('durum','surumler','yorum') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
