@@ -343,7 +343,16 @@ def surumler(o):
     """Yalniz surum durumlari (hizli)."""
     a=app(o['paket'])
     for v in (call('GET',f"/v1/apps/{a['id']}/appStoreVersions",params={'limit':3})['data'] if a else []): print('  surum',v['attributes']['versionString'],v['attributes']['appStoreState'])
+def derlemebak(o):
+    """Derlemelerin suresi, bagli surumu ve gonderimlerin durumu (yalniz okur)."""
+    a=app(o['paket'])
+    for b in call('GET','/v1/builds',params={'filter[app]':a['id'],'sort':'-uploadedDate','limit':4})['data']:
+        t=b['attributes']; v=(call('GET',f"/v1/builds/{b['id']}/appStoreVersion",sert=False) or {}).get('data'); w=(call('GET',f"/v1/builds/{b['id']}/preReleaseVersion",sert=False) or {}).get('data')
+        print('  derleme',t['version'],'surum',w and w['attributes']['version'],t['processingState'],'expired',t.get('expired'),t.get('expirationDate'),'yukleme',t.get('uploadedDate'),'| magaza surumu',v and (v['attributes']['versionString'],v['attributes']['appStoreState']))
+    for r in call('GET','/v1/reviewSubmissions',params={'filter[app]':a['id'],'limit':5})['data']:
+        print('  gonderim',r['id'],r['attributes']); g=call('GET',f"/v1/reviewSubmissions/{r['id']}/items",params={'limit':20},sert=False) or {}
+        print('    ogeler',[x['attributes'] for x in g.get('data',[])])
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem'] not in ('durum','surumler','yorum') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
