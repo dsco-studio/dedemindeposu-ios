@@ -100,8 +100,8 @@
   ],
   "enaz_derleme": 8,
   "sonraki": {
-   "surum": "2.0.2",
-   "enaz_derleme": 24,
+   "surum": "2.0.3",
+   "enaz_derleme": 25,
    "gorsel": [
     "ucteuc",
     "magaza200-uu"
@@ -526,8 +526,8 @@
  },
  "pirilhali": {
   "paket": "com.dsco.dedemindeposu",
-  "surum": "3.0.2",
-  "enaz_derleme": 41,
+  "surum": "3.0.3",
+  "enaz_derleme": 42,
   "gorsel": [
    "dedemindeposu",
    "magaza300"
@@ -554,8 +554,8 @@
  "lokum": {
   "paket": "com.dsco.lokumustasi",
   "sonraki": {
-   "surum": "2.0.2",
-   "enaz_derleme": 34,
+   "surum": "2.0.3",
+   "enaz_derleme": 35,
    "gorsel": [
     "lokumustasi",
     "magaza200-lk"
