@@ -348,6 +348,33 @@ def rapbak(o):
     a=app(o['paket']); r=call('GET',f"/v1/apps/{a['id']}/analyticsReportRequests",sert=False)
     print('  analiz raporu izni', 'var' if r is not None else 'yok','| acik istek',len((r or {}).get('data',[])))
     call('GET','/v1/salesReports',params={'filter[frequency]':'DAILY','filter[reportType]':'SALES','filter[reportSubType]':'SUMMARY'},sert=False)
+def _kutu():
+    """istek ve cevap sifresi: kayit herkese acik oldugundan satici no ve rakamlar acik yazilmaz"""
+    from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey as OZ,X25519PublicKey as AC
+    from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    from cryptography.hazmat.primitives import hashes
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    import zlib
+    oz=OZ.from_private_bytes(hashlib.sha256(b'dsco-istek'+os.environ['P8'].encode()).digest()); tur=lambda s: HKDF(algorithm=hashes.SHA256(),length=32,salt=None,info=b'dsco-rapor').derive(s)
+    def coz(h): r=bytes.fromhex(h); return json.loads(zlib.decompress(AESGCM(tur(oz.exchange(AC.from_public_bytes(r[:32])))).decrypt(r[32:44],r[44:],None)))
+    def muhurle(acik,d):
+        e=OZ.generate(); n=os.urandom(12); return (e.public_key().public_bytes_raw()+n+AESGCM(tur(e.exchange(AC.from_public_bytes(bytes.fromhex(acik))))).encrypt(n,zlib.compress(json.dumps(d).encode(),9),None)).hex()
+    return oz.public_key().public_bytes_raw().hex(),coz,muhurle
+def satisanahtar(o): print('  ARAC ACIK ANAHTAR',_kutu()[0])
+def satis(o):
+    """gunluk satis raporlari (yalniz okur); cevap yalniz sifreli basilir"""
+    import gzip,datetime as D
+    _,coz,muhurle=_kutu(); q=coz(I['gizli']); g=D.date.fromisoformat(q['bas']); son=D.date.fromisoformat(q['son']); c={'son':q['son'],'gunler':[]}
+    while g<=son:
+        call('GET','/v1/apps',params={'limit':1})      # taze anahtar basligi
+        r=S.get(API+'/v1/salesReports',params={'filter[frequency]':'DAILY','filter[reportType]':'SALES','filter[reportSubType]':'SUMMARY','filter[vendorNumber]':q['no'],'filter[reportDate]':str(g)},headers={'Accept':'application/a-gzip, application/json'})
+        t={'gun':str(g),'durum':r.status_code}
+        if r.status_code==200:
+            b=r.content; b=gzip.decompress(b) if b[:2]==b'\x1f\x8b' else b; s=[x.split('\t') for x in b.decode('utf-8').splitlines() if x.strip()]; t['satir']=[dict(zip(s[0],x)) for x in s[1:]]
+        else: t['hata']=r.text[:600]
+        c['gunler'].append(t); g+=D.timedelta(1)
+    h=muhurle(I['acik_anahtar'],c); print('  gun',len(c['gunler']),'okunan',sum(t['durum']==200 for t in c['gunler']))
+    for i in range(0,len(h),2000): print('SIFRELI '+h[i:i+2000])
 def derlemebak(o):
     """Derlemelerin suresi, bagli surumu ve gonderimlerin durumu (yalniz okur)."""
     a=app(o['paket'])
@@ -360,4 +387,4 @@ def derlemebak(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem'] not in ('durum','surumler','yorum') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
