@@ -67,6 +67,8 @@ t(){ adb shell input tap $((X*$1/1000)) $((Y*$2/1000)); sleep ${4:-7}; [ -n "$3"
 s(){ adb shell input swipe $((X*$1/1000)) $((Y*$2/1000)) $((X*$3/1000)) $((Y*$4/1000)) ${5:-1400}; }
 geri(){ adb shell input keyevent 4; sleep ${2:-4}; cek $1; }
 case $OYUN in
+ mg)   # Misafir Geliyor: 1. bolum acik: yigindaki noktalara dokun (serbest esyalar toplanir) -> geri (mola) -> ev
+  cek o1; for p in "440 560" "560 560" "350 480" "500 480" "650 480" "400 420" "600 420" "500 560" "440 500" "560 440"; do t $p '' 2.2; done; cek b1; for p in "350 420" "650 560" "350 560" "500 420" "430 460" "570 500" "500 520" "620 460" "380 520" "500 600"; do t $p '' 2.2; done; cek b2; sleep 8; cek b3; geri g0 6; geri g1 6; cek g2;;
  tt)   # Tikir Tikir: dogrudan 1. bolum: iki vida asagidaki iki delige -> plaka duser -> fis -> siradaki -> geri (mola) -> geri...
   cek o1; t 322 525 b1 4; t 322 683 b2 7; t 678 525 b3 4; t 322 525 b4 5; sleep 3; cek b5; sleep 6; cek b6; sleep 6; cek b7; t 580 731 n1 14; cek n2; geri g0 8; t 500 625 g1 12; cek g2; geri g3 1; sleep 6; cek g4; adb shell "input keyevent 4; sleep 1; input keyevent 4"; sleep 5; cek g5; adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | tee -a cik/sonuc.txt;;
  cay)  # dogrudan Bolum 1: 1->3, 2->1, 3->2 -> kazandin -> sonraki bolum -> geri (ev) -> geri (sorar) -> geri (cikar)
