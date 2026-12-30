@@ -1,0 +1,193 @@
+{
+ "sayfalar": [
+  {
+   "ad": "Eslestirme",
+   "diller": {
+    "tr": {
+     "tan": "Aynı üç eşyayı bul, rafa gönder, tezgâhı boşalt. Süre yok, can yok, acele yok. İnternetsiz de oynanır.",
+     "telefon": [
+      "tel_tr_1.jpg",
+      "tel_tr_2.jpg",
+      "tel_tr_3.jpg",
+      "tel_tr_e3.jpg",
+      "tel_tr_e4.jpg",
+      "tel_tr_e5.jpg",
+      "tel_tr_e6.jpg",
+      "tel_tr_e7.jpg"
+     ],
+     "tablet": [
+      "tab_tr_1.jpg",
+      "tab_tr_2.jpg",
+      "tab_tr_3.jpg",
+      "tab_tr_e3.jpg",
+      "tab_tr_e4.jpg",
+      "tab_tr_e5.jpg",
+      "tab_tr_e6.jpg",
+      "tab_tr_e7.jpg"
+     ],
+     "kelime": [
+      "mahjong",
+      "zeka",
+      "taş",
+      "rahatlatıcı",
+      "türk",
+      "çay",
+      "lokum",
+      "mantık",
+      "match",
+      "tile",
+      "triple",
+      "raf",
+      "beyin",
+      "dükkan"
+     ]
+    },
+    "en-US": {
+     "tan": "Find three alike, send them to the shelf and clear the counter. No timer, no lives, no rush. Works offline too.",
+     "telefon": [
+      "tel_en_1.jpg",
+      "tel_en_2.jpg",
+      "tel_en_3.jpg",
+      "tel_en_e3.jpg",
+      "tel_en_e4.jpg",
+      "tel_en_e5.jpg",
+      "tel_en_e6.jpg",
+      "tel_en_e7.jpg"
+     ],
+     "tablet": [
+      "tab_en_1.jpg",
+      "tab_en_2.jpg",
+      "tab_en_3.jpg",
+      "tab_en_e3.jpg",
+      "tab_en_e4.jpg",
+      "tab_en_e5.jpg",
+      "tab_en_e6.jpg",
+      "tab_en_e7.jpg"
+     ],
+     "kelime": []
+    },
+    "en-GB": {
+     "tan": "Find three alike, send them to the shelf and clear the counter. No timer, no lives, no rush. Works offline too.",
+     "telefon": [
+      "tel_en_1.jpg",
+      "tel_en_2.jpg",
+      "tel_en_3.jpg",
+      "tel_en_e3.jpg",
+      "tel_en_e4.jpg",
+      "tel_en_e5.jpg",
+      "tel_en_e6.jpg",
+      "tel_en_e7.jpg"
+     ],
+     "tablet": [
+      "tab_en_1.jpg",
+      "tab_en_2.jpg",
+      "tab_en_3.jpg",
+      "tab_en_e3.jpg",
+      "tab_en_e4.jpg",
+      "tab_en_e5.jpg",
+      "tab_en_e6.jpg",
+      "tab_en_e7.jpg"
+     ],
+     "kelime": [
+      "mahjong",
+      "goods",
+      "sort",
+      "brain",
+      "zen",
+      "casual",
+      "teaser",
+      "turkish",
+      "shelf",
+      "shop",
+      "object",
+      "connect",
+      "pair",
+      "calm",
+      "logic"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Internetsiz",
+   "diller": {
+    "tr": {
+     "tan": "İnternetin yokken de oyna: yüzlerce bölüm, süre yok, can yok. Aynı üç eşyayı bul, rafa gönder.",
+     "telefon": [
+      "tel_tr_3.jpg",
+      "tel_tr_1.jpg",
+      "tel_tr_2.jpg",
+      "tel_tr_e3.jpg",
+      "tel_tr_e4.jpg",
+      "tel_tr_e5.jpg",
+      "tel_tr_e6.jpg",
+      "tel_tr_e7.jpg"
+     ],
+     "tablet": [
+      "tab_tr_3.jpg",
+      "tab_tr_1.jpg",
+      "tab_tr_2.jpg",
+      "tab_tr_e3.jpg",
+      "tab_tr_e4.jpg",
+      "tab_tr_e5.jpg",
+      "tab_tr_e6.jpg",
+      "tab_tr_e7.jpg"
+     ],
+     "kelime": [
+      "internetsiz"
+     ]
+    },
+    "en-US": {
+     "tan": "No internet? Keep playing: hundreds of levels, no timer, no lives. Find three alike and send them to the shelf.",
+     "telefon": [
+      "tel_en_3.jpg",
+      "tel_en_1.jpg",
+      "tel_en_2.jpg",
+      "tel_en_e3.jpg",
+      "tel_en_e4.jpg",
+      "tel_en_e5.jpg",
+      "tel_en_e6.jpg",
+      "tel_en_e7.jpg"
+     ],
+     "tablet": [
+      "tab_en_3.jpg",
+      "tab_en_1.jpg",
+      "tab_en_2.jpg",
+      "tab_en_e3.jpg",
+      "tab_en_e4.jpg",
+      "tab_en_e5.jpg",
+      "tab_en_e6.jpg",
+      "tab_en_e7.jpg"
+     ],
+     "kelime": []
+    },
+    "en-GB": {
+     "tan": "No internet? Keep playing: hundreds of levels, no timer, no lives. Find three alike and send them to the shelf.",
+     "telefon": [
+      "tel_en_3.jpg",
+      "tel_en_1.jpg",
+      "tel_en_2.jpg",
+      "tel_en_e3.jpg",
+      "tel_en_e4.jpg",
+      "tel_en_e5.jpg",
+      "tel_en_e6.jpg",
+      "tel_en_e7.jpg"
+     ],
+     "tablet": [
+      "tab_en_3.jpg",
+      "tab_en_1.jpg",
+      "tab_en_2.jpg",
+      "tab_en_e3.jpg",
+      "tab_en_e4.jpg",
+      "tab_en_e5.jpg",
+      "tab_en_e6.jpg",
+      "tab_en_e7.jpg"
+     ],
+     "kelime": [
+      "offline"
+     ]
+    }
+   }
+  }
+ ]
+}
