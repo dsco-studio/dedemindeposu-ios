@@ -1,7 +1,14 @@
 {
- "tr-TR": "• Reklam artık habersiz açılmıyor: önce kısa bir ara ekranı görünüyor",
- "en-US": "• Ads no longer pop up without warning: a short break screen comes first",
- "de-DE": "• Werbung erscheint nicht mehr ohne Vorwarnung: Zuerst siehst du eine kurze Pause",
- "es-ES": "• Los anuncios ya no aparecen sin avisar: primero ves una breve pausa",
- "es-419": "• Los anuncios ya no aparecen sin avisar: primero ves una breve pausa"
+ "tr-TR": "• Günün hediyesi artık kendiliğinden açılıyor; istersen yarınkini de haber veriyoruz\n• Satın aldığın ilk para paketi iki katı geliyor\n• Ayarlar'dan oyunu puanlayabilir, arkadaşına önerebilirsin",
+ "en-US": "• Your daily gift now opens by itself, and we can remind you about tomorrow's\n• The first coin pack you buy is doubled\n• Rate the game or tell a friend right from Settings",
+ "de-DE": "• Das Tagesgeschenk öffnet sich jetzt von selbst, auf Wunsch erinnern wir dich an das nächste\n• Dein erstes Münzpaket wird verdoppelt\n• In den Einstellungen kannst du das Spiel bewerten und weiterempfehlen",
+ "es-ES": "• El regalo diario se abre solo y, si quieres, te avisamos del de mañana\n• El primer paquete de monedas que compres vale el doble\n• Valora el juego o recomiéndalo desde Ajustes",
+ "es-419": "• El regalo diario se abre solo y, si quieres, te avisamos del de mañana\n• El primer paquete de monedas que compres vale el doble\n• Valora el juego o recomiéndalo desde Ajustes",
+ "ru-RU": "• Подарок дня теперь открывается сам, а о завтрашнем можем напомнить\n• Первый купленный набор монет удваивается\n• Оценить игру или рассказать другу можно в настройках",
+ "ko-KR": "• 오늘의 선물이 자동으로 열리고, 원하면 내일 선물도 알려 드려요\n• 처음 구매하는 코인 팩은 두 배로 드려요\n• 설정에서 게임을 평가하거나 친구에게 추천할 수 있어요",
+ "ja-JP": "・今日のギフトが自動で開き、ご希望なら明日の分もお知らせします\n・はじめて買うコインパックは2倍\n・設定からゲームの評価や友だちへの紹介ができます",
+ "vi": "• Quà mỗi ngày tự mở, và có thể nhắc bạn về quà ngày mai\n• Gói xu đầu tiên bạn mua được nhân đôi\n• Đánh giá trò chơi hoặc giới thiệu cho bạn bè ngay trong Cài đặt",
+ "zh-CN": "• 每日礼物会自动打开，还可以提醒你明天的礼物\n• 首次购买的金币礼包数量翻倍\n• 在设置中可以给游戏评分或推荐给朋友",
+ "zh-TW": "• 每日禮物會自動打開，還可以提醒你明天的禮物\n• 首次購買的金幣禮包數量加倍\n• 在設定中可以為遊戲評分或推薦給朋友",
+ "ar": "• هدية اليوم تُفتح تلقائياً، ويمكننا تذكيرك بهدية الغد\n• أول حزمة عملات تشتريها تتضاعف\n• يمكنك تقييم اللعبة أو ترشيحها لصديق من الإعدادات"
 }

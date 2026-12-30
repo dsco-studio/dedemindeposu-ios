@@ -100,8 +100,8 @@
   ],
   "enaz_derleme": 8,
   "sonraki": {
-   "surum": "2.0.4",
-   "enaz_derleme": 28,
+   "surum": "2.0.5",
+   "enaz_derleme": 29,
    "gorsel": [
     "dedemindeposu-ios",
     "magaza204-uu-ios"
@@ -220,8 +220,8 @@
   ],
   "enaz_derleme": 6,
   "sonraki": {
-   "surum": "2.0.3",
-   "enaz_derleme": 27,
+   "surum": "2.0.4",
+   "enaz_derleme": 28,
    "gorsel": [
     "ucteuc",
     "magaza200-vz"
@@ -245,8 +245,8 @@
  },
  "cayocagi": {
   "paket": "com.dsco.cayocagi",
-  "surum": "3.0.3",
-  "enaz_derleme": 46,
+  "surum": "3.0.4",
+  "enaz_derleme": 47,
   "gorsel": [
    "cayocagi",
    "magaza300"
@@ -498,8 +498,8 @@
   "enaz_derleme": 1,
   "paketAd": "PatiVapuru",
   "sonraki": {
-   "surum": "1.1.3",
-   "enaz_derleme": 28,
+   "surum": "1.1.4",
+   "enaz_derleme": 29,
    "gorsel": [
     "ucteuc",
     "magaza-pati11"
@@ -526,8 +526,8 @@
  },
  "pirilhali": {
   "paket": "com.dsco.dedemindeposu",
-  "surum": "3.0.3",
-  "enaz_derleme": 42,
+  "surum": "3.0.4",
+  "enaz_derleme": 43,
   "gorsel": [
    "dedemindeposu",
    "magaza300"
@@ -554,8 +554,8 @@
  "lokum": {
   "paket": "com.dsco.lokumustasi",
   "sonraki": {
-   "surum": "2.0.3",
-   "enaz_derleme": 35,
+   "surum": "2.0.4",
+   "enaz_derleme": 37,
    "gorsel": [
     "lokumustasi",
     "magaza200-lk"
@@ -827,7 +827,33 @@
     ]
    }
   ],
-  "enaz_derleme": 2
+  "enaz_derleme": 2,
+  "sonraki": {
+   "surum": "1.0.2",
+   "enaz_derleme": 5,
+   "gorsel": [
+    "ucteuc",
+    "misafir-magaza"
+   ],
+   "kisa": {
+    "tr": "tr",
+    "en-US": "en",
+    "de-DE": "de",
+    "es-ES": "es",
+    "fr-FR": "fr",
+    "pt-BR": "pt",
+    "it": "it",
+    "en-GB": "en",
+    "es-MX": "es"
+   },
+   "adres": {
+    "gizlilik": "https://dsco-studio.github.io/misafir/privacy.html",
+    "gizlilik_tr": "https://dsco-studio.github.io/misafir/gizlilik.html",
+    "destek": "https://dsco-studio.github.io/misafir/support.html",
+    "destek_tr": "https://dsco-studio.github.io/misafir/destek.html",
+    "site": "https://dsco-studio.github.io/misafir/"
+   }
+  }
  },
  "tikir": {
   "paket": "com.dsco.tikirtikir",
@@ -904,6 +930,55 @@
     "bolum": "Español",
     "kisa": "es",
     "video": "es",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   },
+   "ru": {
+    "bolum": "ru",
+    "kisa": "ru",
+    "video": "ru",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   },
+   "ko": {
+    "bolum": "ko",
+    "kisa": "ko",
+    "video": "ko",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   },
+   "ja": {
+    "bolum": "ja",
+    "kisa": "ja",
+    "video": "ja",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   },
+   "vi": {
+    "bolum": "vi",
+    "kisa": "vi",
+    "video": "vi",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   },
+   "zh-Hans": {
+    "bolum": "zh-Hans",
+    "kisa": "zh-Hans",
+    "video": "zh-Hans",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   },
+   "zh-Hant": {
+    "bolum": "zh-Hant",
+    "kisa": "zh-Hant",
+    "video": "zh-Hant",
+    "gizlilik": "privacy.html",
+    "destek": "support.html"
+   },
+   "ar-SA": {
+    "bolum": "ar-SA",
+    "kisa": "ar",
+    "video": "ar",
     "gizlilik": "privacy.html",
     "destek": "support.html"
    }
