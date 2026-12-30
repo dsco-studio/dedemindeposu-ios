@@ -100,11 +100,11 @@
   ],
   "enaz_derleme": 8,
   "sonraki": {
-   "surum": "2.0.3",
-   "enaz_derleme": 25,
+   "surum": "2.0.4",
+   "enaz_derleme": 27,
    "gorsel": [
-    "ucteuc",
-    "magaza200-uu"
+    "dedemindeposu-ios",
+    "magaza204-uu-ios"
    ],
    "kisa": {
     "tr": "tr",
