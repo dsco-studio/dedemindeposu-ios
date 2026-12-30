@@ -8,7 +8,7 @@ jobs:
   dene:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    strategy: { fail-fast: false, matrix: { include: [ {is: hali-gl, dal: v3-android}, {is: cay-gl, dal: v3-android}, {is: uu-gl, dal: uu3-android}, {is: vz-gl, dal: vz3-android}, {is: pt-gl, dal: pati-android}, {is: mg-gl, dal: misafir-android}, {is: tt-gl, dal: tikir-android} ] } }
+    strategy: { fail-fast: false, matrix: { include: [ {is: lk-gl, dal: lu3-android} ] } }
     steps:
       - uses: actions/checkout@v4
       - name: Paketi hazirla
