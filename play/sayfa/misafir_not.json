@@ -1,9 +1,9 @@
 {
- "tr-TR": "• Reklam artık habersiz açılmıyor: önce kısa bir ara ekranı görünüyor",
- "en-US": "• Ads no longer pop up without warning: a short break screen comes first",
- "de-DE": "• Werbung erscheint nicht mehr ohne Vorwarnung: Zuerst siehst du eine kurze Pause",
- "es-ES": "• Los anuncios ya no aparecen sin avisar: primero ves una breve pausa",
- "fr-FR": "• Les pubs n'arrivent plus sans prévenir : un court écran de pause s'affiche d'abord",
- "it-IT": "• Gli annunci non compaiono più senza preavviso: prima vedi una breve pausa",
- "pt-BR": "• Os anúncios não aparecem mais sem aviso: primeiro vem uma breve pausa"
+ "tr-TR": "• Bazı eski telefonlarda eşyaların görünmemesi düzeltildi",
+ "en-US": "• Fixed items not showing up on some older phones",
+ "de-DE": "• Fehlende Gegenstände auf einigen älteren Handys behoben",
+ "es-ES": "• Corregido: en algunos teléfonos antiguos no se veían los objetos",
+ "fr-FR": "• Correction des objets invisibles sur certains téléphones plus anciens",
+ "it-IT": "• Corretto: su alcuni telefoni meno recenti gli oggetti non si vedevano",
+ "pt-BR": "• Corrigido: em alguns celulares antigos os objetos não apareciam"
 }

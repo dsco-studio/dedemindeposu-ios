@@ -1,10 +1,10 @@
 {
- "tr-TR": "• Reklam artık habersiz açılmıyor: önce kısa bir ara ekranı görünüyor\n• İlk dersin yazısı açılan pencerelerin önünde kalmıyor",
- "en-US": "• Ads no longer pop up without warning: a short break screen comes first\n• The first lesson's text no longer stays in front of open windows",
- "de-DE": "• Werbung erscheint nicht mehr ohne Vorwarnung: Zuerst siehst du eine kurze Pause\n• Der Text der ersten Lektion bleibt nicht mehr vor geöffneten Fenstern stehen",
- "es-ES": "• Los anuncios ya no aparecen sin avisar: primero ves una breve pausa\n• El texto de la primera lección ya no queda delante de las ventanas abiertas",
- "es-419": "• Los anuncios ya no aparecen sin avisar: primero ves una breve pausa\n• El texto de la primera lección ya no queda delante de las ventanas abiertas",
- "fr-FR": "• Les pubs n'arrivent plus sans prévenir : un court écran de pause s'affiche d'abord\n• Le texte de la première leçon ne reste plus devant les fenêtres ouvertes",
- "it-IT": "• Gli annunci non compaiono più senza preavviso: prima vedi una breve pausa\n• Il testo della prima lezione non resta più davanti alle finestre aperte",
- "pt-BR": "• Os anúncios não aparecem mais sem aviso: primeiro vem uma breve pausa\n• O texto da primeira lição não fica mais na frente das janelas abertas"
+ "tr-TR": "• Bazı eski telefonlarda taşların görünmemesi düzeltildi",
+ "en-US": "• Fixed pieces not showing up on some older phones",
+ "de-DE": "• Fehlende Steine auf einigen älteren Handys behoben",
+ "es-ES": "• Corregido: en algunos teléfonos antiguos no se veían las piezas",
+ "es-419": "• Se corrigió que las piezas no se vieran en algunos teléfonos antiguos",
+ "fr-FR": "• Correction des pièces invisibles sur certains téléphones plus anciens",
+ "it-IT": "• Corretto: su alcuni telefoni meno recenti i pezzi non si vedevano",
+ "pt-BR": "• Corrigido: em alguns celulares antigos as peças não apareciam"
 }
