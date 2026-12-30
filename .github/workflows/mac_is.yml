@@ -36,7 +36,14 @@ jobs:
         run: |
           cd "$HOME/proj"
           # EDM ikinci kaynak olarak dev GitHub Specs deposunu ekliyor (klonu 10+ dk): yalniz CDN kullan
-          if [ -f Podfile ]; then sed -i '' '/github.com\/CocoaPods\/Specs/d' Podfile; cat Podfile; pod install; else echo "Podfile yok"; fi
+          if [ -f Podfile ]; then
+            sed -i '' '/github.com\/CocoaPods\/Specs/d' Podfile; cat Podfile
+            # Mac'in agi bazen github.com'a ulasamiyor ya da takiliyor (31 Ara 2026): bes deneme, her biri en cok 8 dk
+            for n in 1 2 3 4 5; do
+              if perl -e 'alarm shift; exec @ARGV' 480 pod install; then echo "pod hazir, deneme $n"; break; fi
+              echo "pod denemesi $n olmadi"; if [ $n = 5 ]; then exit 1; fi; sleep $((n * 20))
+            done
+          else echo "Podfile yok"; fi
           # Xcode 27.2: 15.0'dan dusuk hedefli kutuphaneleri hata sayiyor -> hepsini 15.0'a cek
           if [ -f Pods/Pods.xcodeproj/project.pbxproj ]; then
             sed -i '' -E 's/IPHONEOS_DEPLOYMENT_TARGET = ([0-9]|1[0-4])(\.[0-9]+)*;/IPHONEOS_DEPLOYMENT_TARGET = 15.0;/' Pods/Pods.xcodeproj/project.pbxproj
