@@ -4,7 +4,7 @@ play_istek.json ile calisir: {"islem": "durum|yukle|fiyat|...", ...}"""
 import json, os, sys, urllib.request, urllib.parse, urllib.error, time
 HAVUZ = "projects/463026299413/locations/global/workloadIdentityPools/github/providers/depo"
 ROBOT = "play-yayin@dsco-yayin-robotu.iam.gserviceaccount.com"
-PAKET = {"cay": "com.dsco.cayocagi", "hali": "com.dsco.dedemindeposu", "lokum": "com.dsco.lokumustasi", "ucteuc": "com.dsco.ucteuc", "vizir": "com.dsco.vizir", "pati": "com.dsco.pativapuru", "misafir": "com.dsco.misafir"}
+PAKET = {"cay": "com.dsco.cayocagi", "hali": "com.dsco.dedemindeposu", "lokum": "com.dsco.lokumustasi", "ucteuc": "com.dsco.ucteuc", "vizir": "com.dsco.vizir", "pati": "com.dsco.pativapuru", "misafir": "com.dsco.misafir", "tikir": "com.dsco.tikirtikir"}
 API = "https://androidpublisher.googleapis.com/androidpublisher/v3/applications/"
 
 def http(url, data=None, bas=None, yontem=None, ham=False, sure=600):
@@ -49,7 +49,7 @@ def durum(P, oyunlar):
 def firebase(oyunlar):
     """Dort oyunun Firebase ayar dosyalarini okur (yalniz goruntuleme yetkisi); dosyalar uygulamanin icinde acik gider, gizli degildir."""
     t = belirtec(["https://www.googleapis.com/auth/firebase.readonly", "https://www.googleapis.com/auth/cloud-platform.read-only"]); b = {"Authorization": "Bearer " + t}
-    F = "https://firebase.googleapis.com/v1beta1/"; pr = {"lokum": "dsco-lokum-ustasi", "ucteuc": "dsco-ucte-uc", "vizir": "dsco-vizir", "pati": "dsco-yayin-robotu", "misafir": "dsco-yayin-robotu"}
+    F = "https://firebase.googleapis.com/v1beta1/"; pr = {"lokum": "dsco-lokum-ustasi", "ucteuc": "dsco-ucte-uc", "vizir": "dsco-vizir", "pati": "dsco-yayin-robotu", "misafir": "dsco-yayin-robotu", "tikir": "dsco-yayin-robotu"}
     for o in oyunlar:
         for tur in ("iosApps", "androidApps"):
             for a in http(F + f"projects/{pr[o]}/{tur}", bas=b).get("apps", []):
@@ -84,7 +84,7 @@ def uretim_dene(P, I):
         try: http(API + p + f"/edits/{e}", bas=P.b, yontem="DELETE", ham=True); print("  duzenleme silindi")
         except SystemExit as x: print(x)
 
-KAYNAK = {"cay": ("cayocagi", "v3-android"), "hali": ("dedemindeposu", "v3-android"), "ucteuc": ("dedemindeposu", "imzali-ucteuc"), "vizir": ("dedemindeposu", "imzali-vizir"), "pati": ("dedemindeposu", "imzali-pati"), "misafir": ("dedemindeposu", "imzali-misafir"), "lokum": ("lokumustasi", "lu3-android-imzali")}
+KAYNAK = {"cay": ("cayocagi", "v3-android"), "hali": ("dedemindeposu", "v3-android"), "ucteuc": ("dedemindeposu", "imzali-ucteuc"), "vizir": ("dedemindeposu", "imzali-vizir"), "pati": ("dedemindeposu", "imzali-pati"), "misafir": ("dedemindeposu", "imzali-misafir"), "tikir": ("dedemindeposu", "imzali-tikir"), "lokum": ("lokumustasi", "lu3-android-imzali")}
 YUK = "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/"
 
 def klon(depo, dal, yol):
@@ -236,6 +236,32 @@ def yorum(P, oyunlar):
                 if u: print("  ", u.get("starRating"), u.get("reviewerLanguage"), u.get("appVersionName"), u.get("androidOsVersion"), "|", (u.get("text") or "").strip().replace("\n", " ")[:400])
                 if d: print("     yanitimiz:", (d.get("text") or "")[:200])
 
+def urun_kopya(P, I):
+    """Yeni oyunun uygulama ici urunlerini, fiyatlari AYNI olan kardes oyundan kopyalayarak acar ve etkinlestirir. Var olan urune dokunmaz.
+    {"kaynak":"misafir","oyun":"tikir","dosya":"play/sayfa/tikir_urun.json"} dosya: {urun kimligi:{dil:[ad,aciklama]}}. "oku":true -> kaynagin ham kaydini yazar, hicbir sey degistirmez."""
+    k = PAKET[I["kaynak"]]; L = P.al(k, "/oneTimeProducts?pageSize=100").get("oneTimeProducts", [])
+    if I.get("oku"):
+        for x in L[:1]:
+            for s_ in x.get("purchaseOptions", []): s_["regionalPricingAndAvailabilityConfigs"] = s_.get("regionalPricingAndAvailabilityConfigs", [])[:2]
+            print(json.dumps(x, ensure_ascii=False, indent=1))
+        return
+    p = PAKET[I["oyun"]]; D = json.load(open(I["dosya"], encoding="utf-8")); var = {x["productId"] for x in P.al(p, "/oneTimeProducts?pageSize=100").get("oneTimeProducts", [])}
+    for x in L:
+        u = p + x["productId"][len(k):]
+        if u not in D: print("  metni yok, atlandi", u); continue
+        if u in var: print("  zaten var", u); continue
+        y = {"packageName": p, "productId": u, "listings": [{"languageCode": d, "title": t[0], "description": t[1]} for d, t in D[u].items()]}
+        for l in y["listings"]:
+            if len(l["title"]) > 55 or len(l["description"]) > 200: raise SystemExit("UZUN " + u + " " + l["languageCode"])
+        maske = ["listings", "purchaseOptions"]
+        if "taxAndComplianceSettings" in x: y["taxAndComplianceSettings"] = x["taxAndComplianceSettings"]; maske.append("taxAndComplianceSettings")
+        y["purchaseOptions"] = [{a: o[a] for a in o if a != "state"} for o in x["purchaseOptions"]]
+        r = P.gonder(p, f"/onetimeproducts/{u}?allowMissing=true&updateMask={','.join(maske)}&regionsVersion.version={urllib.parse.quote(x['regionsVersion']['version'])}", y, "PATCH"); print("  acildi", u, [l["languageCode"] for l in r.get("listings", [])])
+        for o in r.get("purchaseOptions", []):
+            if o.get("state") == "ACTIVE": continue
+            P.gonder(p, f"/oneTimeProducts/{u}/purchaseOptions:batchUpdateStates", {"requests": [{"activatePurchaseOptionRequest": {"packageName": p, "productId": u, "purchaseOptionId": o["purchaseOptionId"]}}]}); print("   etkinlestirildi", o["purchaseOptionId"])
+    urunler(P, [I["oyun"]])
+
 if __name__ == "__main__":
     I = json.load(open("play_istek.json")); oy = I.get("oyunlar") or list(PAKET)
     if I["islem"] == "firebase": firebase(oy); sys.exit()
@@ -254,4 +280,5 @@ if __name__ == "__main__":
     if I["islem"] == "anadil": anadil(P, dict(I, oyunlar=oy))
     if I["islem"] == "ikisi": e = P.duzenle(PAKET[I["oyun"]]); sayfa(P, I, e); yukle(P, I, e); kaydet(P, PAKET[I["oyun"]], e)
     if I["islem"] == "urunler": urunler(P, oy)
+    if I["islem"] == "urun_kopya": urun_kopya(P, I)
     if I["islem"] == "fiyat": fiyat(P, I)
