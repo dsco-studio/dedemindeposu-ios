@@ -67,6 +67,8 @@ t(){ adb shell input tap $((X*$1/1000)) $((Y*$2/1000)); sleep ${4:-7}; [ -n "$3"
 s(){ adb shell input swipe $((X*$1/1000)) $((Y*$2/1000)) $((X*$3/1000)) $((Y*$4/1000)) ${5:-1400}; }
 geri(){ adb shell input keyevent 4; sleep ${2:-4}; cek $1; }
 case $OYUN in
+ tt)   # Tikir Tikir: dogrudan 1. bolum: iki vida asagidaki iki delige -> plaka duser -> fis -> siradaki -> geri (mola) -> geri...
+  cek o1; t 324 526 b1 4; t 324 684 b2 7; t 676 526 b3 4; t 676 684 b4 9; sleep 8; cek b5; sleep 6; cek b6; t 580 731 n1 14; cek n2; geri g0 8; geri g1 8; t 500 760 g2 14; cek g3; geri g4 4;;
  cay)  # dogrudan Bolum 1: 1->3, 2->1, 3->2 -> kazandin -> sonraki bolum -> geri (ev) -> geri (sorar) -> geri (cikar)
   cek o1; t 228 560 b1 4; t 760 560 b2 10; t 492 560 b3 4; t 228 560 b4 10; t 760 560 b5 4; t 492 560 b6 12; sleep 8; cek b7; t 500 741 n1 14; cek n2; geri g0 14; geri g1 10; geri g2 3; sleep 5; adb shell 'input keyevent 4; sleep 1; input keyevent 4'; sleep 5; cek g5; adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | tee -a cik/sonuc.txt;;
  hali)
