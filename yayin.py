@@ -420,6 +420,9 @@ def ozel(o):
         for l,d in s['diller'].items():
             if l not in ll: ll[l]=yeni('appCustomProductPageLocalizations',{'locale':l,'promotionalText':d['tan']},{'appCustomProductPageVersion':ref('appCustomProductPageVersions',v['id'])})['data']['id']
             else: yaz('appCustomProductPageLocalizations',ll[l],{'promotionalText':d['tan']})
+            if d.get('kelime'):      # aramada bu kelimelerde ozel sayfa gorunur (reklamsiz)
+                vk={q['id'] for q in (call('GET',f'/v1/appCustomProductPageLocalizations/{ll[l]}/searchKeywords',params={'limit':50},sert=False) or {}).get('data',[])}; ek=[k for k in d['kelime'] if k not in vk]
+                if ek: q=call('POST',f'/v1/appCustomProductPageLocalizations/{ll[l]}/relationships/searchKeywords',{'data':[{'type':'appKeywords','id':k} for k in ek]},sert=False); print('  arama kelimeleri',l,len(ek),'eklendi' if q is not None else 'EKLENEMEDI')
             S_={q['attributes']['screenshotDisplayType']:q['id'] for q in call('GET',f'/v1/appCustomProductPageLocalizations/{ll[l]}/appScreenshotSets')['data']}
             for tip,F in (('APP_IPHONE_67',d['telefon']),('APP_IPAD_PRO_3GEN_129',d['tablet'])):
                 F=['ozel_gorsel/'+f for f in F]; st=S_.get(tip) or yeni('appScreenshotSets',{'screenshotDisplayType':tip},{'appCustomProductPageLocalization':ref('appCustomProductPageLocalizations',ll[l])})['data']['id']; var=call('GET',f'/v1/appScreenshotSets/{st}/appScreenshots')['data']
