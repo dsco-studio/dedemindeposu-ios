@@ -195,9 +195,10 @@ def guncelle(o):
         else: vl[l]=yeni('appStoreVersionLocalizations',dict(w,locale=l),{'appStoreVersion':ref('appStoreVersions',v['id'])})['data']['id']
     print('  metinler yazildi',len(D)); gv=subprocess.run(['git','clone','-q','--depth','1','-b',o['gorsel'][1],f"https://github.com/dsco-studio/{o['gorsel'][0]}.git",'gorsel'],env=dict(os.environ,GIT_TERMINAL_PROMPT='0')).returncode==0
     if not gv:      # depo gizliyse (28 Ara 2026'dan beri is yokken gizli): Apple yeni surume onceki surumun gorsellerini kendisi kopyalar; eksik dil varsa dur
-        n={l:sum(len(call('GET',f"/v1/appScreenshotSets/{x['id']}/appScreenshots")['data']) for x in call('GET',f'/v1/appStoreVersionLocalizations/{vl[l]}/appScreenshotSets')['data']) for l in D}; print('  gorsel dali okunamadi (depo gizli), onceki gorseller kaliyor:',n)
+        n={l:sum(len(call('GET',f"/v1/appScreenshotSets/{x['id']}/appScreenshots")['data']) for x in call('GET',f'/v1/appStoreVersionLocalizations/{vl[l]}/appScreenshotSets')['data']) for l in D if l in K}; print('  gorsel dali okunamadi (depo gizli), onceki gorseller kaliyor:',n)
         if not all(n.values()): print('  DUR: gorselsiz dil var'); sys.exit(1)
     for l in (D if gv else []):
+        if l not in K: print('  gorselsiz dil (ana dilin gorselleri gorunur)',l); continue      # 31 Ara 2026: yalniz metni cevrilen diller
         k=K[l]; S_={x['attributes']['screenshotDisplayType']:x['id'] for x in call('GET',f'/v1/appStoreVersionLocalizations/{vl[l]}/appScreenshotSets')['data']}; P_={x['attributes']['previewType']:x['id'] for x in call('GET',f'/v1/appStoreVersionLocalizations/{vl[l]}/appPreviewSets')['data']}
         for kume,oge,alan,tip,dosyalar,m in (('appScreenshotSets','appScreenshots','screenshotDisplayType','APP_IPHONE_67',sorted(glob.glob(f'gorsel/ios69_{k}_*.jpg')),S_),('appScreenshotSets','appScreenshots','screenshotDisplayType','APP_IPAD_PRO_3GEN_129',sorted(glob.glob(f'gorsel/ipad_{k}_*.jpg')),S_),('appPreviewSets','appPreviews','previewType','IPHONE_67',glob.glob(f'gorsel/onizleme_{k}.mp4') or glob.glob('gorsel/onizleme_en.mp4'),P_)):
             if not dosyalar: continue
