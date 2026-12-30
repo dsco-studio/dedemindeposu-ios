@@ -79,7 +79,7 @@ for k,v in {'lu1_level':149,'lu1_map':149,'lu1_tips':-1}.items():
 open('p.xml','w',encoding='utf-8').write(s)
 P
   U=$(adb shell stat -c %u:%g $F | tr -d '\r'); adb push p.xml $F; adb shell chown $U $F; adb shell chmod 660 $F; adb shell restorecon $F
-  adb shell am start -n "$AK" $EK; for i in $(seq -w 1 18); do sleep 8; cek r$i; done; cek e1; t 500 754 e2 8; t 500 944 e3 6; t 500 722 e4 12; cek e5
+  adb shell am start -n "$AK" $EK; for i in $(seq -w 1 24); do sleep 8; cek r$i; done; cek e0; t 944 160 e1 6; t 500 754 e2 8; t 500 944 e3 6; t 500 722 e4 14; cek e5      # e1: gunluk hediye penceresi kapanir
   adb shell input keyevent 4; sleep 4; cek e6; adb shell input keyevent 4; sleep 4; cek e7      # mola acilir, kapanir
   n=0; for r in 0 1 2 3 4 5 6 7 8; do for c in 0 2 4 6; do s $(( (60+53*c)*1000/540 )) $(( (405+53*r)*1000/1200 )) $(( (113+53*c)*1000/540 )) $(( (405+53*r)*1000/1200 )) 220; sleep 1.7; n=$((n+1)); [ $((n%4)) = 0 ] && cek k$(printf %02d $n); done; done; sleep 5; cek son;;
  mg)   # Misafir Geliyor: 1. bolum acik: yigindaki noktalara dokun (serbest esyalar toplanir) -> geri (mola) -> ev
