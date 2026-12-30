@@ -86,6 +86,8 @@ def ga(I):
         if q.get("suz"): g["dimensionFilter"] = q["suz"]
         if q.get("ek"): g.update(q["ek"])
         if q.get("ek", {}).get("cohortSpec"): g.pop("dateRanges")
+        if q.get("meta"):
+            r = dene(f"https://analyticsdata.googleapis.com/v1beta/properties/{q['mulk']}/metadata", bas=b); C[q["ad"]] = {"hata": r["HATA"]} if "HATA" in r else {"satir": [[x["apiName"], x.get("uiName", ""), str(x.get("customDefinition", False))] for x in r.get("dimensions", [])]}; print("  meta", q["ad"], "HATA" if "HATA" in r else "tamam"); continue
         r = dene(f"https://analyticsdata.googleapis.com/v1beta/properties/{q['mulk']}:runReport", g, b)
         C[q["ad"]] = {"hata": r["HATA"]} if "HATA" in r else {"d": q.get("d", []), "m": q.get("m", []), "satir": [[x["value"] for x in w.get("dimensionValues", [])] + [x["value"] for x in w.get("metricValues", [])] for w in r.get("rows", [])], "kota": r.get("rowCount")}
         print("  sorgu", q["ad"], "HATA " + r["HATA"][:160].replace("\n", " ") if "HATA" in r else "tamam")
