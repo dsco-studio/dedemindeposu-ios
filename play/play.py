@@ -73,6 +73,26 @@ def olcum(I):
     t = belirtec(["https://www.googleapis.com/auth/devstorage.read_only"]); b = {"Authorization": "Bearer " + t}
     for k in ("pubsite_prod_5274085646006560264", "pubsite_prod_rev_5274085646006560264"): print("KOVA", k, json.dumps(dene(f"https://storage.googleapis.com/storage/v1/b/{k}/o?prefix=stats/installs/&maxResults=50", bas=b), ensure_ascii=False)[:900])
 
+def ga(I):
+    """GA4 raporlari (yalniz okur). Kayit herkese acik: rakamlar yalniz sifreli basilir (acik_anahtar = benim acik anahtarim). {"sorgu":[{"ad","mulk","d":[..],"m":[..],"bas","son","suz"?,"sinir"?}]}"""
+    import zlib
+    from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey as OZ, X25519PublicKey as AC
+    from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    from cryptography.hazmat.primitives import hashes
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    t = belirtec(["https://www.googleapis.com/auth/analytics.readonly"]); b = {"Authorization": "Bearer " + t}; C = {}
+    for q in I["sorgu"]:
+        g = {"dateRanges": [{"startDate": q.get("bas", "30daysAgo"), "endDate": q.get("son", "today")}], "dimensions": [{"name": x} for x in q.get("d", [])], "metrics": [{"name": x} for x in q.get("m", [])], "limit": q.get("sinir", 5000)}
+        if q.get("suz"): g["dimensionFilter"] = q["suz"]
+        if q.get("ek"): g.update(q["ek"])
+        if q.get("ek", {}).get("cohortSpec"): g.pop("dateRanges")
+        r = dene(f"https://analyticsdata.googleapis.com/v1beta/properties/{q['mulk']}:runReport", g, b)
+        C[q["ad"]] = {"hata": r["HATA"]} if "HATA" in r else {"d": q.get("d", []), "m": q.get("m", []), "satir": [[x["value"] for x in w.get("dimensionValues", [])] + [x["value"] for x in w.get("metricValues", [])] for w in r.get("rows", [])], "kota": r.get("rowCount")}
+        print("  sorgu", q["ad"], "HATA " + r["HATA"][:160].replace("\n", " ") if "HATA" in r else "tamam")
+    e = OZ.generate(); n = os.urandom(12); k = HKDF(algorithm=hashes.SHA256(), length=32, salt=None, info=b"dsco-rapor").derive(e.exchange(AC.from_public_bytes(bytes.fromhex(I["acik_anahtar"]))))
+    h = (e.public_key().public_bytes_raw() + n + AESGCM(k).encrypt(n, zlib.compress(json.dumps(C).encode(), 9), None)).hex()
+    for i in range(0, len(h), 2000): print("SIFRELI " + h[i:i + 2000])
+
 def uretim_dene(P, I):
     """Uretim izni var mi (hicbir sey yayinlanmaz): duzenleme acilir, uretim kanalina surum yazilir, yalniz DOGRULANIR ve duzenleme silinir."""
     for o in I["oyunlar"]:
@@ -266,6 +286,7 @@ if __name__ == "__main__":
     I = json.load(open("play_istek.json")); oy = I.get("oyunlar") or list(PAKET)
     if I["islem"] == "firebase": firebase(oy); sys.exit()
     if I["islem"] == "olcum": olcum(I); sys.exit()
+    if I["islem"] == "ga": ga(I); sys.exit()
     P = Play()
     if I["islem"] == "durum": durum(P, oy)
     if I["islem"] == "yorum": yorum(P, oy)
