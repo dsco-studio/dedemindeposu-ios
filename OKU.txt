@@ -1,0 +1,1 @@
+Tıkır Tıkır Google Play mağaza görselleri (yayin dalı play/play.py "sayfa" işlemi buradan alır).

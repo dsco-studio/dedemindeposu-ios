@@ -1,0 +1,157 @@
+{
+ "com.dsco.tikirtikir.noads": {
+  "usd": "2,99",
+  "en-US": [
+   "Remove Ads",
+   "No more ads between levels. Optional reward ads stay available if you want them."
+  ],
+  "tr-TR": [
+   "Reklamları kaldır",
+   "Bölüm arasında reklam çıkmaz. İsteğe bağlı ödüllü reklamlar kullanılmaya devam eder."
+  ],
+  "de-DE": [
+   "Werbung entfernen",
+   "Keine Werbung mehr zwischen den Leveln. Freiwillige Belohnungsvideos bleiben verfügbar."
+  ],
+  "es-ES": [
+   "Quitar anuncios",
+   "Sin anuncios entre niveles. Los anuncios con recompensa opcionales siguen disponibles."
+  ],
+  "fr-FR": [
+   "Supprimer les pubs",
+   "Plus de pubs entre les niveaux. Les pubs à récompense facultatives restent disponibles."
+  ],
+  "pt-BR": [
+   "Remover anúncios",
+   "Sem anúncios entre os níveis. Os anúncios opcionais com recompensa continuam disponíveis."
+  ],
+  "it-IT": [
+   "Rimuovi pubblicità",
+   "Niente pubblicità tra i livelli. I video facoltativi con premio restano disponibili."
+  ]
+ },
+ "com.dsco.tikirtikir.master": {
+  "usd": "4,99",
+  "en-US": [
+   "Master Pack",
+   "No ads between levels, plus 3,000 coins and 3 of every tool, given once."
+  ],
+  "tr-TR": [
+   "Usta Paketi",
+   "Bölüm arasında reklam çıkmaz; bir kez 3.000 kuruş ve her aletten 3 tane verilir."
+  ],
+  "de-DE": [
+   "Meisterpaket",
+   "Keine Werbung zwischen den Leveln, dazu einmalig 3.000 Münzen und je 3 Werkzeuge."
+  ],
+  "es-ES": [
+   "Paquete maestro",
+   "Sin anuncios entre niveles y, una sola vez, 3000 monedas y 3 herramientas de cada tipo."
+  ],
+  "fr-FR": [
+   "Pack du maître",
+   "Aucune pub entre les niveaux et, une seule fois, 3 000 pièces et 3 outils de chaque type."
+  ],
+  "pt-BR": [
+   "Pacote do mestre",
+   "Sem anúncios entre as fases e, uma única vez, 3.000 moedas e 3 ferramentas de cada tipo."
+  ],
+  "it-IT": [
+   "Pacchetto maestro",
+   "Niente pubblicità tra i livelli e, una sola volta, 3.000 monete e 3 attrezzi di ogni tipo."
+  ]
+ },
+ "com.dsco.tikirtikir.gold_small": {
+  "usd": "0,99",
+  "en-US": [
+   "Handful of Coins",
+   "1,000 coins for shop tools and for extra moves when you run out."
+  ],
+  "tr-TR": [
+   "Bir avuç kuruş",
+   "Dükkândaki aletler ve hamlen bitince ek hamle için 1.000 kuruş."
+  ],
+  "de-DE": [
+   "Eine Handvoll Münzen",
+   "1.000 Münzen für Werkzeuge und für Extrazüge, wenn dir die Züge ausgehen."
+  ],
+  "es-ES": [
+   "Puñado de monedas",
+   "1000 monedas para herramientas y para movimientos extra cuando se te acaben."
+  ],
+  "fr-FR": [
+   "Poignée de pièces",
+   "1 000 pièces pour les outils et pour des coups en plus quand tu n'en as plus."
+  ],
+  "pt-BR": [
+   "Punhado de moedas",
+   "1.000 moedas para ferramentas e para movimentos extras quando os seus acabarem."
+  ],
+  "it-IT": [
+   "Manciata di monete",
+   "1.000 monete per gli attrezzi e per mosse extra quando le hai finite."
+  ]
+ },
+ "com.dsco.tikirtikir.gold_medium": {
+  "usd": "2,99",
+  "en-US": [
+   "Tin of Coins",
+   "3,500 coins for shop tools and for extra moves when you run out."
+  ],
+  "tr-TR": [
+   "Bir kutu kuruş",
+   "Dükkândaki aletler ve hamlen bitince ek hamle için 3.500 kuruş."
+  ],
+  "de-DE": [
+   "Eine Dose Münzen",
+   "3.500 Münzen für Werkzeuge und für Extrazüge, wenn dir die Züge ausgehen."
+  ],
+  "es-ES": [
+   "Lata de monedas",
+   "3500 monedas para herramientas y para movimientos extra cuando se te acaben."
+  ],
+  "fr-FR": [
+   "Boîte de pièces",
+   "3 500 pièces pour les outils et pour des coups en plus quand tu n'en as plus."
+  ],
+  "pt-BR": [
+   "Lata de moedas",
+   "3.500 moedas para ferramentas e para movimentos extras quando os seus acabarem."
+  ],
+  "it-IT": [
+   "Scatola di monete",
+   "3.500 monete per gli attrezzi e per mosse extra quando le hai finite."
+  ]
+ },
+ "com.dsco.tikirtikir.gold_large": {
+  "usd": "6,99",
+  "en-US": [
+   "Chest of Coins",
+   "10,000 coins for shop tools and for extra moves when you run out."
+  ],
+  "tr-TR": [
+   "Bir sandık kuruş",
+   "Dükkândaki aletler ve hamlen bitince ek hamle için 10.000 kuruş."
+  ],
+  "de-DE": [
+   "Eine Kiste Münzen",
+   "10.000 Münzen für Werkzeuge und für Extrazüge, wenn dir die Züge ausgehen."
+  ],
+  "es-ES": [
+   "Cofre de monedas",
+   "10.000 monedas para herramientas y para movimientos extra cuando se te acaben."
+  ],
+  "fr-FR": [
+   "Coffre de pièces",
+   "10 000 pièces pour les outils et pour des coups en plus quand tu n'en as plus."
+  ],
+  "pt-BR": [
+   "Baú de moedas",
+   "10.000 moedas para ferramentas e para movimentos extras quando os seus acabarem."
+  ],
+  "it-IT": [
+   "Baule di monete",
+   "10.000 monete per gli attrezzi e per mosse extra quando le hai finite."
+  ]
+ }
+}
