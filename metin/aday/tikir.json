@@ -1,0 +1,19 @@
+{
+ "name": "Tinker Tick: a repair shop that becomes an orchestra",
+ "type": "APP_LAUNCH",
+ "start": "2027-01-08T09:00:00Z",
+ "locales": [
+  "en-US",
+  "tr",
+  "de-DE",
+  "es-ES",
+  "fr-FR",
+  "it",
+  "pt-BR"
+ ],
+ "uris": [
+  "https://dsco-studio.github.io/tikir/en.html"
+ ],
+ "description": "Tinker Tick is a screw puzzle set in a small neighborhood repair shop. Every level is the open belly of an old machine: lift the screws, find free holes for them, drop the plates and set the machine free. Twelve machines wait on the bench, from a tin robot and a toaster to a gramophone, a samovar and a cuckoo clock.\n\nWhat makes it different is what happens after a repair. The finished machine is cleaned, closed and wound up, takes its place on the shelf and adds its own part to the shop's music. The soundtrack is built by the player, one repair at a time, and each machine can be muted or brought back with a tap.\n\nThere is no timer and there are no lives. Hundreds of levels, each one checked by a solver, start gently and get properly hard. The game is played offline with one finger on iPhone and iPad, in seven languages, and was made by a one-person studio in Türkiye.",
+ "notes": "Untimed, one-handed play and a reduced-motion setting make it easy to pick up for older players and for short breaks. No account is needed. Ads never interrupt a level and one purchase removes them. The page linked below has the machines you can tap to hear the shop orchestra."
+}

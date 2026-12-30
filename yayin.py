@@ -243,6 +243,18 @@ def geri(o):
     for x in call('GET','/v1/reviewSubmissions',params={'filter[app]':a['id'],'filter[platform]':'IOS'})['data']:
         st=x['attributes']['state']; print('  gonderim',x['id'],st)
         if st in ('WAITING_FOR_REVIEW','UNRESOLVED_ISSUES'): yaz('reviewSubmissions',x['id'],{'canceled':True}); print('  geri cekildi')
+def aday(o):
+    """App Store one cikarma basvurusu TASLAGI (metin/aday/<oyun>.json). GONDERMEZ: submitted=false. Gondermek icin istek.json'da "aday_gonder":true (Serkan'in onayi gerekir)."""
+    a=app(o['paket']); f=f"metin/aday/{o['ad']}.json"; t=json.load(open(f,encoding='utf-8')); assert len(t['name'])<=60 and len(t['description'])<=1000 and len(t['notes'])<=500,(len(t['name']),len(t['description']),len(t['notes']))
+    var=[]
+    for st in ('DRAFT','SUBMITTED'):
+        for x in (call('GET','/v1/nominations',params={'filter[state]':st,'filter[relatedApps]':a['id'],'limit':50},sert=False) or {}).get('data',[]): var.append(x); print('  var',st,x['id'],x['attributes'].get('name'))
+    at={'name':t['name'],'type':t['type'],'description':t['description'],'submitted':False,'publishStartDate':t['start'],'deviceFamilies':t.get('devices',['IPHONE','IPAD']),'locales':t['locales'],'hasInAppEvents':False,'launchInSelectMarketsFirst':False,'preOrderEnabled':False,'notes':t['notes'],'supplementalMaterialsUris':t['uris']}
+    if t.get('end'): at['publishEndDate']=t['end']
+    ayni=next((x for x in var if x['attributes'].get('name')==t['name']),None)
+    if ayni and I.get('aday_gonder'): yaz('nominations',ayni['id'],{'submitted':True}); print('  APPLE EDITORLERINE GONDERILDI'); return
+    if ayni: print('  zaten var, dokunulmadi'); return
+    r=yeni('nominations',at,{'relatedApps':{'data':[{'type':'apps','id':a['id']}]}}); print('  taslak acildi',r['data']['id'],r['data']['attributes'].get('state'))
 def ulkekapat(o):
     """istek: "ulkeler":["RUS",...] ya da "TUR_HARIC" / "CAY_GIBI", "acik":false -> yalniz bu ulkelerde satisi kapatir/acar; digerlerine dokunmaz."""
     a=app(o['paket']); v=call('GET',f"/v1/apps/{a['id']}/appAvailabilityV2")['data']['id']; u=f'/v2/appAvailabilities/{v}/territoryAvailabilities?include=territory&limit=200'; T={}
@@ -443,4 +455,4 @@ def ozelgonder(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem'] not in ('durum','surumler','yorum') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'ozel':ozel,'ozeldurum':ozeldurum,'ozelgonder':ozelgonder,'derleme':derleme,'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'aday':aday,'ozel':ozel,'ozeldurum':ozeldurum,'ozelgonder':ozelgonder,'derleme':derleme,'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
