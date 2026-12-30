@@ -391,7 +391,52 @@ def derlemebak(o):
     for r in call('GET','/v1/reviewSubmissions',params={'filter[app]':a['id'],'limit':5})['data']:
         print('  gonderim',r['id'],r['attributes']); g=call('GET',f"/v1/reviewSubmissions/{r['id']}/items",params={'limit':20},sert=False) or {}
         print('    ogeler',[x['attributes'] for x in g.get('data',[])])
+def _ozelsayfa(a):
+    return [(x,call('GET',f"/v1/appCustomProductPages/{x['id']}/appCustomProductPageVersions",params={'limit':10})['data']) for x in (call('GET',f"/v1/apps/{a['id']}/appCustomProductPages",params={'limit':50}) or {}).get('data',[])]
+def ozeldurum(o):
+    """Ozel urun sayfalari (reklam sayfalari): durum, diller, gorsel sayilari, arama kelimeleri (yalniz okur)."""
+    a=app(o['paket']); L=_ozelsayfa(a); print('  ozel sayfa',len(L),'| ana dil',a['attributes']['primaryLocale'])
+    for x,V in L:
+        print('  SAYFA',x['id'],x['attributes'].get('name'),'gorunur',x['attributes'].get('visible'),x['attributes'].get('url'))
+        for v in V:
+            print('    surum',v['id'],v['attributes'].get('version'),v['attributes'].get('state'))
+            for l in call('GET',f"/v1/appCustomProductPageVersions/{v['id']}/appCustomProductPageLocalizations",params={'limit':20})['data']:
+                g=[(z['attributes']['screenshotDisplayType'],[(q['attributes'].get('assetDeliveryState') or {}).get('state') for q in call('GET',f"/v1/appScreenshotSets/{z['id']}/appScreenshots")['data']]) for z in call('GET',f"/v1/appCustomProductPageLocalizations/{l['id']}/appScreenshotSets")['data']]
+                k=(call('GET',f"/v1/appCustomProductPageLocalizations/{l['id']}/searchKeywords",params={'limit':50},sert=False) or {}).get('data'); print('      ',l['attributes']['locale'],repr(l['attributes'].get('promotionalText')),g,'| arama',k and [q['id'] for q in k])
+    for l in ('tr','en-GB'):
+        k=call('GET',f"/v1/apps/{a['id']}/searchKeywords",params={'filter[locale]':l,'filter[platform]':'IOS','limit':200},sert=False); print('  uygulama kelimeleri',l,k and [(q['id'],q.get('attributes')) for q in k['data']])
+def ozel(o):
+    """Ozel urun sayfalarini kurar/gunceller: istek.dal (bu acik depoda) icindeki ozel.json + gorseller. INCELEMEYE GONDERMEZ."""
+    import subprocess
+    a=app(o['paket']); subprocess.run(['git','clone','-q','--depth','1','-b',I['dal'],'https://github.com/dsco-studio/dedemindeposu-ios.git','ozel_gorsel'],check=True); P=json.load(open('ozel_gorsel/ozel.json',encoding='utf-8')); L=_ozelsayfa(a)
+    for s in P['sayfalar']:
+        x=next((q for q in L if q[0]['attributes'].get('name')==s['ad']),None)
+        for l,d in s['diller'].items(): assert len(d['tan'])<=170,('UZUN',l,len(d['tan']))
+        if not x:
+            D=s['diller']; y=call('POST','/v1/appCustomProductPages',{'data':{'type':'appCustomProductPages','attributes':{'name':s['ad']},'relationships':{'app':ref('apps',a['id']),'appCustomProductPageVersions':{'data':[{'type':'appCustomProductPageVersions','id':'${surum}'}]}}},'included':[{'type':'appCustomProductPageVersions','id':'${surum}','relationships':{'appCustomProductPageLocalizations':{'data':[{'type':'appCustomProductPageLocalizations','id':'${%s}'%l} for l in D]}}}]+[{'type':'appCustomProductPageLocalizations','id':'${%s}'%l,'attributes':{'locale':l,'promotionalText':d['tan']}} for l,d in D.items()]})['data']; print('  sayfa acildi',s['ad'],y['id']); x=(y,call('GET',f"/v1/appCustomProductPages/{y['id']}/appCustomProductPageVersions")['data'])
+        v=next((q for q in x[1] if q['attributes'].get('state') in ('PREPARE_FOR_SUBMISSION','REJECTED','READY_FOR_REVIEW')),None)
+        if not v: print('  DUR: duzenlenebilir sayfa surumu yok',s['ad'],[q['attributes'].get('state') for q in x[1]]); continue
+        ll={q['attributes']['locale']:q['id'] for q in call('GET',f"/v1/appCustomProductPageVersions/{v['id']}/appCustomProductPageLocalizations",params={'limit':20})['data']}
+        for l,d in s['diller'].items():
+            if l not in ll: ll[l]=yeni('appCustomProductPageLocalizations',{'locale':l,'promotionalText':d['tan']},{'appCustomProductPageVersion':ref('appCustomProductPageVersions',v['id'])})['data']['id']
+            else: yaz('appCustomProductPageLocalizations',ll[l],{'promotionalText':d['tan']})
+            S_={q['attributes']['screenshotDisplayType']:q['id'] for q in call('GET',f'/v1/appCustomProductPageLocalizations/{ll[l]}/appScreenshotSets')['data']}
+            for tip,F in (('APP_IPHONE_67',d['telefon']),('APP_IPAD_PRO_3GEN_129',d['tablet'])):
+                F=['ozel_gorsel/'+f for f in F]; st=S_.get(tip) or yeni('appScreenshotSets',{'screenshotDisplayType':tip},{'appCustomProductPageLocalization':ref('appCustomProductPageLocalizations',ll[l])})['data']['id']; var=call('GET',f'/v1/appScreenshotSets/{st}/appScreenshots')['data']
+                if len(var)==len(F) and all(q['attributes']['fileSize']==os.path.getsize(f) for q,f in zip(var,F)): print('  ayni',s['ad'],l,tip); continue
+                for q in var: call('DELETE',f"/v1/appScreenshots/{q['id']}")
+                for f in F: yukle('appScreenshots',f,{'appScreenshotSet':ref('appScreenshotSets',st)})
+                print('  yuklendi',s['ad'],l,tip,len(F))
+    time.sleep(45); ozeldurum(o)
+def ozelgonder(o):
+    """Hazir ozel sayfalari incelemeye yollar. Yalniz Serkan 'gonder' dediginde calistirilir."""
+    a=app(o['paket']); V=[(x,v) for x,L in _ozelsayfa(a) for v in L if v['attributes'].get('state')=='PREPARE_FOR_SUBMISSION']; print('  hazir sayfa',[x['attributes']['name'] for x,_ in V])
+    if not V: return
+    ac=call('GET','/v1/reviewSubmissions',params={'filter[app]':a['id'],'filter[platform]':'IOS','filter[state]':'READY_FOR_REVIEW'})['data']; r=ac[0]['id'] if ac else yeni('reviewSubmissions',{'platform':'IOS'},{'app':ref('apps',a['id'])})['data']['id']
+    if call('GET',f'/v1/reviewSubmissions/{r}/items',params={'limit':50})['data']: print('  DUR: gonderimde baska oge var',r); sys.exit(1)
+    for x,v in V: yeni('reviewSubmissionItems',{},{'reviewSubmission':ref('reviewSubmissions',r),'appCustomProductPageVersion':ref('appCustomProductPageVersions',v['id'])}); print('  eklendi',x['attributes']['name'])
+    yaz('reviewSubmissions',r,{'submitted':True}); print('  INCELEMEYE GONDERILDI',r)
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem'] not in ('durum','surumler','yorum') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'derleme':derleme,'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'ozel':ozel,'ozeldurum':ozeldurum,'ozelgonder':ozelgonder,'derleme':derleme,'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
