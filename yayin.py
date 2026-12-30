@@ -113,6 +113,13 @@ def hazirla(o):
     if b: call('PATCH',f"/v1/appStoreVersions/{v['id']}/relationships/build",ref('builds',b['id'])); print('  derleme baglandi',b['attributes']['version'])
     else: print('  UYARI: gecerli derleme yok')
     print('  HAZIR (incelemeye gonderilmedi)')
+def derleme(o):
+    """Yalniz son gecerli derlemeyi duzenlenen surume baglar (gorsel/metin deposu gerekmez)."""
+    a=app(o['paket']); v=duzenlenir(a)
+    for x in call('GET','/v1/builds',params={'filter[app]':a['id'],'sort':'-uploadedDate','limit':3})['data']: print('  derleme',x['attributes']['version'],x['attributes']['processingState'],x['attributes']['uploadedDate'])
+    b=next((x for x in call('GET','/v1/builds',params={'filter[app]':a['id'],'sort':'-uploadedDate','limit':10})['data'] if x['attributes']['processingState']=='VALID'),None)
+    if not b: print('  UYARI: gecerli derleme yok'); return
+    call('PATCH',f"/v1/appStoreVersions/{v['id']}/relationships/build",ref('builds',b['id'])); print('  derleme baglandi',v['attributes']['versionString'],b['attributes']['version'])
 def beyan(o):
     """Yas ve icerik haklari beyani Cay Ocagi ile ayni (Serkan onayladi, 22 Ara 2026 10:56)."""
     inf=lambda x,c:next(i for i in call('GET',f"/v1/apps/{x['id']}/appInfos")['data'] if c(i['attributes'].get('appStoreState')))
@@ -387,4 +394,4 @@ def derlemebak(o):
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem'] not in ('durum','surumler','yorum') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'derleme':derleme,'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
