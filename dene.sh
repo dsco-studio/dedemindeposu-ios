@@ -2,7 +2,8 @@
 # emulatorde: kur, ac, goruntu al, dokun, hata kaydi. Emulatorun 64 bit ceviricisi Unity 6'yi calistiramiyor (SEVL komutu) -> 32 bit kitaplik kurulur.
 rm -rf cik; mkdir -p cik; adb shell getprop ro.product.cpu.abilist | tee cik/abi.txt; adb install --abi armeabi-v7a -r universal.apk || { echo KURULAMADI > cik/sonuc.txt; exit 0; }
 adb(){ timeout 90 "$(command -v /usr/local/lib/android/sdk/platform-tools/adb || type -P adb)" "$@"; }   # sanal telefon cokerse adb sonsuza dek beklemesin (31 Ara 2026)
-( "$(type -P adb)" logcat -v time > cik/canli.txt 2>&1 & )      # canli gunluk: cokmeden onceki son satirlar kalir
+( "$(type -P adb)" logcat -v time > cik/canli.txt 2>&1 & )
+( while true; do echo "$(date +%T) $(free -m | awk 'NR==2{print "bos",$7,"kullanilan",$3}') $(ps -eo rss,comm --sort=-rss | awk 'NR==2{print int($1/1024),$2}')"; sleep 2; done > cik/ev_bellek.txt 2>&1 & )      # bulut makinesinin bellegi: sanal telefon bellek yetmedigi icin mi kapaniyor      # canli gunluk: cokmeden onceki son satirlar kalir
 adb shell wm size 540x1200; adb shell wm density 210; sleep 3; adb shell settings put global window_animation_scale 0; adb logcat -c
 EK=""; [ "$API" = gl ] && EK='-e unity -force-gles30'
 AK=$(adb shell cmd package resolve-activity --brief $PAKET | tail -1 | tr -d '\r'); echo "acilis $AK" >> cik/sonuc.txt; T0=$(date +%s%N); adb shell am start -n "$AK" $EK | tee -a cik/sonuc.txt
