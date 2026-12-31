@@ -526,8 +526,8 @@
  },
  "pirilhali": {
   "paket": "com.dsco.dedemindeposu",
-  "surum": "3.0.4",
-  "enaz_derleme": 43,
+  "surum": "3.0.5",
+  "enaz_derleme": 48,
   "gorsel": [
    "dedemindeposu-ios",
    "magaza300-hali"
