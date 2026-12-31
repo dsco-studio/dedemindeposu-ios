@@ -8,15 +8,18 @@ jobs:
   dene:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    strategy: { fail-fast: false, matrix: { include: [ {is: hali-vk, dal: v3-android}, {is: cay-gl, dal: v3-android} ] } }
+    strategy: { fail-fast: false, matrix: { include: [ {is: cay-gl, kasa: cay-aab}, {is: cay-vk, kasa: cay-aab} ] } }
     steps:
       - uses: actions/checkout@v4
       - name: Paketi hazirla
+        env: { ASC_KEY_P8: "${{ secrets.ASC_KEY_P8 }}" }      # yalniz sifreli paketi (kasa) acmak icin, yalniz bu adimda
         run: |
           IS=${{ matrix.is }}; O=${IS%%-*}
           case $O in tt) D=ucteuc; P=com.dsco.tikirtikir;; hali) D=dedemindeposu; P=com.dsco.dedemindeposu;; cay) D=cayocagi; P=com.dsco.cayocagi;; uu) D=ucteuc; P=com.dsco.ucteuc;; vz) D=ucteuc; P=com.dsco.vizir;; pt) D=ucteuc; P=com.dsco.pativapuru;; lk) D=lokumustasi; P=com.dsco.lokumustasi;; mg) D=ucteuc; P=com.dsco.misafir;; esac
           echo "PAKET=$P" >> $GITHUB_ENV; echo "OYUN=$O" >> $GITHUB_ENV; echo "API=${IS##*-}" >> $GITHUB_ENV
-          git clone -q --depth 1 -b ${{ matrix.dal }} https://github.com/dsco-studio/$D.git aab
+          # oyun deposu gizliyse paket, bu depodaki SIFRELI kasa-<ad> dalindan alinir (matriste kasa: cay-aab gibi)
+          if [ -n "${{ matrix.kasa }}" ]; then git clone -q --depth 1 -b kasa-${{ matrix.kasa }} https://github.com/dsco-studio/dedemindeposu-ios.git aab; pip3 install -q "cryptography<46"; python3 kasa_ac.py aab
+          else git clone -q --depth 1 -b ${{ matrix.dal }} https://github.com/dsco-studio/$D.git aab; fi
           cat aab/*.aab.part-* > app.aab 2>/dev/null || cp aab/*.aab app.aab; ls -la app.aab
           curl -sSL -o bundletool.jar https://github.com/google/bundletool/releases/download/1.18.1/bundletool-all-1.18.1.jar
           keytool -genkeypair -keystore d.ks -storepass android -keypass android -alias a -keyalg RSA -keysize 2048 -validity 3000 -dname "CN=deneme"
