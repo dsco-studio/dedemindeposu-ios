@@ -1,0 +1,21 @@
+{
+ "start": "2027-01-15T09:00:00Z",
+ "end": "2027-01-31T09:00:00Z",
+ "type": "APP_ENHANCEMENTS",
+ "name": "Delight Master: a match-3 where you turn the tray",
+ "locales": [
+  "en-US",
+  "tr",
+  "de-DE",
+  "es-ES",
+  "fr-FR",
+  "it",
+  "pt-BR"
+ ],
+ "uris": [
+  "https://dsco-studio.github.io/lokumustasi/en.html",
+  "https://www.youtube.com/watch?v=MvCa3Rp6o08"
+ ],
+ "description": "Most match-3 boards sit still. In Delight Master you fill a gauge and then turn the whole copper tray left or right. Every sweet tumbles in the new direction and a stuck corner opens up. The same turn can save a level or ruin a plan, so knowing when to spin is the real skill.\n\nThe game takes place in the oldest Turkish delight shop of a bazaar, closed for years. A small apprentice made of rose lokum helps you bring it back area by area, from the counter and the kitchen to a branch by the sea. Lokum, baklava, copper pots and Iznik tiles are the things you see in a real Turkish sweet shop, and version 2.0 rebuilt all of it in 3D.\n\nTray of the Day offers one special board every day, and the weekly Spin Festival rewards each turn of the tray.\n\nHundreds of levels, no lives and no waiting, one free undo in every level, offline play on iPhone and iPad in seven languages. Made by a one-person studio in Türkiye.",
+ "notes": "The theme fits the holiday after Ramadan (March 2027), known in Türkiye as the Sugar Feast, when every home offers lokum to its guests. Larger text and reduced motion are in Settings. No account is needed, ads never interrupt a level and one purchase removes the ads between levels."
+}

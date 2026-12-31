@@ -1,0 +1,22 @@
+{
+ "start": "2027-01-15T09:00:00Z",
+ "end": "2027-01-31T09:00:00Z",
+ "type": "APP_ENHANCEMENTS",
+ "name": "Triple Bazaar: tile matching in a wooden toy bazaar",
+ "locales": [
+  "en-US",
+  "tr",
+  "de-DE",
+  "es-ES",
+  "fr-FR",
+  "it",
+  "pt-BR"
+ ],
+ "uris": [
+  "https://dsco-studio.github.io/ucteuc-bilgi/en.html",
+  "https://www.youtube.com/watch?v=XJWcC5r6QAY",
+  "https://www.youtube.com/watch?v=rQyZ_SFMwa4"
+ ],
+ "description": "Triple Bazaar is a layered tile puzzle set in a bazaar made of painted wood. Find three of the same item, send them to a shelf with seven places and clear the counter before the shelf fills up.\n\nEach tile carries a small carved item from one of 16 shops: tea glasses, evil-eye beads, copper pots, pocket watches, old books, bread, toys. The goods change as you move along the street, so the game keeps showing you something new. Now and then a customer lowers a basket on a rope and asks for an item. Match it before they give up and you get a tip and an extra place on the shelf.\n\nVersion 2.0 rebuilt the tiles, the stalls and the street in 3D. There is no clock and there are no lives, only planning. Chained tiles, sacks, glass cases and tied pairs make every counter a new knot.\n\nHundreds of levels, a daily puzzle and a shop of the week, played offline on iPhone and iPad in eight languages. Made by a one-person studio in Türkiye.",
+ "notes": "The goods are everyday objects from Turkish markets, raised from the tiles like small carvings. Larger text and reduced motion are in Settings, and progress is backed up with iCloud. No account is needed. Ads never interrupt a level, and one purchase removes the ads between levels."
+}

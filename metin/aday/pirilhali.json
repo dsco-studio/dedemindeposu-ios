@@ -1,0 +1,21 @@
+{
+ "start": "2027-01-15T09:00:00Z",
+ "end": "2027-01-31T09:00:00Z",
+ "type": "APP_ENHANCEMENTS",
+ "name": "Rug Shine: wash Turkish rugs with Pamuk the cat",
+ "locales": [
+  "en-US",
+  "tr",
+  "de-DE",
+  "es-ES",
+  "fr-FR",
+  "it",
+  "pt-BR"
+ ],
+ "uris": [
+  "https://dsco-studio.github.io/pirilhali/",
+  "https://www.youtube.com/watch?v=cMcEymRtumw"
+ ],
+ "description": "Rug Shine turns washing a muddy rug into a calm puzzle. You foam the wool with a brush, rinse it with a hose, watch a Turkish pattern come back to life and hang the rug on the line in a sunny courtyard. Pamuk, a fluffy white cat, keeps you company.\n\nEvery stain has its own tool: rinse wet mud first, spray coffee, roll up cat hair, scrape off gum, steam away mold, sew up a tear with a needle. Water is limited, so a good wash is also a good plan. Rings, keys and marbles lost under the dirt pop out as you clean.\n\nVersion 3.0 rebuilt the rugs, the foam and the courtyard in 3D. The January update makes the first customer orders shorter and redraws the order cards around the rugs. The Rug Album keeps every type you clean, each with a short, true fact.\n\nHundreds of levels, a giant rug every week that gets cleaner with each star, no clock, offline play with one finger on iPhone and iPad in eight languages. Made by a one-person studio in Türkiye.",
+ "notes": "A gentle game that also introduces a craft: the Rug Album explains kilims, motifs and weaving towns such as Hereke in a line or two. Larger text and reduced motion are in Settings. No account is needed. Ads never interrupt a level, and one purchase removes the ads between levels."
+}

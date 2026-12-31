@@ -1,0 +1,21 @@
+{
+ "start": "2027-01-15T09:00:00Z",
+ "end": "2027-01-31T09:00:00Z",
+ "type": "APP_ENHANCEMENTS",
+ "name": "Cat Ferry: get every cat across the Bosphorus",
+ "locales": [
+  "en-US",
+  "tr",
+  "de-DE",
+  "es-ES",
+  "fr-FR",
+  "it",
+  "pt-BR"
+ ],
+ "uris": [
+  "https://dsco-studio.github.io/pativapuru/en.html",
+  "https://www.youtube.com/watch?v=-ulLtm1kR1o"
+ ],
+ "description": "Morning on the Bosphorus: the piers are full of cats and the ferries are waiting. In Cat Ferry you decide which ferry goes next. It picks up cats of its own color from the front of the line, blows its horn when it is full and sails away. A ferry with empty seats has to wait at a mooring, and there are only a few moorings.\n\nThere is no luck and no clock. Every move has one clear result, so each level can be thought through to the end. Umbrella cats hide their color, sleepy cats wake up to a ferry's horn, roped ferries leave together and siblings refuse to be separated.\n\nThe fish you earn brighten up six real Istanbul neighborhoods, from Balat to the Islands, and the cats move in. A lantern-lit Night Sailing level waits every day.\n\nHundreds of levels, optional color symbols, offline play with one finger on iPhone and iPad in seven languages. Made by a one-person studio in Türkiye.",
+ "notes": "Istanbul is known for its street cats and its ferries, and this game brings the two together. It would suit cat-themed collections, for example around 17 February, a cat day in Italy and Poland. Color symbols and reduced motion are in Settings. No account is needed, ads never interrupt a level and one purchase removes the ads between levels."
+}

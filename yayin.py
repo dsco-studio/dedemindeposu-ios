@@ -244,17 +244,21 @@ def geri(o):
         st=x['attributes']['state']; print('  gonderim',x['id'],st)
         if st in ('WAITING_FOR_REVIEW','UNRESOLVED_ISSUES'): yaz('reviewSubmissions',x['id'],{'canceled':True}); print('  geri cekildi')
 def aday(o):
-    """App Store one cikarma basvurusu TASLAGI (metin/aday/<oyun>.json). GONDERMEZ: submitted=false. Gondermek icin istek.json'da "aday_gonder":true (Serkan'in onayi gerekir)."""
-    a=app(o['paket']); f=f"metin/aday/{o['ad']}.json"; t=json.load(open(f,encoding='utf-8')); assert len(t['name'])<=60 and len(t['description'])<=1000 and len(t['notes'])<=500,(len(t['name']),len(t['description']),len(t['notes']))
+    """App Store one cikarma basvurusu (metin/aday/<oyun>.json): taslagi acar ya da var olan taslagi gunceller. Yalniz istek.json'da "aday_gonder":true ise Apple editorlerine GONDERIR (Serkan'in onayi gerekir; 31 Ara 2026 12:36'da butun oyunlar icin verdi)."""
+    f=f"metin/aday/{o['ad']}.json"
+    if not os.path.exists(f): print('  basvuru metni yok'); return
+    a=app(o['paket']); t=json.load(open(f,encoding='utf-8')); assert len(t['name'])<=60 and len(t['description'])<=1000 and len(t['notes'])<=500 and len(t['uris'])<=5,(len(t['name']),len(t['description']),len(t['notes']))
     var=[]
     for st in ('DRAFT','SUBMITTED'):
-        for x in (call('GET','/v1/nominations',params={'filter[state]':st,'filter[relatedApps]':a['id'],'limit':50},sert=False) or {}).get('data',[]): var.append(x); print('  var',st,x['id'],x['attributes'].get('name'))
-    at={'name':t['name'],'type':t['type'],'description':t['description'],'submitted':False,'publishStartDate':t['start'],'deviceFamilies':t.get('devices',['IPHONE','IPAD']),'locales':t['locales'],'hasInAppEvents':False,'launchInSelectMarketsFirst':False,'preOrderEnabled':False,'notes':t['notes'],'supplementalMaterialsUris':t['uris']}
+        for x in (call('GET','/v1/nominations',params={'filter[state]':st,'filter[relatedApps]':a['id'],'limit':50},sert=False) or {}).get('data',[]): var.append((st,x)); print('  var',st,x['id'],x['attributes'].get('name'),x['attributes'].get('publishStartDate'))
+    if any(st=='SUBMITTED' and x['attributes'].get('name')==t['name'] for st,x in var): print('  ZATEN GONDERILMIS, dokunulmadi'); return
+    at={'name':t['name'],'type':t['type'],'description':t['description'],'publishStartDate':t['start'],'deviceFamilies':t.get('devices',['IPHONE','IPAD']),'locales':t['locales'],'hasInAppEvents':False,'launchInSelectMarketsFirst':False,'preOrderEnabled':False,'notes':t['notes'],'supplementalMaterialsUris':t['uris']}
     if t.get('end'): at['publishEndDate']=t['end']
-    ayni=next((x for x in var if x['attributes'].get('name')==t['name']),None)
-    if ayni and I.get('aday_gonder'): yaz('nominations',ayni['id'],{'submitted':True}); print('  APPLE EDITORLERINE GONDERILDI'); return
-    if ayni: print('  zaten var, dokunulmadi'); return
-    r=yeni('nominations',at,{'relatedApps':{'data':[{'type':'apps','id':a['id']}]}}); print('  taslak acildi',r['data']['id'],r['data']['attributes'].get('state'))
+    T=[x for st,x in var if st=='DRAFT']; x=next((x for x in T if x['attributes'].get('name')==t['name']),None) or (T[0] if T and t.get('eski_taslak') else None)
+    if x: yaz('nominations',x['id'],at); n=x['id']; print('  taslak guncellendi',n)
+    else: n=yeni('nominations',dict(at,submitted=False),{'relatedApps':{'data':[{'type':'apps','id':a['id']}]}})['data']['id']; print('  taslak acildi',n)
+    if I.get('aday_gonder'): yaz('nominations',n,{'submitted':True}); print('  APPLE EDITORLERINE GONDERILDI')
+    d=call('GET',f'/v1/nominations/{n}')['data']['attributes']; print('  SONUC',d.get('state'),'|',d.get('name'),'|',d.get('type'),d.get('publishStartDate'),d.get('publishEndDate'),'| gonderim',d.get('submittedDate'),'|',d.get('deviceFamilies'),d.get('locales'),len(d.get('supplementalMaterialsUris') or []),'baglanti')
 def ulkekapat(o):
     """istek: "ulkeler":["RUS",...] ya da "TUR_HARIC" / "CAY_GIBI", "acik":false -> yalniz bu ulkelerde satisi kapatir/acar; digerlerine dokunmaz."""
     a=app(o['paket']); v=call('GET',f"/v1/apps/{a['id']}/appAvailabilityV2")['data']['id']; u=f'/v2/appAvailabilities/{v}/territoryAvailabilities?include=territory&limit=200'; T={}

@@ -1,0 +1,18 @@
+{
+ "start": "2027-01-15T09:00:00Z",
+ "end": "2027-01-31T09:00:00Z",
+ "type": "APP_ENHANCEMENTS",
+ "name": "Winged Words: where should your word end?",
+ "locales": [
+  "en-US",
+  "de-DE",
+  "es-ES",
+  "tr"
+ ],
+ "uris": [
+  "https://dsco-studio.github.io/vizir/en.html",
+  "https://www.youtube.com/watch?v=1TCTxWMCG2Y"
+ ],
+ "description": "Winged Words is a word game with a route to plan. A little bee sits on one letter of a honeycomb. You draw a word that starts there, the comb fills with honey along the way, and the bee stays on the last letter. Your next word has to start from that letter.\n\nSo the question is not only which word you can find, but where it should end. The wrong last letter can trap you, and the right one picks up three flowers at once. Sealed cells, picky buds that want five letters or more and flowers that open and close keep changing the problem across 25 meadows.\n\nEnglish, German, Spanish and Turkish each have their own dictionary and their own levels, not translations of one set. Every day the queen bee sends a letter with a secret word in it. Version 2.0 rebuilt the meadow and the bee village in 3D.\n\nHundreds of levels, no clock and no lives, offline play on iPhone and iPad. Made by a one-person studio in Türkiye.",
+ "notes": "Because each word decides where the next one begins, players of all levels end up planning, not just spelling. That makes it a good fit for word game fans, language learners and families. Larger text and reduced motion are in Settings. No account is needed, ads never interrupt a level and one purchase removes the ads between levels."
+}

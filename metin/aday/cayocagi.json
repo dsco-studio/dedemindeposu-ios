@@ -1,0 +1,22 @@
+{
+ "start": "2027-01-15T09:00:00Z",
+ "end": "2027-01-31T09:00:00Z",
+ "type": "APP_ENHANCEMENTS",
+ "name": "Çay Ocağı: pour and sort tea in a Turkish tea house",
+ "locales": [
+  "en-US",
+  "tr",
+  "de-DE",
+  "es-ES",
+  "fr-FR",
+  "it",
+  "pt-BR"
+ ],
+ "eski_taslak": true,
+ "uris": [
+  "https://dsco-studio.github.io/cayocagi/",
+  "https://www.youtube.com/watch?v=3jmC8XyUoXw"
+ ],
+ "description": "A sorting puzzle played across the counter of a small Turkish tea house. You pour mixed teas from one tulip glass to another until every glass holds a single kind. Three wooden guests sit right in front of you. Each finished glass goes to one of them, and they sip it and cheer.\n\nVersion 3.0 rebuilt the game in 3D, with glass that fills and tilts as you pour, a samovar and tiled walls. The journey follows the road tea takes in Türkiye, from the gardens of Rize along the Black Sea to a tea garden on the Bosphorus. In the My Turn! levels the guests want their tea in a set order, so you plan several pours ahead.\n\nThe January update brings the first stop of the journey much closer, redraws the cards and gives the game a new icon: three glasses of tea.\n\nHundreds of levels, no lives and no clock, only a limited number of moves. Played offline with one finger on iPhone and iPad in eight languages. Made by a one-person studio in Türkiye.",
+ "notes": "UNESCO lists the tea culture of Türkiye and Azerbaijan as shared heritage, and the in-game Tea Notebook tells short, true facts about it. Color-blind symbols, larger text and reduced motion are in Settings. No account is needed. Ads never interrupt a level, and one purchase removes the ads between levels."
+}
