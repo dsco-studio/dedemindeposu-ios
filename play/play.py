@@ -106,6 +106,7 @@ def uretim_dene(P, I):
         try: http(API + p + f"/edits/{e}", bas=P.b, yontem="DELETE", ham=True); print("  duzenleme silindi")
         except SystemExit as x: print(x)
 
+# paketin asil yeri (gizli depolar; gece/buyume/play_sira.sh buradan okuyup kasaya koyar)
 KAYNAK = {"cay": ("cayocagi", "v3-android"), "hali": ("dedemindeposu", "v3-android"), "ucteuc": ("dedemindeposu", "imzali-ucteuc"), "vizir": ("dedemindeposu", "imzali-vizir"), "pati": ("dedemindeposu", "imzali-pati"), "misafir": ("dedemindeposu", "imzali-misafir"), "tikir": ("dedemindeposu", "imzali-tikir"), "lokum": ("lokumustasi", "lu3-android-imzali")}
 YUK = "https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/"
 
@@ -118,7 +119,10 @@ def yukle(P, I, e=None):
     import glob
     o = I["oyun"]; p = PAKET[o]; iz = I.get("iz", "alpha")
     if iz not in ("alpha", "internal"): raise SystemExit("yalniz test izleri: " + iz)
-    klon(*(I.get("kaynak") or KAYNAK[o]), "aab"); L = sorted(glob.glob("aab/*.aab.part-*")) or sorted(glob.glob("aab/*.aab")); ad = os.path.basename(L[0]).split(".part-")[0]; veri = b"".join(open(x, "rb").read() for x in L); print("  dosya", ad, len(veri) // 1024, "KB")
+    if I.get("kaynak"): klon(*I["kaynak"], "aab")
+    else:      # oyun depolari gizli: paket bu depodaki SIFRELI "kasa-<oyun>-aab" dalindan gelir (gece/kasa/kasa.sh koyar)
+        klon("dedemindeposu-ios", f"kasa-{o}-aab", "aab"); from kasa_ac import ac; ac("aab")
+    L = sorted(glob.glob("aab/*.aab.part-*")) or sorted(glob.glob("aab/*.aab")); ad = os.path.basename(L[0]).split(".part-")[0]; veri = b"".join(open(x, "rb").read() for x in L); print("  dosya", ad, len(veri) // 1024, "KB")
     tek = e is None; e = e or P.duzenle(p); N = I.get("notlar") or json.load(open(f"play/sayfa/{o}_not.json"))
     r = http(YUK + p + f"/edits/{e}/bundles?uploadType=media", veri, dict(P.b, **{"Content-Type": "application/octet-stream"}), sure=1200); v = r["versionCode"]; print("  yuklendi, surum kodu", v)
     P.gonder(p, f"/edits/{e}/tracks/{iz}", {"track": iz, "releases": [{"name": ad.split("-")[1], "versionCodes": [str(v)], "status": "completed", "releaseNotes": [{"language": d, "text": t[:500]} for d, t in N.items()]}]}, "PUT"); print("  iz", iz, ad)

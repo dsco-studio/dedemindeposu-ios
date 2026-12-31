@@ -12,4 +12,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q cryptography
-      - run: python3 -u play/play.py
+      - env: { ASC_KEY_P8: "${{ secrets.ASC_KEY_P8 }}" }      # yalniz sifreli paketi (kasa) acmak icin
+        run: python3 -u play/play.py
