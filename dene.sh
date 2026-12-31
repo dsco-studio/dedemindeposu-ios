@@ -1,6 +1,8 @@
 #!/bin/bash
 # emulatorde: kur, ac, goruntu al, dokun, hata kaydi. Emulatorun 64 bit ceviricisi Unity 6'yi calistiramiyor (SEVL komutu) -> 32 bit kitaplik kurulur.
 rm -rf cik; mkdir -p cik; adb shell getprop ro.product.cpu.abilist | tee cik/abi.txt; adb install --abi armeabi-v7a -r universal.apk || { echo KURULAMADI > cik/sonuc.txt; exit 0; }
+adb(){ timeout 90 "$(command -v /usr/local/lib/android/sdk/platform-tools/adb || type -P adb)" "$@"; }   # sanal telefon cokerse adb sonsuza dek beklemesin (31 Ara 2026)
+( "$(type -P adb)" logcat -v time > cik/canli.txt 2>&1 & )      # canli gunluk: cokmeden onceki son satirlar kalir
 adb shell wm size 540x1200; adb shell wm density 210; sleep 3; adb shell settings put global window_animation_scale 0; adb logcat -c
 EK=""; [ "$API" = gl ] && EK='-e unity -force-gles30'
 AK=$(adb shell cmd package resolve-activity --brief $PAKET | tail -1 | tr -d '\r'); echo "acilis $AK" >> cik/sonuc.txt; T0=$(date +%s%N); adb shell am start -n "$AK" $EK | tee -a cik/sonuc.txt
@@ -62,7 +64,7 @@ fi
 for i in $(seq -w 1 34); do cek h$i; done   # acilis: araliksiz
 # ana sayfa gelene kadar bekle (oyun gunlugu: ACILIS|ana sayfa|sn), en cok 7 dk
 N=42; [ $OYUN = lk ] && N=22   # Lokum gunluge "ana sayfa" yazmaz
-for i in $(seq -w 1 $N); do sleep 8; cek a$i; adb logcat -d -s Unity | grep -q 'ACILIS|ana sayfa' && break; done; adb logcat -d -s Unity | grep -o 'ACILIS|.*' | tee -a cik/sonuc.txt; sleep 12; cek ev
+for i in $(seq -w 1 $N); do sleep 8; [ "$(adb get-state 2>/dev/null | tr -d '\r')" = device ] || { echo "SANAL TELEFON COKTU a$i" >> cik/sonuc.txt; tail -c 400000 cik/canli.txt > cik/son.txt; gzip -9 -f cik/canli.txt; exit 0; }; cek a$i; adb logcat -d -s Unity | grep -q 'ACILIS|ana sayfa' && break; done; adb logcat -d -s Unity | grep -o 'ACILIS|.*' | tee -a cik/sonuc.txt; sleep 12; cek ev
 W=$(adb shell wm size | grep -oE '[0-9]+x[0-9]+' | tail -1); X=${W%x*}; Y=${W#*x}; echo "boy $W" >> cik/sonuc.txt
 t(){ adb shell input tap $((X*$1/1000)) $((Y*$2/1000)); sleep ${4:-7}; [ -n "$3" ] && cek $3; }
 s(){ adb shell input swipe $((X*$1/1000)) $((Y*$2/1000)) $((X*$3/1000)) $((Y*$4/1000)) ${5:-1400}; }
