@@ -6,13 +6,13 @@ jobs:
   ac:
     runs-on: ${{ matrix.m }}
     timeout-minutes: 15
-    strategy: { fail-fast: false, matrix: { m: [ubuntu-latest] } }
+    strategy: { fail-fast: false, matrix: { m: [macos-15-intel, macos-26-intel] } }
     steps:
       - uses: actions/checkout@v4
-      - run: pip3 install -q "cryptography<46"
+      - run: python3 -m venv "$HOME/vk"; "$HOME/vk/bin/pip" install -q "cryptography<46"
       - env: { ASC_KEY_P8: "${{ secrets.ASC_KEY_P8 }}" }
         run: |
           set -e
           git clone -q --depth 1 -b "$(cat ad.txt)" https://github.com/dsco-studio/dedemindeposu-ios.git k
-          python3 kasa_ac.py k
+          "$HOME/vk/bin/python" kasa_ac.py k
           for pkg in $(ls k/xcode/*.tgz.part-* | sed 's/\.part-[0-9]*$//' | sort -u); do cat "$pkg".part-* | tar -tzf - | wc -l; done
