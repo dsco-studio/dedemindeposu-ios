@@ -458,5 +458,5 @@ def ozelgonder(o):
     yaz('reviewSubmissions',r,{'submitted':True}); print('  INCELEMEYE GONDERILDI',r)
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
-    if I['islem'] not in ('durum','surumler','yorum') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
+    if I['islem'] not in ('durum','surumler','yorum','aday') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
     {'aday':aday,'ozel':ozel,'ozeldurum':ozeldurum,'ozelgonder':ozelgonder,'derleme':derleme,'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
