@@ -8,7 +8,7 @@ jobs:
   dene:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    strategy: { fail-fast: false, matrix: { include: [ {is: hali-gl, dal: v3-android} ] } }
+    strategy: { fail-fast: false, matrix: { include: [ {is: hali-vk, dal: v3-android}, {is: cay-gl, dal: v3-android} ] } }
     steps:
       - uses: actions/checkout@v4
       - name: Paketi hazirla
@@ -34,7 +34,7 @@ jobs:
           arch: x86_64
           profile: pixel_6
           cores: 4
-          ram-size: 3584M
+          ram-size: 6144M
           disk-size: 8G
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           disable-animations: true
