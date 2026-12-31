@@ -245,8 +245,8 @@
  },
  "cayocagi": {
   "paket": "com.dsco.cayocagi",
-  "surum": "3.0.4",
-  "enaz_derleme": 47,
+  "surum": "3.0.5",
+  "enaz_derleme": 50,
   "gorsel": [
    "cayocagi",
    "magaza300"
