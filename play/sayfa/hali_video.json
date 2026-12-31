@@ -1,31 +1,31 @@
 {
-"diller": {
-"tr-TR": {
-"video": "https://www.youtube.com/watch?v=N0ykk8FQB28"
-},
-"en-US": {
-"video": "https://www.youtube.com/watch?v=hbszIOgPpLo"
-},
-"de-DE": {
-"video": "https://www.youtube.com/watch?v=hbszIOgPpLo"
-},
-"es-ES": {
-"video": "https://www.youtube.com/watch?v=hbszIOgPpLo"
-},
-"es-419": {
-"video": "https://www.youtube.com/watch?v=hbszIOgPpLo"
-},
-"fr-FR": {
-"video": "https://www.youtube.com/watch?v=hbszIOgPpLo"
-},
-"it-IT": {
-"video": "https://www.youtube.com/watch?v=hbszIOgPpLo"
-},
-"pt-BR": {
-"video": "https://www.youtube.com/watch?v=hbszIOgPpLo"
-},
-"az-AZ": {
-"video": "https://www.youtube.com/watch?v=hbszIOgPpLo"
-}
-}
+ "diller": {
+  "tr-TR": {
+   "video": "https://www.youtube.com/watch?v=UDg_Y0lqJys"
+  },
+  "en-US": {
+   "video": "https://www.youtube.com/watch?v=cMcEymRtumw"
+  },
+  "de-DE": {
+   "video": "https://www.youtube.com/watch?v=cMcEymRtumw"
+  },
+  "es-ES": {
+   "video": "https://www.youtube.com/watch?v=cMcEymRtumw"
+  },
+  "es-419": {
+   "video": "https://www.youtube.com/watch?v=cMcEymRtumw"
+  },
+  "fr-FR": {
+   "video": "https://www.youtube.com/watch?v=cMcEymRtumw"
+  },
+  "it-IT": {
+   "video": "https://www.youtube.com/watch?v=cMcEymRtumw"
+  },
+  "pt-BR": {
+   "video": "https://www.youtube.com/watch?v=cMcEymRtumw"
+  },
+  "az-AZ": {
+   "video": "https://www.youtube.com/watch?v=UDg_Y0lqJys"
+  }
+ }
 }
