@@ -529,8 +529,8 @@
   "surum": "3.0.4",
   "enaz_derleme": 43,
   "gorsel": [
-   "dedemindeposu",
-   "magaza300"
+   "dedemindeposu-ios",
+   "magaza300-hali"
   ],
   "kisa": {
    "tr": "tr",
@@ -591,8 +591,8 @@
   "site": "https://dsco-studio.github.io/misafir/",
   "ilk_json": true,
   "gorsel": [
-   "ucteuc",
-   "misafir-magaza"
+   "dedemindeposu-ios",
+   "magaza-misafir"
   ],
   "diller": {
    "tr": {
@@ -832,8 +832,8 @@
    "surum": "1.0.2",
    "enaz_derleme": 5,
    "gorsel": [
-    "ucteuc",
-    "misafir-magaza"
+    "dedemindeposu-ios",
+    "magaza-misafir"
    ],
    "kisa": {
     "tr": "tr",
