@@ -255,9 +255,9 @@ def aday(o):
     at={'name':t['name'],'type':t['type'],'description':t['description'],'publishStartDate':t['start'],'deviceFamilies':t.get('devices',['IPHONE','IPAD']),'locales':t['locales'],'hasInAppEvents':False,'launchInSelectMarketsFirst':False,'preOrderEnabled':False,'notes':t['notes'],'supplementalMaterialsUris':t['uris']}
     if t.get('end'): at['publishEndDate']=t['end']
     T=[x for st,x in var if st=='DRAFT']; x=next((x for x in T if x['attributes'].get('name')==t['name']),None) or (T[0] if T and t.get('eski_taslak') else None)
-    if x: yaz('nominations',x['id'],at); n=x['id']; print('  taslak guncellendi',n)
+    if x: yaz('nominations',x['id'],dict(at,submitted=False)); n=x['id']; print('  taslak guncellendi',n)
     else: n=yeni('nominations',dict(at,submitted=False),{'relatedApps':{'data':[{'type':'apps','id':a['id']}]}})['data']['id']; print('  taslak acildi',n)
-    if I.get('aday_gonder'): yaz('nominations',n,{'submitted':True}); print('  APPLE EDITORLERINE GONDERILDI')
+    if I.get('aday_gonder'): yaz('nominations',n,dict(at,submitted=True)); print('  APPLE EDITORLERINE GONDERILDI')
     d=call('GET',f'/v1/nominations/{n}')['data']['attributes']; print('  SONUC',d.get('state'),'|',d.get('name'),'|',d.get('type'),d.get('publishStartDate'),d.get('publishEndDate'),'| gonderim',d.get('submittedDate'),'|',d.get('deviceFamilies'),d.get('locales'),len(d.get('supplementalMaterialsUris') or []),'baglanti')
 def ulkekapat(o):
     """istek: "ulkeler":["RUS",...] ya da "TUR_HARIC" / "CAY_GIBI", "acik":false -> yalniz bu ulkelerde satisi kapatir/acar; digerlerine dokunmaz."""
