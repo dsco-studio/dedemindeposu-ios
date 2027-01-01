@@ -100,8 +100,8 @@
   ],
   "enaz_derleme": 8,
   "sonraki": {
-   "surum": "2.0.5",
-   "enaz_derleme": 29,
+   "surum": "2.0.6",
+   "enaz_derleme": 30,
    "gorsel": [
     "dedemindeposu-ios",
     "magaza204-uu-ios"
@@ -245,8 +245,8 @@
  },
  "cayocagi": {
   "paket": "com.dsco.cayocagi",
-  "surum": "3.0.5",
-  "enaz_derleme": 50,
+  "surum": "3.0.6",
+  "enaz_derleme": 52,
   "gorsel": [
    "cayocagi",
    "magaza300"
@@ -526,8 +526,8 @@
  },
  "pirilhali": {
   "paket": "com.dsco.dedemindeposu",
-  "surum": "3.0.5",
-  "enaz_derleme": 48,
+  "surum": "3.0.6",
+  "enaz_derleme": 50,
   "gorsel": [
    "dedemindeposu-ios",
    "magaza300-hali"
@@ -1150,6 +1150,32 @@
      "10000 monete"
     ]
    }
-  ]
+  ],
+  "sonraki": {
+   "surum": "1.0.1",
+   "enaz_derleme": 5,
+   "gorsel": [
+    "ucteuc",
+    "tikir-magaza"
+   ],
+   "kisa": {
+    "tr": "tr",
+    "en-US": "en",
+    "de-DE": "de",
+    "es-ES": "es",
+    "fr-FR": "fr",
+    "pt-BR": "pt",
+    "it": "it",
+    "en-GB": "en",
+    "es-MX": "es"
+   },
+   "adres": {
+    "gizlilik": "https://dsco-studio.github.io/tikir/privacy.html",
+    "gizlilik_tr": "https://dsco-studio.github.io/tikir/gizlilik.html",
+    "destek": "https://dsco-studio.github.io/tikir/support.html",
+    "destek_tr": "https://dsco-studio.github.io/tikir/destek.html",
+    "site": "https://dsco-studio.github.io/tikir/"
+   }
+  }
  }
 }
