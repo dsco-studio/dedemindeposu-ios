@@ -556,10 +556,7 @@
   "sonraki": {
    "surum": "2.0.6",
    "enaz_derleme": 39,
-   "gorsel": [
-    "lokumustasi",
-    "magaza200-lk"
-   ],
+   "gorsel": ["dedemindeposu-ios", "magaza206-lk"],
    "kisa": {
     "tr": "tr",
     "en-US": "en",
