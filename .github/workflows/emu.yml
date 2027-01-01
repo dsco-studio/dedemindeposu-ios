@@ -8,7 +8,7 @@ jobs:
   dene:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    strategy: { fail-fast: false, matrix: { include: [ {is: cay-gl, kasa: cay-aab}, {is: cay-vk, kasa: cay-aab} ] } }
+    strategy: { fail-fast: false, matrix: { include: [ {is: hali-gl, kasa: hali-aab}, {is: hali-vk, kasa: hali-aab}, {is: lk-gl, kasa: lokum-aab}, {is: lk-vk, kasa: lokum-aab}, {is: uu-gl, kasa: ucteuc-aab}, {is: uu-vk, kasa: ucteuc-aab}, {is: vz-gl, kasa: vizir-aab}, {is: vz-vk, kasa: vizir-aab}, {is: pt-gl, kasa: pati-aab}, {is: pt-vk, kasa: pati-aab} ] } }
     steps:
       - uses: actions/checkout@v4
       - name: Paketi hazirla
