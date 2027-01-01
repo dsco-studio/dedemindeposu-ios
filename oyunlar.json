@@ -554,8 +554,8 @@
  "lokum": {
   "paket": "com.dsco.lokumustasi",
   "sonraki": {
-   "surum": "2.0.5",
-   "enaz_derleme": 38,
+   "surum": "2.0.6",
+   "enaz_derleme": 39,
    "gorsel": [
     "lokumustasi",
     "magaza200-lk"
