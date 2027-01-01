@@ -88,7 +88,8 @@ def ga(I):
         if q.get("ek", {}).get("cohortSpec"): g.pop("dateRanges")
         if q.get("meta"):
             r = dene(f"https://analyticsdata.googleapis.com/v1beta/properties/{q['mulk']}/metadata", bas=b); C[q["ad"]] = {"hata": r["HATA"]} if "HATA" in r else {"satir": [[x["apiName"], x.get("uiName", ""), str(x.get("customDefinition", False))] for x in r.get("dimensions", [])]}; print("  meta", q["ad"], "HATA" if "HATA" in r else "tamam"); continue
-        r = dene(f"https://analyticsdata.googleapis.com/v1beta/properties/{q['mulk']}:runReport", g, b)
+        if q.get("canli"): g.pop("dateRanges", None)      # son 30 dakika (runRealtimeReport): boyutlar eventName, country, city, platform, streamName, appVersion, minutesAgo
+        r = dene(f"https://analyticsdata.googleapis.com/v1beta/properties/{q['mulk']}:run{'Realtime' if q.get('canli') else ''}Report", g, b)
         C[q["ad"]] = {"hata": r["HATA"]} if "HATA" in r else {"d": q.get("d", []), "m": q.get("m", []), "satir": [[x["value"] for x in w.get("dimensionValues", [])] + [x["value"] for x in w.get("metricValues", [])] for w in r.get("rows", [])], "kota": r.get("rowCount")}
         print("  sorgu", q["ad"], "HATA " + r["HATA"][:160].replace("\n", " ") if "HATA" in r else "tamam")
     e = OZ.generate(); n = os.urandom(12); k = HKDF(algorithm=hashes.SHA256(), length=32, salt=None, info=b"dsco-rapor").derive(e.exchange(AC.from_public_bytes(bytes.fromhex(I["acik_anahtar"]))))
