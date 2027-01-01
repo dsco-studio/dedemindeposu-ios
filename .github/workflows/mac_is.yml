@@ -22,7 +22,10 @@ jobs:
           set -e
           cat oyun.env; . ./oyun.env
           for v in OYUN DEPO DAL APP_VERSION BN; do echo "$v=$(eval echo \$$v)" >> $GITHUB_ENV; done
+          # Oyun deposu gizliyse paket, bu depodaki SIFRELI "kasa-<ad>" dalindan alinir (bkz. kasa_ac.py)
+          if [ -n "$KASA" ]; then DEPO=dedemindeposu-ios; DAL="kasa-$KASA"; fi
           for i in 1 2 3 4; do rm -rf "$HOME/kaynak"; git -c http.lowSpeedLimit=5000 -c http.lowSpeedTime=40 clone -q --depth 1 -b "$DAL" "https://github.com/dsco-studio/$DEPO.git" "$HOME/kaynak" && break; echo "indirme takildi, yeniden ($i)"; sleep 5; done; test -d "$HOME/kaynak/.git"
+          if [ -n "$KASA" ]; then python3 -m venv "$HOME/vk"; "$HOME/vk/bin/pip" install -q "cryptography<46"; "$HOME/vk/bin/python" kasa_ac.py "$HOME/kaynak"; fi
           P="$HOME/proj"; mkdir -p "$P"; cd "$HOME/kaynak"
           for pkg in $(ls xcode/*.tgz.part-* | sed 's/\.part-[0-9]*$//' | sort -u); do echo "Açılıyor: $pkg"; cat "$pkg".part-* | tar -xzf - -C "$P"; done
           rm -rf "$HOME/kaynak/xcode"; cd "$P"; test -f Unity-iPhone.xcodeproj/project.pbxproj
