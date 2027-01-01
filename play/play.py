@@ -95,6 +95,20 @@ def ga(I):
     h = (e.public_key().public_bytes_raw() + n + AESGCM(k).encrypt(n, zlib.compress(json.dumps(C).encode(), 9), None)).hex()
     for i in range(0, len(h), 2000): print("SIFRELI " + h[i:i + 2000])
 
+def vital(I):
+    """Android vitals: cokme / yanit vermeme (Play Developer Reporting API, yalniz okur). Kayit herkese acik oldugu icin yanit sifreli basilir. {"sorgu":[{"ad","yol","govde"?}], "acik_anahtar"}"""
+    import zlib
+    from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey as OZ, X25519PublicKey as AC
+    from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    from cryptography.hazmat.primitives import hashes
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    t = belirtec(["https://www.googleapis.com/auth/playdeveloperreporting"]); b = {"Authorization": "Bearer " + t}; C = {}
+    for q in I["sorgu"]:
+        r = dene("https://playdeveloperreporting.googleapis.com/v1beta1/" + q["yol"], q.get("govde"), b); C[q["ad"]] = r; print("  sorgu", q["ad"], "HATA " + r["HATA"][:260].replace("\n", " ") if "HATA" in r else "tamam")
+    e = OZ.generate(); n = os.urandom(12); k = HKDF(algorithm=hashes.SHA256(), length=32, salt=None, info=b"dsco-rapor").derive(e.exchange(AC.from_public_bytes(bytes.fromhex(I["acik_anahtar"]))))
+    h = (e.public_key().public_bytes_raw() + n + AESGCM(k).encrypt(n, zlib.compress(json.dumps(C).encode(), 9), None)).hex()
+    for i in range(0, len(h), 2000): print("SIFRELI " + h[i:i + 2000])
+
 def uretim_dene(P, I):
     """Uretim izni var mi (hicbir sey yayinlanmaz): duzenleme acilir, uretim kanalina surum yazilir, yalniz DOGRULANIR ve duzenleme silinir."""
     for o in I["oyunlar"]:
@@ -293,6 +307,7 @@ if __name__ == "__main__":
     if I["islem"] == "firebase": firebase(oy); sys.exit()
     if I["islem"] == "olcum": olcum(I); sys.exit()
     if I["islem"] == "ga": ga(I); sys.exit()
+    if I["islem"] == "vital": vital(I); sys.exit()
     P = Play()
     if I["islem"] == "durum": durum(P, oy)
     if I["islem"] == "yorum": yorum(P, oy)
