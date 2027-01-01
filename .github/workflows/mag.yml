@@ -20,9 +20,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Hazirla
+        env: { ASC_KEY_P8: "${{ secrets.ASC_KEY_P8 }}" }      # yalniz sifreli paketi (kasa) acmak icin, yalniz bu adimda
         run: |
           IS=${{ matrix.is }}; O=${IS%%-*}; B=v3-webgl; case $O in hali) D=dedemindeposu;; cay) D=cayocagi;; uu) D=ucteuc; B=uu3-webgl;; vz) D=ucteuc; B=vz3-webgl;; lk) D=lokumustasi; B=lu3-webgl;; mg) D=ucteuc; B=misafir-webgl;; esac
-          git clone -q --depth 1 -b $B https://github.com/dsco-studio/$D.git oyun; git -C oyun log -1 --format=%s; ls oyun; nproc; free -g | head -2
+          # oyun depolari gizli: web paketi bu depodaki SIFRELI kasa-<oyun>-web dalindan alinir (bulutta gece/kasa/kasa.sh <depo> <dal> <oyun>-web); kasa yoksa acik dal denenir
+          if git ls-remote --exit-code https://github.com/dsco-studio/dedemindeposu-ios.git refs/heads/kasa-$O-web >/dev/null; then git clone -q --depth 1 -b kasa-$O-web https://github.com/dsco-studio/dedemindeposu-ios.git oyun; pip3 install -q "cryptography<46"; python3 kasa_ac.py oyun
+          else git clone -q --depth 1 -b $B https://github.com/dsco-studio/$D.git oyun; fi; git -C oyun log -1 --format=%s; ls oyun; nproc; free -g | head -2
           sudo mkdir -p /opt/npm-tools && sudo chown $USER /opt/npm-tools && cd /opt/npm-tools && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i --no-audit --no-fund playwright >/dev/null 2>&1; google-chrome --version
           case $IS in *-video-*|*-yatay-*) (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) >/dev/null 2>&1; ffmpeg -version | head -1;; esac
       - name: Cek
