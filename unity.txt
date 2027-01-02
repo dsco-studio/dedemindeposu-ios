@@ -1,0 +1,400 @@
+01-02 08:55:35.825   525  1829 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity} from uid 2000
+01-02 08:55:35.936   525   571 I ActivityManager: Start proc 4977:com.dsco.dedemindeposu/u0a167 for pre-top-activity {com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity}
+01-02 08:55:36.427   444   444 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+01-02 08:55:38.213  4977  4977 V Unity   : Context Type: GameActivity
+01-02 08:55:38.254  4977  5113 I Unity   : UnityApplication::CreateInstance
+01-02 08:55:38.255  4977  5113 I Unity   : GameActivity Package Version '4.4.0'
+01-02 08:55:38.267  4977  5113 I Unity   : Starting Game Loop
+01-02 08:55:38.304  4977  5113 I Unity   : Handle cmd APP_CMD_START(11)
+01-02 08:55:38.327  4977  5113 I Unity   : Handle cmd APP_CMD_RESUME(12)
+01-02 08:55:38.367  4977  5113 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 08:55:38.445  4977  5113 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 08:55:38.541  4977  5113 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+01-02 08:55:38.548  4977  5113 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+01-02 08:55:38.852  4977  5113 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+01-02 08:55:38.853  4977  5113 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+01-02 08:55:39.313  4977  5113 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~97qkKf9LRgCE27J8J2_mZg==/com.dsco.dedemindeposu-vyZdf5u8RTN9fzJGuacsNA==/base.apk"],nativeLibraryDirectories=[/data/app/~~97qkKf9LRgCE27J8J2_mZg==/com.dsco.dedemindeposu-vyZdf5u8RTN9fzJGuacsNA==/lib/arm, /data/app/~~97qkKf9LRgCE27J8J2_mZg==/com.dsco.dedemindeposu-vyZdf5u8RTN9fzJGuacsNA==/base.apk!/lib/armeabi-v7a, /system/lib]]
+01-02 08:55:39.339  4977  5113 I Unity   : SystemInfo CPU = x86-64 SSE3 SSE4.1 SSE4.2 AVX AVX2, Cores = 1, Memory = 5939mb
+01-02 08:55:39.339  4977  5113 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+01-02 08:55:39.343  4977  5113 I Unity   : ApplicationInfo 'com.dsco.dedemindeposu', Version '3.1.1', Min API Level '26', Target API Level '36'
+01-02 08:55:39.344  4977  5113 I Unity   : Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch, Version '6000.6.12f1 (ab2f669eaf9f)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'armeabi-v7a', Stripping 'Enabled'
+01-02 08:55:39.345  4977  5113 I Unity   : Device Model 'Google sdk_gphone_x86_64', OS 'Android OS 11 (API 30)'
+01-02 08:55:39.757  3030  4100 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 08:55:39.757  3030  4100 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 08:55:39.843   525   569 D ArtManagerInternalImpl: /data/misc/iorapd/com.dsco.dedemindeposu/52/com.unity3d.player.UnityPlayerGameActivity/compiled_traces/compiled_trace.pb doesn't exist
+01-02 08:55:39.844   525   569 I ActivityTaskManager: Displayed com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity: +2s781ms
+01-02 08:55:40.638  4977  5113 I chatty  : uid=10167(com.dsco.dedemindeposu) Unity Main Thre identical 1 line
+01-02 08:55:40.765  5290  5343 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+01-02 08:55:41.004  4977  5113 I Unity   : Company Name: D&S Co.
+01-02 08:55:41.004  4977  5113 I Unity   : Product Name: Piril Hali
+01-02 08:55:41.167  4977  5113 I chatty  : uid=10167(com.dsco.dedemindeposu) Unity Main Thre identical 2 lines
+01-02 08:55:41.189  4977  5113 I chatty  : uid=10167(com.dsco.dedemindeposu) Unity Main Thre identical 4 lines
+01-02 08:55:41.558  3030  3401 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 08:55:41.558  3030  3401 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 08:55:44.688  3030  3064 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 08:55:44.688  3030  3064 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 08:55:48.057  4977  5113 I Unity   :     HasWindow = 1, HasFocus = 0
+01-02 08:55:48.058  4977  5113 I Unity   : Handle cmd APP_CMD_WINDOW_RESIZED(3)
+01-02 08:55:48.061  4977  5113 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+01-02 08:55:48.062  4977  5113 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 08:55:48.064  4977  5113 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+01-02 08:55:48.081  4977  5113 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 08:55:49.767  5875  5904 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+01-02 08:55:54.328  4977  4977 I Unity   : PERDE|kuruldu 1
+01-02 08:55:54.328  4977  4977 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 08:55:54.328  4977  4977 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 08:55:54.328  4977  4977 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 08:55:54.328  4977  4977 I Unity   : PirilHali.PHAkici:PerdeKur(AndroidJavaObject)
+01-02 08:55:54.328  4977  4977 I Unity   : PirilHali.<>c__DisplayClass28_0:<Halka>b__0()
+01-02 08:55:54.328  4977  4977 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 08:55:54.328  4977  4977 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 08:55:54.328  4977  4977 I Unity   : 
+01-02 08:55:54.366  4977  5113 I Unity   : ACILIS|motor|5.35
+01-02 08:55:54.366  4977  5113 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 08:55:54.366  4977  5113 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 08:55:54.366  4977  5113 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 08:55:54.366  4977  5113 I Unity   : PirilHali.PHApp:Sure(String)
+01-02 08:55:54.366  4977  5113 I Unity   : PirilHali.<OnAcilis>d__35:MoveNext()
+01-02 08:55:54.366  4977  5113 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 08:55:54.366  4977  5113 I Unity   : 
+01-02 08:55:57.719  4977  4977 I Unity   : PERDE|halka
+01-02 08:55:57.719  4977  4977 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 08:55:57.719  4977  4977 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 08:55:57.719  4977  4977 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 08:55:57.719  4977  4977 I Unity   : PirilHali.<>c:<PerdeKur>b__29_1()
+01-02 08:55:57.719  4977  4977 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 08:55:57.719  4977  4977 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 08:55:57.719  4977  4977 I Unity   : 
+01-02 08:56:11.166  6203  6249 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+01-02 08:56:21.668   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4666038709299183616 seems implausible relative to expectedPresent 105275068652
+01-02 08:56:22.443   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8396929022394630144 seems implausible relative to expectedPresent 106033401955
+01-02 08:56:22.445   525   569 I ActivityTaskManager: Fully drawn com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity: +46s620ms
+01-02 08:56:24.643   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1773063474469928960 seems implausible relative to expectedPresent 108233401867
+01-02 08:56:24.695  4977  5113 I Unity   : ACILIS|resim|35.76
+01-02 08:56:24.695  4977  5113 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 08:56:24.695  4977  5113 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 08:56:24.695  4977  5113 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 08:56:24.695  4977  5113 I Unity   : PirilHali.PHApp:Sure(String)
+01-02 08:56:24.695  4977  5113 I Unity   : PirilHali.<OnAcilis>d__35:MoveNext()
+01-02 08:56:24.695  4977  5113 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 08:56:24.695  4977  5113 I Unity   : 
+01-02 08:56:26.944  4977  5113 I Unity   : ACILIS|kurulum|38.02
+01-02 08:56:26.944  4977  5113 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 08:56:26.944  4977  5113 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 08:56:26.944  4977  5113 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 08:56:26.944  4977  5113 I Unity   : PirilHali.PHApp:Sure(String)
+01-02 08:56:26.944  4977  5113 I Unity   : PirilHali.<OnAcilis>d__35:MoveNext()
+01-02 08:56:26.944  4977  5113 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 08:56:26.944  4977  5113 I Unity   : 
+01-02 08:56:30.394   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3472651315614580736 seems implausible relative to expectedPresent 113983401637
+01-02 08:56:31.414  4977  5113 W Unity   : Piril Hali IAP baglanti koptu: GooglePlayStore connection failed
+01-02 08:56:31.414  4977  5113 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 08:56:31.414  4977  5113 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 08:56:31.414  4977  5113 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 08:56:31.414  4977  5113 W Unity   : System.Action`1:Invoke(T)
+01-02 08:56:31.414  4977  5113 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:SendDisconnectionEvent(StoreConnectionFailureDescription)
+01-02 08:56:31.414  4977  5113 W Unity   : UnityEngine.Purchasing.<OnStoreConnectionFailed>d__12:MoveNext()
+01-02 08:56:31.414  4977  5113 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+01-02 08:56:31.414  4977  5113 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:OnStoreConnectionFailed(StoreConnectionFailureDescription)
+01-02 08:56:31.414  4977  5113 W Unity   : System.Action`1:Invoke(T)
+01-02 08:56:31.414  4977  5113 W Unity   : UnityEngine.Purchasing.BillingClientStateListener:HandleBillingSetupFinished(AndroidJavaObject)
+01-02 08:56:31.414  4977  5113 W Unity   : System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+01-02 08:56:31.414  4977  5113 W Unity   : System.Reflection.MethodBase:Invoke(Object, Object[])
+01-02 08:56:31.414  4977  5113 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, Object[])
+01-02 08:56:31.414  4977  5113 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, IntPtr)
+01-02 08:56:31.414  4977  5113 W Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 08:56:31.414  4977  5113 W Unity   : 
+01-02 08:57:24.368  4977  4977 I Unity   : PERDE|kalkti
+01-02 08:57:24.368  4977  4977 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 08:57:24.368  4977  4977 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 08:57:24.368  4977  4977 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 08:57:24.368  4977  4977 I Unity   : PirilHali.PHAkici:PerdeAl()
+01-02 08:57:24.368  4977  4977 I Unity   : PirilHali.<>c:<PerdeKur>b__29_0()
+01-02 08:57:24.368  4977  4977 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 08:57:24.368  4977  4977 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 08:57:24.368  4977  4977 I Unity   : 
+01-02 08:57:57.761  6679  6713 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 08:57:57.761  6679  6713 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:00:17.601  4977  5113 I Unity   : ACILIS|kapak|268.63
+01-02 09:00:17.601  4977  5113 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:00:17.601  4977  5113 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:00:17.601  4977  5113 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:00:17.601  4977  5113 I Unity   : PirilHali.PHApp:Sure(String)
+01-02 09:00:17.601  4977  5113 I Unity   : PirilHali.<BootCover>d__37:MoveNext()
+01-02 09:00:17.601  4977  5113 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 09:00:17.601  4977  5113 I Unity   : 
+01-02 09:00:21.300  4977  5113 I Unity   : ACILIS|sahne|272.37
+01-02 09:00:21.300  4977  5113 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:00:21.300  4977  5113 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:00:21.300  4977  5113 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:00:21.300  4977  5113 I Unity   : PirilHali.PHApp:Sure(String)
+01-02 09:00:21.300  4977  5113 I Unity   : PirilHali.<BootCover>d__37:MoveNext()
+01-02 09:00:21.300  4977  5113 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 09:00:21.300  4977  5113 I Unity   : 
+01-02 09:00:22.460   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2093770366089428992 seems implausible relative to expectedPresent 346050059021
+01-02 09:00:23.627   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7489140658788106240 seems implausible relative to expectedPresent 347216725641
+01-02 09:00:27.345  6679  6729 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:00:27.348  6679  6729 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:00:27.394   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3725218044276899840 seems implausible relative to expectedPresent 350983392157
+01-02 09:00:28.544   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8690868694277947392 seems implausible relative to expectedPresent 352133392111
+01-02 09:00:30.860   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1583797077622652928 seems implausible relative to expectedPresent 354450058685
+01-02 09:00:32.094   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6474506840435589120 seems implausible relative to expectedPresent 355683391969
+01-02 09:00:35.465   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3033132254059560960 seems implausible relative to expectedPresent 359050058501
+01-02 09:00:36.810   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7768619523678142464 seems implausible relative to expectedPresent 360400058447
+01-02 09:00:40.260   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5205589277164961792 seems implausible relative to expectedPresent 363850058309
+01-02 09:00:43.710   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1349060879919874048 seems implausible relative to expectedPresent 367300058171
+01-02 09:00:45.127   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6088797993908043776 seems implausible relative to expectedPresent 368716724781
+01-02 09:00:49.810   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7713321793972338688 seems implausible relative to expectedPresent 373400057927
+01-02 09:00:52.027   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 660061285697716224 seems implausible relative to expectedPresent 375616724505
+01-02 09:00:53.127   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5480021585546969088 seems implausible relative to expectedPresent 376716724461
+01-02 09:00:56.677   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1536854867488800768 seems implausible relative to expectedPresent 380266724319
+01-02 09:00:57.760   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6947713413552275456 seems implausible relative to expectedPresent 381350057609
+01-02 09:01:01.095   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2803911133667262464 seems implausible relative to expectedPresent 384683390809
+01-02 09:01:02.227   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7709717929863938048 seems implausible relative to expectedPresent 385816724097
+01-02 09:01:10.011   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4719081941951840256 seems implausible relative to expectedPresent 393600057119
+01-02 09:01:14.510   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 664333790314758144 seems implausible relative to expectedPresent 398100056939
+01-02 09:01:15.660   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3664392695956111360 seems implausible relative to expectedPresent 399250056893
+01-02 09:01:17.944   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1189793768778235904 seems implausible relative to expectedPresent 401533390135
+01-02 09:01:19.227   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6094539398815154176 seems implausible relative to expectedPresent 402816723417
+01-02 09:01:23.143   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3415243481361154048 seems implausible relative to expectedPresent 406733389927
+01-02 09:01:26.762   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2084034903590043648 seems implausible relative to expectedPresent 410350056449
+01-02 09:01:27.994   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6991981297874763776 seems implausible relative to expectedPresent 411583389733
+01-02 09:01:28.019  4977  5113 I Unity   : ACILIS|ana sayfa|339.09
+01-02 09:01:28.019  4977  5113 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:01:28.019  4977  5113 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:01:28.019  4977  5113 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:01:28.019  4977  5113 I Unity   : PirilHali.PHApp:Sure(String)
+01-02 09:01:28.019  4977  5113 I Unity   : PirilHali.<BootCover>d__37:MoveNext()
+01-02 09:01:28.019  4977  5113 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 09:01:28.019  4977  5113 I Unity   : 
+01-02 09:01:31.577   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4061988212367687680 seems implausible relative to expectedPresent 415166722923
+01-02 09:01:32.777   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8720895446299443200 seems implausible relative to expectedPresent 416366722875
+01-02 09:01:35.110   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1101622088805908480 seems implausible relative to expectedPresent 418700056115
+01-02 09:01:36.230   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6004378650768572416 seems implausible relative to expectedPresent 419816722737
+01-02 09:01:39.760   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2441118080852557824 seems implausible relative to expectedPresent 423350055929
+01-02 09:01:40.877   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7774633817922338816 seems implausible relative to expectedPresent 424466722551
+01-02 09:01:45.091  7201  7201 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+01-02 09:01:45.110   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5011078471846199296 seems implausible relative to expectedPresent 428700055715
+01-02 09:01:46.637  7310  7310 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:01:46.639  7310  7310 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:01:46.639  7310  7310 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:01:46.639  7310  7310 I AndroidRuntime: Using default boot image
+01-02 09:01:46.640  7310  7310 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:01:46.640  7310  7310 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:01:46.640  7310  7310 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:01:46.749  7310  7310 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:01:48.025  7310  7310 D AndroidRuntime: Shutting down VM
+01-02 09:01:48.572  7326  7326 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:01:48.578  7326  7326 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:01:48.578  7326  7326 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:01:48.578  7326  7326 I AndroidRuntime: Using default boot image
+01-02 09:01:48.578  7326  7326 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:01:48.578  7326  7326 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:01:48.578  7326  7326 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:01:48.699  7326  7326 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:01:49.924  7326  7326 D AndroidRuntime: Shutting down VM
+01-02 09:01:50.026   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5841671292297674752 seems implausible relative to expectedPresent 433616722185
+01-02 09:01:50.553  7345  7345 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:01:50.558  7345  7345 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:01:50.558  7345  7345 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:01:50.558  7345  7345 I AndroidRuntime: Using default boot image
+01-02 09:01:50.558  7345  7345 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:01:50.558  7345  7345 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:01:50.558  7345  7345 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:01:50.712  7345  7345 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:01:51.519  7345  7345 D AndroidRuntime: Shutting down VM
+01-02 09:01:52.110  7368  7368 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:01:52.112  7368  7368 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:01:52.112  7368  7368 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:01:52.112  7368  7368 I AndroidRuntime: Using default boot image
+01-02 09:01:52.113  7368  7368 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:01:52.113  7368  7368 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:01:52.113  7368  7368 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:01:52.256  7368  7368 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:01:53.159  7368  7368 D AndroidRuntime: Shutting down VM
+01-02 09:01:53.476   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2124902732887228416 seems implausible relative to expectedPresent 437050055381
+01-02 09:01:54.197  7402  7402 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:01:54.243  7402  7402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:01:54.243  7402  7402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:01:54.243  7402  7402 I AndroidRuntime: Using default boot image
+01-02 09:01:54.254  7402  7402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:01:54.254  7402  7402 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:01:54.257  7402  7402 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:01:54.395  7402  7402 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:01:55.557  7402  7402 D AndroidRuntime: Shutting down VM
+01-02 09:01:56.103  7430  7430 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:01:56.118  7430  7430 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:01:56.118  7430  7430 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:01:56.118  7430  7430 I AndroidRuntime: Using default boot image
+01-02 09:01:56.118  7430  7430 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:01:56.118  7430  7430 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:01:56.118  7430  7430 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:01:56.277  7430  7430 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:01:56.826   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1597165949310468096 seems implausible relative to expectedPresent 440416721913
+01-02 09:01:57.081  7430  7430 D AndroidRuntime: Shutting down VM
+01-02 09:01:57.700  7445  7445 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:01:57.702  7445  7445 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:01:57.702  7445  7445 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:01:57.702  7445  7445 I AndroidRuntime: Using default boot image
+01-02 09:01:57.702  7445  7445 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:01:57.702  7445  7445 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:01:57.702  7445  7445 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:01:57.858  7445  7445 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:01:58.161   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7114443661730906112 seems implausible relative to expectedPresent 441750055193
+01-02 09:01:58.688  7445  7445 D AndroidRuntime: Shutting down VM
+01-02 09:01:59.280  7460  7460 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:01:59.285  7460  7460 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:01:59.285  7460  7460 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:01:59.285  7460  7460 I AndroidRuntime: Using default boot image
+01-02 09:01:59.285  7460  7460 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:01:59.285  7460  7460 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:01:59.285  7460  7460 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:01:59.442  7460  7460 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:00.251  7460  7460 D AndroidRuntime: Shutting down VM
+01-02 09:02:00.821  7475  7475 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:00.823  7475  7475 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:00.823  7475  7475 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:00.823  7475  7475 I AndroidRuntime: Using default boot image
+01-02 09:02:00.823  7475  7475 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:00.823  7475  7475 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:00.823  7475  7475 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:00.905  7475  7475 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:01.716  7475  7475 D AndroidRuntime: Shutting down VM
+01-02 09:02:02.243   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5761439087005270016 seems implausible relative to expectedPresent 445833388363
+01-02 09:02:02.255  7490  7490 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:02.259  7490  7490 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:02.259  7490  7490 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:02.259  7490  7490 I AndroidRuntime: Using default boot image
+01-02 09:02:02.259  7490  7490 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:02.259  7490  7490 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:02.259  7490  7490 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:02.331  7490  7490 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:03.157  7490  7490 D AndroidRuntime: Shutting down VM
+01-02 09:02:03.683  7505  7505 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:03.686  7505  7505 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:03.686  7505  7505 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:03.686  7505  7505 I AndroidRuntime: Using default boot image
+01-02 09:02:03.686  7505  7505 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:03.686  7505  7505 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:03.686  7505  7505 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:03.776  7505  7505 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:04.010   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1693891219861536768 seems implausible relative to expectedPresent 447600054959
+01-02 09:02:04.460   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3555666569520480256 seems implausible relative to expectedPresent 448050054941
+01-02 09:02:04.580  7505  7505 D AndroidRuntime: Shutting down VM
+01-02 09:02:04.911   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5911397560907464704 seems implausible relative to expectedPresent 448500054923
+01-02 09:02:05.194  7520  7520 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:05.197  7520  7520 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:05.197  7520  7520 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:05.197  7520  7520 I AndroidRuntime: Using default boot image
+01-02 09:02:05.197  7520  7520 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:05.197  7520  7520 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:05.197  7520  7520 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:05.357  7520  7520 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:05.426   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7768544731117649920 seems implausible relative to expectedPresent 449016721569
+01-02 09:02:06.164  7520  7520 D AndroidRuntime: Shutting down VM
+01-02 09:02:06.697  7536  7536 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:06.714  7536  7536 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:06.714  7536  7536 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:06.714  7536  7536 I AndroidRuntime: Using default boot image
+01-02 09:02:06.714  7536  7536 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:06.714  7536  7536 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:06.714  7536  7536 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:06.829  7536  7536 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:07.635  7536  7536 D AndroidRuntime: Shutting down VM
+01-02 09:02:08.079   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 931559147869044736 seems implausible relative to expectedPresent 451666721463
+01-02 09:02:08.155  7551  7551 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:08.162  7551  7551 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:08.162  7551  7551 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:08.162  7551  7551 I AndroidRuntime: Using default boot image
+01-02 09:02:08.162  7551  7551 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:08.162  7551  7551 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:08.162  7551  7551 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:08.280  7551  7551 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:08.561   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2791666375179894784 seems implausible relative to expectedPresent 452150054777
+01-02 09:02:08.993   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5013807923562807296 seems implausible relative to expectedPresent 452583388093
+01-02 09:02:09.097  7551  7551 D AndroidRuntime: Shutting down VM
+01-02 09:02:09.477   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6933372831283544064 seems implausible relative to expectedPresent 453066721407
+01-02 09:02:09.635  7566  7566 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:09.640  7566  7566 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:09.640  7566  7566 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:09.640  7566  7566 I AndroidRuntime: Using default boot image
+01-02 09:02:09.640  7566  7566 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:09.640  7566  7566 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:09.642  7566  7566 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:09.791  7566  7566 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:09.960   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8908506305052803072 seems implausible relative to expectedPresent 453550054721
+01-02 09:02:10.597  7566  7566 D AndroidRuntime: Shutting down VM
+01-02 09:02:11.172  7581  7581 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:11.180  7581  7581 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:11.180  7581  7581 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:11.180  7581  7581 I AndroidRuntime: Using default boot image
+01-02 09:02:11.180  7581  7581 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:11.180  7581  7581 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:11.180  7581  7581 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:11.339  7581  7581 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:12.146  7581  7581 D AndroidRuntime: Shutting down VM
+01-02 09:02:12.293   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 609378820474011648 seems implausible relative to expectedPresent 455883387961
+01-02 09:02:12.760   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2589540945032642560 seems implausible relative to expectedPresent 456350054609
+01-02 09:02:12.766  7596  7596 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:12.768  7596  7596 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:12.768  7596  7596 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:12.768  7596  7596 I AndroidRuntime: Using default boot image
+01-02 09:02:12.768  7596  7596 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:12.768  7596  7596 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:12.768  7596  7596 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:12.855  7596  7596 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:13.243   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4601756745528770560 seems implausible relative to expectedPresent 456833387923
+01-02 09:02:13.660   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6778158580131430400 seems implausible relative to expectedPresent 457250054573
+01-02 09:02:13.673  7596  7596 D AndroidRuntime: Shutting down VM
+01-02 09:02:14.193   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8473769908625211392 seems implausible relative to expectedPresent 457783387885
+01-02 09:02:14.241  7611  7611 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:14.243  7611  7611 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:14.243  7611  7611 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:14.243  7611  7611 I AndroidRuntime: Using default boot image
+01-02 09:02:14.243  7611  7611 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:14.243  7611  7611 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:14.243  7611  7611 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:14.355  7611  7611 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:15.162  7611  7611 D AndroidRuntime: Shutting down VM
+01-02 09:02:15.686  7626  7626 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:15.688  7626  7626 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:15.688  7626  7626 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:15.688  7626  7626 I AndroidRuntime: Using default boot image
+01-02 09:02:15.688  7626  7626 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:15.688  7626  7626 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:15.689  7626  7626 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:15.791  7626  7626 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:16.510   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 394404892581560320 seems implausible relative to expectedPresent 460100054459
+01-02 09:02:16.596  7626  7626 D AndroidRuntime: Shutting down VM
+01-02 09:02:16.961   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2262105690791215104 seems implausible relative to expectedPresent 460550054441
+01-02 09:02:17.142  7641  7641 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:17.144  7641  7641 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:17.144  7641  7641 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:17.144  7641  7641 I AndroidRuntime: Using default boot image
+01-02 09:02:17.144  7641  7641 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:17.144  7641  7641 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:17.145  7641  7641 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:17.250  7641  7641 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:17.527   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4283256101299814400 seems implausible relative to expectedPresent 461116721085
+01-02 09:02:17.960   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6191755549768417280 seems implausible relative to expectedPresent 461550054401
+01-02 09:02:18.063  7641  7641 D AndroidRuntime: Shutting down VM
+01-02 09:02:18.426   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8568491327824592896 seems implausible relative to expectedPresent 462016721049
+01-02 09:02:18.698  7660  7660 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:18.700  7660  7660 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:18.700  7660  7660 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:18.700  7660  7660 I AndroidRuntime: Using default boot image
+01-02 09:02:18.706  7660  7660 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:18.706  7660  7660 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:18.706  7660  7660 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:18.860  7660  7660 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:19.667  7660  7660 D AndroidRuntime: Shutting down VM
+01-02 09:02:20.261  7678  7678 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:02:20.263  7678  7678 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:02:20.263  7678  7678 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:02:20.263  7678  7678 I AndroidRuntime: Using default boot image
+01-02 09:02:20.263  7678  7678 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:02:20.263  7678  7678 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:02:20.263  7678  7678 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:02:20.347  7678  7678 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:02:20.810   372   372 W BufferQueueLayer: [SurfaceView - com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 42449661457334272 seems implausible relative to expectedPresent 464400054287
+01-02 09:02:21.168  7678  7678 D AndroidRuntime: Shutting down VM

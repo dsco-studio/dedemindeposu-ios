@@ -1,0 +1,93 @@
+acilis com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity
+Starting: Intent { cmp=com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity }
+h01 188 ms pid 4977
+h02 1497 ms pid 4977
+h03 2182 ms pid 4977
+h04 2476 ms pid 4977
+h05 2883 ms pid 4977
+h06 4072 ms pid 4977
+h07 4859 ms pid 4977
+h08 5653 ms pid 4977
+h09 6652 ms pid 4977
+h10 7525 ms pid 4977
+h11 8425 ms pid 4977
+h12 9308 ms pid 4977
+h13 10090 ms pid 4977
+h14 10881 ms pid 4977
+h15 11854 ms pid 4977
+h16 12889 ms pid 4977
+h17 13649 ms pid 4977
+h18 14455 ms pid 4977
+h19 15272 ms pid 4977
+h20 15964 ms pid 4977
+h21 16904 ms pid 4977
+h22 17638 ms pid 4977
+h23 18364 ms pid 4977
+h24 19250 ms pid 4977
+h25 19931 ms pid 4977
+h26 20630 ms pid 4977
+h27 21113 ms pid 4977
+h28 21867 ms pid 4977
+h29 23839 ms pid 4977
+h30 25715 ms pid 4977
+h31 27651 ms pid 4977
+h32 29133 ms pid 4977
+h33 30858 ms pid 4977
+h34 32256 ms pid 4977
+a01 41782 ms pid 4977
+a02 51041 ms pid 4977
+a03 59547 ms pid 4977
+a04 69553 ms pid 4977
+a05 79715 ms pid 4977
+a06 89222 ms pid 4977
+a07 99162 ms pid 4977
+a08 108531 ms pid 4977
+a09 118340 ms pid 4977
+a10 126870 ms pid 4977
+a11 135514 ms pid 4977
+a12 144191 ms pid 4977
+a13 152779 ms pid 4977
+a14 161375 ms pid 4977
+a15 169756 ms pid 4977
+a16 178433 ms pid 4977
+a17 187133 ms pid 4977
+a18 195778 ms pid 4977
+a19 204403 ms pid 4977
+a20 213028 ms pid 4977
+a21 221660 ms pid 4977
+a22 230215 ms pid 4977
+a23 238867 ms pid 4977
+a24 247564 ms pid 4977
+a25 256152 ms pid 4977
+a26 264703 ms pid 4977
+a27 273435 ms pid 4977
+a28 282066 ms pid 4977
+a29 290294 ms pid 4977
+a30 299639 ms pid 4977
+a31 308839 ms pid 4977
+a32 318137 ms pid 4977
+a33 327171 ms pid 4977
+a34 336276 ms pid 4977
+a35 345531 ms pid 4977
+a36 354867 ms pid 4977
+ACILIS|motor|5.35
+ACILIS|resim|35.76
+ACILIS|kurulum|38.02
+ACILIS|kapak|268.63
+ACILIS|sahne|272.37
+ACILIS|ana sayfa|339.09
+ev 368125 ms pid 4977
+boy 540x1200
+o1 369458 ms pid 4977
+b1 418093 ms pid 4977
+b2 464978 ms pid 4977
+b3 511784 ms pid 4977
+b4 526897 ms pid 4977
+b5 537975 ms pid 4977
+n1 555959 ms pid 4977
+n2 557093 ms pid 4977
+g0 572910 ms pid 4977
+g1 584625 ms pid 4977
+g2 589246 ms pid 4977
+g5 603049 ms pid 4977
+    mResumedActivity: ActivityRecord{d7e07e1 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t8}
