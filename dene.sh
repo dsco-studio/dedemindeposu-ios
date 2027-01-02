@@ -5,10 +5,31 @@ adb(){ timeout 90 "$(command -v /usr/local/lib/android/sdk/platform-tools/adb ||
 ( "$(type -P adb)" logcat -v time > cik/canli.txt 2>&1 & )
 ( while true; do echo "$(date +%T) $(free -m | awk 'NR==2{print "bos",$7,"kullanilan",$3}') $(ps -eo rss,comm --sort=-rss | awk 'NR==2{print int($1/1024),$2}')"; sleep 2; done > cik/ev_bellek.txt 2>&1 & )      # bulut makinesinin bellegi: sanal telefon bellek yetmedigi icin mi kapaniyor      # canli gunluk: cokmeden onceki son satirlar kalir
 adb shell wm size 540x1200; adb shell wm density 210; sleep 3; adb shell settings put global window_animation_scale 0; adb logcat -c
-EK=""; [ "$API" = gl ] && EK='-e unity -force-gles30'
+EK=""; case $API in gl|ag) EK='-e unity -force-gles30';; esac
+[ "$API" = ag ] && { adb shell svc wifi disable; adb shell svc data disable; sleep 4; echo "ag kapali: $(adb shell ping -c1 -W2 8.8.8.8 2>&1 | tail -1)" >> cik/sonuc.txt; }
 AK=$(adb shell cmd package resolve-activity --brief $PAKET | tail -1 | tr -d '\r'); echo "acilis $AK" >> cik/sonuc.txt; T0=$(date +%s%N); adb shell am start -n "$AK" $EK | tee -a cik/sonuc.txt
 cek(){ local t=$(( ($(date +%s%N)-T0)/1000000 )); adb exec-out screencap -p > cik/$1.png; echo "$1 $t ms pid $(adb shell pidof $PAKET)" >> cik/sonuc.txt; }
-if [ "$API" = gl ]; then sleep 9; adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; if adb shell cat /sdcard/u.xml 2>/dev/null | grep -q 'hardware requirements'; then echo UYARI >> cik/sonuc.txt; adb shell input tap 430 660; fi; fi
+if [ "$API" = gl ] || [ "$API" = ag ]; then sleep 9; adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; if adb shell cat /sdcard/u.xml 2>/dev/null | grep -q 'hardware requirements'; then echo UYARI >> cik/sonuc.txt; adb shell input tap 430 660; fi; fi
+if [ "$API" = ag ]; then   # 2 Oca 2027: internetsiz ilk acilis: reklam/onay baslayamaz; internet gelince kendiliginden baslamali. Sonra gun ileri alinir: oyun one gelince ana sayfa yenilenip gunun hediyesi acilmali.
+  bekle(){ for i in $(seq 1 60); do adb logcat -d -s Unity | grep -q 'ACILIS|ana sayfa' && break; sleep 5; done; sleep ${1:-12}; }
+  say(){ adb logcat -d > l.txt; echo "SAY $1 | onay $(grep -c 'UserMessagingPlatform' l.txt) | reklam istegi $(grep -c 'sent from a test device' l.txt) | UMP uyari $(grep -c 'UMP' l.txt) | cokme $(grep -cE 'FATAL EXCEPTION|signal 11|signal 6' l.txt)" | tee -a cik/sonuc.txt; }
+  case $OYUN in hali) OK=ph2_;; cay) OK=co1_;; esac
+  bekle 25; cek ilk; say ilk_internetsiz; adb root | tee -a cik/sonuc.txt; sleep 5; adb wait-for-device; adb shell am force-stop $PAKET; sleep 3
+  F=/data/data/$PAKET/shared_prefs/$PAKET.v2.playerprefs.xml; adb pull $F p.xml; cp p.xml cik/once.xml
+  OK=$OK python3 - <<'P'
+import re,os
+o=os.environ['OK']; s=open('p.xml',encoding='utf-8').read()
+for k,v in {o+'level':6,o+'tut':0x7fffffff}.items():
+    s=re.sub(r'\s*<int name="%s" value="[^"]*" ?/>'%k,'',s); s=s.replace('</map>','    <int name="%s" value="%d" />\n</map>'%(k,v))
+open('p.xml','w',encoding='utf-8').write(s)
+P
+  U=$(adb shell stat -c %u:%g $F | tr -d '\r'); adb push p.xml $F; adb shell chown $U $F; adb shell chmod 660 $F; adb shell restorecon $F
+  adb logcat -c; adb shell am start -n "$AK" -e unity -force-gles30; bekle 25; cek ev1; say ev_internetsiz; adb shell input keyevent 4; sleep 4; cek ev2; sleep 20; say ev_internetsiz2
+  adb shell svc wifi enable; adb shell svc data enable; echo "AG ACILDI $(( ($(date +%s%N)-T0)/1000000 )) ms" >> cik/sonuc.txt; for i in 1 2 3 4 5 6 7 8 9 10; do sleep 9; say agli$i; done; cek ev3
+  adb shell input keyevent 3; sleep 4; cek arka; G=$(adb shell date +%s | tr -d '\r'); adb shell settings put global auto_time 0; adb shell date @$((G+86400)) | tee -a cik/sonuc.txt
+  adb shell monkey -p $PAKET -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; for i in 1 2 3 4 5; do sleep 3; cek ertesi$i; done; adb shell dumpsys activity activities | grep -m1 -i mResumedActivity | tee -a cik/sonuc.txt; say ertesi
+  adb logcat -d > cik/log.txt; grep -E " Ads |Unity|UserMessaging|AndroidRuntime|FATAL" cik/log.txt | tail -500 > cik/unity.txt; gzip -9 cik/log.txt; exit 0
+fi
 if [ "$API" = reklam2 ]; then   # Pati: reklam acikken ana ekrana cikilip oyuna simgeden donulurse perde takiliyor mu; ikinci turda reklami kapatma denemesi
   bekle(){ for i in $(seq 1 60); do adb logcat -d -s Unity | grep -q 'ACILIS|ana sayfa' && break; sleep 5; done; sleep ${1:-12}; }
   D(){ adb shell input tap $((540*$1/1000)) $((1200*$2/1000)); }
