@@ -1,0 +1,4 @@
+hortum1 0
+firca1 82
+kazan 260
+son 392
