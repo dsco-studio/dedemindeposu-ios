@@ -56,6 +56,9 @@ def beyanlar(a):
     for i in call('GET',f"/v1/apps/{a['id']}/appInfos")['data']:
         y=(call('GET',f"/v1/appInfos/{i['id']}/ageRatingDeclaration",sert=False) or {}).get('data')
         if y: print('  yas beyani',i['attributes'].get('appStoreState'),{k:v for k,v in y['attributes'].items() if v not in (None,False,'NONE')},'bos:',[k for k,v in y['attributes'].items() if v is None])
+def yasbak(o):
+    """Yalniz okur: yas ve icerik beyani, bos kalan sorular (Apple: 12 Ocak 2027'ye kadar yeni sorular yanitlanmali)."""
+    a=app(o['paket']); beyanlar(a) if a else print('  kayit yok')
 def hazirla(o):
     a=durum(o)
     if not a: sys.exit(1)
@@ -515,5 +518,5 @@ def etkinlikgonder(o):
     yaz('reviewSubmissions',r,{'submitted':True}); print('  INCELEMEYE GONDERILDI',r)
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
-    if I['islem'] not in ('durum','surumler','yorum','aday','cokme') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'aday':aday,'etkinlik':etkinlik,'etkinlikdurum':etkinlikdurum,'etkinlikgonder':etkinlikgonder,'ozel':ozel,'ozeldurum':ozeldurum,'ozelgonder':ozelgonder,'derleme':derleme,'durum':durum,'yorum':yorum,'cokme':cokme,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    if I['islem'] not in ('durum','surumler','yorum','aday','cokme','yasbak') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
+    {'yasbak':yasbak,'aday':aday,'etkinlik':etkinlik,'etkinlikdurum':etkinlikdurum,'etkinlikgonder':etkinlikgonder,'ozel':ozel,'ozeldurum':ozeldurum,'ozelgonder':ozelgonder,'derleme':derleme,'durum':durum,'yorum':yorum,'cokme':cokme,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
