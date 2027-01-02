@@ -14,6 +14,7 @@ const {chromium}=require(process.env.PW||'/opt/npm-tools/node_modules/playwright
    else if(k==='atla'){ if(!v) await adim(1); const n=Math.round(x[0]*10); for(let i=0;i<n;i++) await p.evaluate(()=>window.__adim(100)); }
    else if(k==='kareler'){ if(!v) await adim(1); const [ad,sn,ara,ad_ms]=x; const ms=ad_ms||50; let m=0,t=0,son=-9; while(t<sn){ await p.evaluate(q=>window.__adim(q),ms); t+=ms/1000; if(t-son>=ara){ son=t; await cek(ad+'_'+String(m++).padStart(3,'0')); } } console.log(ad,m,((Date.now()-T0)/1000).toFixed(0)+' sn'); }
    else if(k==='git') await adim(Math.round(x[0]*FPS));
+   else if(k==='bekle'){ await p.waitForTimeout(x[0]*1000); }
    else if(k==='kayit'){ if(x[0]){ await p.evaluate(()=>{window.__cizme=false;}); await adim(1); ff=require('child_process').spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-c:v','mjpeg','-framerate',String(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','14','-pix_fmt','yuv420p',path.join(cik,x[0]+'.mp4')],{stdio:['pipe','inherit','inherit']}); kn=0; } else { const f=ff; ff=null; await new Promise(r=>{f.on('close',r); f.stdin.end();}); await p.evaluate(()=>{window.__cizme=true;}); console.log('kayit bitti',kn,'kare',((Date.now()-T0)/1000).toFixed(0)+' sn'); } }
    else if(k==='isaret'){ console.log('ISARET',x[0],kn); fs.appendFileSync(path.join(cik,'isaret.txt'),x[0]+' '+kn+'\n'); }
    else if(k==='tik'){ await p.mouse.move(x[0]*W,x[1]*H); await p.mouse.down(); await adim(3); await p.mouse.up(); await adim(2); }
