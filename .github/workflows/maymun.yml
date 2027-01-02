@@ -25,7 +25,7 @@ jobs:
         run: |
           git clone -q --depth 1 -b kasa-web-$O https://github.com/dsco-studio/dedemindeposu-ios.git web; pip3 install -q "cryptography<46"; python3 kasa_ac.py web; rm -rf web/.git
       - name: Kos
-        env: { ARG: "${{ matrix.i.arg }}", EN: "${{ matrix.i.en }}", BOY: "${{ matrix.i.boy }}", EK: "${{ matrix.i.ek }}", SURE: "${{ matrix.i.sure }}", ARA: "${{ matrix.i.ara }}" }
+        env: { ARG: "${{ matrix.i.arg }}", EN: "${{ matrix.i.en }}", BOY: "${{ matrix.i.boy }}", EK: "${{ matrix.i.ek }}", SURE: "${{ matrix.i.sure }}", ARA: "${{ matrix.i.ara }}", GERI: "${{ matrix.i.geri }}", GUN: "${{ matrix.i.gun }}" }
         run: |
           npm i --silent --no-save playwright@1.56.0 >/dev/null 2>&1; export PW=$PWD/node_modules/playwright
           node kos.js web cik.txt "$ARG" $EN $BOY || true; echo "@@BAS"; cat cik.txt; echo "@@SON"
