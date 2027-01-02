@@ -1,0 +1,38 @@
+acilis com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity
+Starting: Intent { cmp=com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity (has extras) }
+UYARI
+h01 11761 ms pid 4525
+h02 12460 ms pid 4525
+h03 13021 ms pid 4525
+h04 13696 ms pid 4525
+h05 14491 ms pid 4525
+h06 15225 ms pid 4525
+h07 15770 ms pid 4525
+h08 16160 ms pid 4525
+h09 16529 ms pid 4525
+h10 16997 ms pid 4525
+h11 17346 ms pid 4525
+h12 17719 ms pid 4525
+h13 18415 ms pid 4525
+h14 20016 ms pid 4525
+h15 22549 ms pid 4525
+h16 23775 ms pid 4525
+h17 24308 ms pid 4525
+h18 25026 ms pid 4525
+h19 26413 ms pid 4525
+h20 27050 ms pid 4525
+h21 27657 ms pid 4525
+h22 28158 ms pid 4525
+h23 28520 ms pid 4525
+h24 28933 ms pid 4525
+h25 29315 ms pid 4525
+h26 29726 ms pid 4525
+h27 30190 ms pid 4525
+h28 30605 ms pid 4525
+h29 30999 ms pid 4525
+h30 31403 ms pid 4525
+h31 32431 ms pid 4525
+h32 43462 ms pid 
+h33 139952 ms pid 
+h34 139971 ms pid 
+SANAL TELEFON COKTU a01
