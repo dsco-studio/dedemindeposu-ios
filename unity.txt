@@ -1,0 +1,233 @@
+01-02 10:01:43.139   527  1883 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity (has extras)} from uid 0
+01-02 10:01:43.190   527   576 I ActivityManager: Start proc 6219:com.dsco.cayocagi/u0a167 for pre-top-activity {com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity}
+01-02 10:01:44.260  6219  6219 V Unity   : Context Type: GameActivity
+01-02 10:01:44.285  6219  6289 I Unity   : UnityApplication::CreateInstance
+01-02 10:01:44.287  6219  6289 I Unity   : GameActivity Package Version '4.4.0'
+01-02 10:01:44.293  6219  6289 I Unity   : Starting Game Loop
+01-02 10:01:44.300  6219  6289 I Unity   : Handle cmd APP_CMD_START(11)
+01-02 10:01:44.307  6219  6289 I Unity   : Handle cmd APP_CMD_RESUME(12)
+01-02 10:01:44.344  6219  6289 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 10:01:44.477  6219  6289 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 10:01:44.687  6219  6289 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+01-02 10:01:44.785  6219  6289 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+01-02 10:01:44.916   527   574 D ArtManagerInternalImpl: /data/misc/iorapd/com.dsco.cayocagi/54/com.unity3d.player.UnityPlayerGameActivity/compiled_traces/compiled_trace.pb doesn't exist
+01-02 10:01:44.918   527   574 I ActivityTaskManager: Displayed com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity: +1s770ms
+01-02 10:01:45.152  6219  6289 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+01-02 10:01:45.157  6219  6289 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+01-02 10:01:45.597  6219  6289 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~ap5rnznRWFNtBSt9mSdHHQ==/com.dsco.cayocagi-ge_zwp_nc-We2YmHxq3f2A==/base.apk"],nativeLibraryDirectories=[/data/app/~~ap5rnznRWFNtBSt9mSdHHQ==/com.dsco.cayocagi-ge_zwp_nc-We2YmHxq3f2A==/lib/arm, /data/app/~~ap5rnznRWFNtBSt9mSdHHQ==/com.dsco.cayocagi-ge_zwp_nc-We2YmHxq3f2A==/base.apk!/lib/armeabi-v7a, /system/lib]]
+01-02 10:01:45.605  6219  6289 I Unity   : SystemInfo CPU = x86-64 SSE3 SSE4.1 SSE4.2 AVX AVX2, Cores = 1, Memory = 5939mb
+01-02 10:01:45.606  6219  6289 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+01-02 10:01:45.607  6219  6289 I Unity   : ApplicationInfo 'com.dsco.cayocagi', Version '3.1.0', Min API Level '26', Target API Level '36'
+01-02 10:01:45.607  6219  6289 I Unity   : Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch, Version '6000.6.12f1 (ab2f669eaf9f)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'armeabi-v7a', Stripping 'Enabled'
+01-02 10:01:45.608  6219  6289 I Unity   : Device Model 'Google sdk_gphone_x86_64', OS 'Android OS 11 (API 30)'
+01-02 10:01:46.140  6219  6289 I chatty  : uid=10167(com.dsco.cayocagi) Unity Main Thre identical 14 lines
+01-02 10:01:46.362  6219  6289 I Unity   : Company Name: D&S Co.
+01-02 10:01:46.362  6219  6289 I Unity   : Product Name: Cay Ocagi
+01-02 10:01:48.156   454  6215 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.dsco.cayocagi/54/com.unity3d.player.UnityPlayerGameActivity/raw_traces/1798884108156173787.perfetto_trace.pb
+01-02 10:01:48.364  6219  6289 I Unity   :     HasWindow = 1, HasFocus = 0
+01-02 10:01:48.366  6219  6289 I Unity   : Handle cmd APP_CMD_WINDOW_RESIZED(3)
+01-02 10:01:48.367  6219  6289 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+01-02 10:01:48.368  6219  6289 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+01-02 10:01:48.369  6219  6289 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 10:01:48.378  6219  6289 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 10:01:50.649  6219  6289 I Unity   : ACILIS|motor|2.05
+01-02 10:01:50.649  6219  6289 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:01:50.649  6219  6289 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:01:50.649  6219  6289 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:01:50.649  6219  6289 I Unity   : CayOcagi.COApp:Sure(String)
+01-02 10:01:50.649  6219  6289 I Unity   : CayOcagi.<OnAcilis>d__38:MoveNext()
+01-02 10:01:50.649  6219  6289 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 10:01:50.649  6219  6289 I Unity   : 
+01-02 10:01:50.825  6219  6219 I Unity   : PERDE|kuruldu 1
+01-02 10:01:50.825  6219  6219 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:01:50.825  6219  6219 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:01:50.825  6219  6219 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:01:50.825  6219  6219 I Unity   : CayOcagi.COAkici:PerdeKur(AndroidJavaObject)
+01-02 10:01:50.825  6219  6219 I Unity   : CayOcagi.<>c__DisplayClass28_0:<Halka>b__0()
+01-02 10:01:50.825  6219  6219 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 10:01:50.825  6219  6219 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 10:01:50.825  6219  6219 I Unity   : 
+01-02 10:01:52.980   527   574 I ActivityTaskManager: Fully drawn com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity: +9s841ms
+01-02 10:01:53.824  6219  6219 I Unity   : PERDE|halka
+01-02 10:01:53.824  6219  6219 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:01:53.824  6219  6219 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:01:53.824  6219  6219 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:01:53.824  6219  6219 I Unity   : CayOcagi.<>c:<PerdeKur>b__29_1()
+01-02 10:01:53.824  6219  6219 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 10:01:53.824  6219  6219 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 10:01:53.824  6219  6219 I Unity   : 
+01-02 10:01:54.226  6219  6289 I Unity   : ACILIS|resim|5.68
+01-02 10:01:54.226  6219  6289 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:01:54.226  6219  6289 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:01:54.226  6219  6289 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:01:54.226  6219  6289 I Unity   : CayOcagi.COApp:Sure(String)
+01-02 10:01:54.226  6219  6289 I Unity   : CayOcagi.<OnAcilis>d__38:MoveNext()
+01-02 10:01:54.226  6219  6289 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 10:01:54.226  6219  6289 I Unity   : 
+01-02 10:01:57.267  6219  6289 I Unity   : ACILIS|kurulum|8.74
+01-02 10:01:57.267  6219  6289 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:01:57.267  6219  6289 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:01:57.267  6219  6289 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:01:57.267  6219  6289 I Unity   : CayOcagi.COApp:Sure(String)
+01-02 10:01:57.267  6219  6289 I Unity   : CayOcagi.<OnAcilis>d__38:MoveNext()
+01-02 10:01:57.267  6219  6289 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 10:01:57.267  6219  6289 I Unity   : 
+01-02 10:01:57.976  6219  6289 W Unity   : Cay Ocagi IAP baglanti koptu: GooglePlayStore connection failed
+01-02 10:01:57.976  6219  6289 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:01:57.976  6219  6289 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:01:57.976  6219  6289 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:01:57.976  6219  6289 W Unity   : System.Action`1:Invoke(T)
+01-02 10:01:57.976  6219  6289 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:SendDisconnectionEvent(StoreConnectionFailureDescription)
+01-02 10:01:57.976  6219  6289 W Unity   : UnityEngine.Purchasing.<OnStoreConnectionFailed>d__12:MoveNext()
+01-02 10:01:57.976  6219  6289 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+01-02 10:01:57.976  6219  6289 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:OnStoreConnectionFailed(StoreConnectionFailureDescription)
+01-02 10:01:57.976  6219  6289 W Unity   : System.Action`1:Invoke(T)
+01-02 10:01:57.976  6219  6289 W Unity   : UnityEngine.Purchasing.BillingClientStateListener:HandleBillingSetupFinished(AndroidJavaObject)
+01-02 10:01:57.976  6219  6289 W Unity   : System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+01-02 10:01:57.976  6219  6289 W Unity   : System.Reflection.MethodBase:Invoke(Object, Object[])
+01-02 10:01:57.976  6219  6289 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, Object[])
+01-02 10:01:57.976  6219  6289 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, IntPtr)
+01-02 10:01:57.976  6219  6289 W Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 10:01:57.976  6219  6289 W Unity   : 
+01-02 10:01:58.451  6219  6289 I Unity   : ACILIS|kapak|9.92
+01-02 10:01:58.451  6219  6289 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:01:58.451  6219  6289 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:01:58.451  6219  6289 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:01:58.451  6219  6289 I Unity   : CayOcagi.COApp:Sure(String)
+01-02 10:01:58.451  6219  6289 I Unity   : CayOcagi.<Acilis>d__40:MoveNext()
+01-02 10:01:58.451  6219  6289 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 10:01:58.451  6219  6289 I Unity   : 
+01-02 10:02:00.922  6219  6289 I Unity   : ACILIS|sahne|12.39
+01-02 10:02:00.922  6219  6289 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:00.922  6219  6289 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:00.922  6219  6289 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:00.922  6219  6289 I Unity   : CayOcagi.COApp:Sure(String)
+01-02 10:02:00.922  6219  6289 I Unity   : CayOcagi.<Acilis>d__40:MoveNext()
+01-02 10:02:00.922  6219  6289 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 10:02:00.922  6219  6289 I Unity   : 
+01-02 10:02:03.952  6219  6219 I Unity   : PERDE|kalkti
+01-02 10:02:03.952  6219  6219 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:03.952  6219  6219 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:03.952  6219  6219 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:03.952  6219  6219 I Unity   : CayOcagi.COAkici:PerdeAl()
+01-02 10:02:03.952  6219  6219 I Unity   : CayOcagi.<>c__DisplayClass28_0:<Halka>b__0()
+01-02 10:02:03.952  6219  6219 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 10:02:03.952  6219  6219 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 10:02:03.952  6219  6219 I Unity   : 
+01-02 10:02:28.276  6219  6289 I Unity   : ACILIS|ana sayfa|39.71
+01-02 10:02:28.276  6219  6289 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:28.276  6219  6289 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:28.276  6219  6289 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:28.276  6219  6289 I Unity   : CayOcagi.COApp:Sure(String)
+01-02 10:02:28.276  6219  6289 I Unity   : CayOcagi.<Acilis>d__40:MoveNext()
+01-02 10:02:28.276  6219  6289 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 10:02:28.276  6219  6289 I Unity   : 
+01-02 10:02:29.767  6219  6384 D UserMessagingPlatform: Stored info not exists: IABTCF_TCString
+01-02 10:02:29.767  6219  6384 D UserMessagingPlatform: Stored info not exists: IABGPP_HDR_GppString
+01-02 10:02:29.767  6219  6384 D UserMessagingPlatform: Stored info not exists: IABGPP_GppSID
+01-02 10:02:29.767  6219  6384 D UserMessagingPlatform: Stored info not exists: IABUSPrivacy_String
+01-02 10:02:29.929  6219  6384 W UserMessagingPlatform: Metrics reporting URL is not set yet.
+01-02 10:02:29.929  6219  6219 W UserMessagingPlatform: Error making request.
+01-02 10:02:30.050  6219  6289 W Unity   : Cay Ocagi UMP: Error making request.
+01-02 10:02:30.050  6219  6289 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:30.050  6219  6289 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:30.050  6219  6289 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:30.050  6219  6289 W Unity   : CayOcagi.<>c__DisplayClass40_0:<IzinIste>b__1()
+01-02 10:02:30.050  6219  6289 W Unity   : CayOcagi.COReklamBekci:Update()
+01-02 10:02:30.050  6219  6289 W Unity   : 
+01-02 10:02:30.103  6219  6219 W UserMessagingPlatform: No available form can be built.
+01-02 10:02:30.678  6219  6289 W Unity   : Cay Ocagi UMP form: No available form can be built.
+01-02 10:02:30.678  6219  6289 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:30.678  6219  6289 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:30.678  6219  6289 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:30.678  6219  6289 W Unity   : CayOcagi.<>c__DisplayClass40_1:<IzinIste>b__3()
+01-02 10:02:30.678  6219  6289 W Unity   : CayOcagi.COReklamBekci:Update()
+01-02 10:02:30.678  6219  6289 W Unity   : 
+01-02 10:02:55.906  6447  6447 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 10:02:55.916  6447  6447 I AndroidRuntime: Using default boot image
+01-02 10:02:55.916  6447  6447 I AndroidRuntime: Leaving lock profiling enabled
+01-02 10:02:56.045  6447  6447 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 10:02:56.084  6447  6447 D AndroidRuntime: Shutting down VM
+01-02 10:03:24.241  6219  6706 D UserMessagingPlatform: Stored info not exists: IABTCF_TCString
+01-02 10:03:24.241  6219  6706 D UserMessagingPlatform: Stored info not exists: IABGPP_HDR_GppString
+01-02 10:03:24.241  6219  6706 D UserMessagingPlatform: Stored info not exists: IABGPP_GppSID
+01-02 10:03:24.241  6219  6706 D UserMessagingPlatform: Stored info not exists: IABUSPrivacy_String
+01-02 10:03:24.395  6219  6706 D UserMessagingPlatform: Action[write]: {"UMP_eids":"95406012"}
+01-02 10:03:24.396  6219  6706 D UserMessagingPlatform: Writing to storage: [UMP_eids] 95406012
+01-02 10:03:24.404  6219  6706 D UserMessagingPlatform: Action[write]: {"UMP_consentModeValues":"4444","IABTCF_CmpSdkID":300,"IABTCF_gdprApplies":0}
+01-02 10:03:24.404  6219  6706 D UserMessagingPlatform: Writing to storage: [UMP_consentModeValues] 4444
+01-02 10:03:24.404  6219  6706 D UserMessagingPlatform: Writing to storage: [IABTCF_CmpSdkID] 300
+01-02 10:03:24.404  6219  6706 D UserMessagingPlatform: Writing to storage: [IABTCF_gdprApplies] 0
+01-02 10:03:24.411  6219  6706 D UserMessagingPlatform: Action[write]: {"UMP_cdd":"ChM3OTE3NjMxNjY1MjYyMzgyNTcyEgwI7Zbj2QYQmLDwiQE="}
+01-02 10:03:24.411  6219  6706 D UserMessagingPlatform: Writing to storage: [UMP_cdd] ChM3OTE3NjMxNjY1MjYyMzgyNTcyEgwI7Zbj2QYQmLDwiQE=
+01-02 10:03:30.457  6219  6219 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1128)
+01-02 10:03:31.621  6219  7024 I Ads     : This request is sent from a test device.
+01-02 10:03:31.813  6219  7024 I Ads     : This request is sent from a test device.
+01-02 10:03:32.011  6219  6784 W Ads     : Not retrying to fetch app settings
+01-02 10:03:32.807  6219  6219 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02:1116)
+01-02 10:03:33.011  6219  6988 I Ads     : SDK version: afma-sdk-a-v263305000.263305000.0
+01-02 10:03:33.011  6219  6988 I Ads     : HTTP timeout: 60000 milliseconds.
+01-02 10:03:33.062  6219  6787 I Ads     : SDK version: afma-sdk-a-v263305000.263305000.0
+01-02 10:03:33.063  6219  6787 I Ads     : HTTP timeout: 60000 milliseconds.
+01-02 10:03:41.111  6219  6219 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1128)
+01-02 10:03:50.719  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:50.719  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:50.719  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:50.726  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:50.726  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:50.726  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:50.977  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:50.977  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:50.977  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:50.988  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:50.988  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:50.988  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:52.223  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:52.223  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:52.223  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:52.265  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:52.266  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:03:52.266  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:04:57.556  7284  7284 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 10:04:57.558  7284  7284 I AndroidRuntime: Using default boot image
+01-02 10:04:57.558  7284  7284 I AndroidRuntime: Leaving lock profiling enabled
+01-02 10:04:57.770  7284  7284 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 10:04:57.792  7284  7284 D AndroidRuntime: Shutting down VM
+01-02 10:04:58.863  6219  6289 I Unity   : Handle cmd APP_CMD_PAUSE(14)
+01-02 10:04:59.657  6219  6289 W UnityNotifications: No custom_notification_android_activity found, attempting to find app activity class
+01-02 10:04:59.766  6219  6289 I Unity   : Handle cmd APP_CMD_LOST_FOCUS(8)
+01-02 10:04:59.770  6219  6289 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 10:04:59.877  6219  6289 I Unity   : Handle cmd APP_CMD_TERM_WINDOW(2)
+01-02 10:04:59.985  6219  7312 D UnityNotifications: Checking for invalid notification IDs still hanging around
+01-02 10:05:01.256  6219  6289 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 10:05:01.259  6219  6289 I Unity   : Handle cmd APP_CMD_LOW_MEMORY(10)
+01-02 10:05:01.263  6219  6289 I Unity   : Handle cmd APP_CMD_STOP(15)
+01-02 10:05:01.263  6219  6289 I Unity   : Handle cmd APP_CMD_SAVE_STATE(13)
+01-03 10:05:02.267  7342  7342 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-03 10:05:02.270  7342  7342 I AndroidRuntime: Using default boot image
+01-03 10:05:02.286  7342  7342 I AndroidRuntime: Leaving lock profiling enabled
+01-03 10:05:02.556  7342  7342 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+01-03 10:05:02.625   527  1913 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity} from uid 0
+01-03 10:05:02.671  6219  6289 I Unity   : Handle cmd APP_CMD_START(11)
+01-03 10:05:02.702  6219  6289 I Unity   : Handle cmd APP_CMD_RESUME(12)
+01-03 10:05:02.805  6219  6289 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-03 10:05:02.901  6219  6289 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+01-03 10:05:02.905   527   574 D ArtManagerInternalImpl: /data/misc/iorapd/com.dsco.cayocagi/54/com.unity3d.player.UnityPlayerGameActivity/compiled_traces/compiled_trace.pb doesn't exist
+01-03 10:05:02.910  7342  7342 I AndroidRuntime: VM exiting with result code 0.
+01-03 10:05:03.356  6219  6289 I Unity   :     HasWindow = 1, HasFocus = 0
+01-03 10:05:03.356  6219  6289 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+01-03 10:05:03.358  6219  6289 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+01-03 10:05:03.360  6219  6289 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-03 10:05:03.738  6219  7024 I Ads     : This request is sent from a test device.
+01-03 10:05:03.784  6219  7024 I Ads     : This request is sent from a test device.
+01-03 10:05:03.889  6219  7489 W Ads     : Not retrying to fetch app settings
+01-03 10:05:04.050  6219  7477 I Ads     : SDK version: afma-sdk-a-v263305000.263305000.0
+01-03 10:05:04.050  6219  7477 I Ads     : HTTP timeout: 60000 milliseconds.
+01-03 10:05:04.089  6219  7502 I Ads     : SDK version: afma-sdk-a-v263305000.263305000.0
+01-03 10:05:04.089  6219  7502 I Ads     : HTTP timeout: 60000 milliseconds.
+01-03 10:05:14.758  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:14.758  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:14.758  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:14.780  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:14.780  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:14.780  6219  6219 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
