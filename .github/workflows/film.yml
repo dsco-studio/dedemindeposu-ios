@@ -1,0 +1,36 @@
+# Oyunun web derlemesini sanal saatle kare kare oynatip kisa film kaydi alir (tanitim videolari). sen/<is>.json senaryodur; push ile calisir.
+name: Kisa film
+on:
+  push:
+    branches: [film]
+permissions: { contents: write }
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs: { isler: "${{ steps.l.outputs.isler }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "isler=$(cat isler.json)" >> $GITHUB_OUTPUT
+  cek:
+    needs: liste
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy: { fail-fast: false, matrix: { is: "${{ fromJson(needs.liste.outputs.isler) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Web derlemesini ac
+        env: { ASC_KEY_P8: "${{ secrets.ASC_KEY_P8 }}" }      # yalniz sifreli paketi (kasa) acmak icin, yalniz bu adimda
+        run: |
+          IS=${{ matrix.is }}; O=${IS%%_*}
+          git clone -q --depth 1 -b kasa-web-$O https://github.com/dsco-studio/dedemindeposu-ios.git web; pip3 install -q "cryptography<46"; python3 kasa_ac.py web; rm -rf web/.git
+      - name: Filmi cek
+        run: |
+          npm i --silent --no-save playwright@1.56.0 >/dev/null 2>&1; export PW=$PWD/node_modules/playwright
+          which ffmpeg google-chrome || (sudo apt-get update -q; sudo apt-get install -y -q ffmpeg)
+          time node kisa_kayit.js web sen/${{ matrix.is }}.json; ls -la cik
+      - name: Sonucu koy
+        if: always()
+        run: |
+          mkdir -p cik; cd cik; git init -q -b film-${{ matrix.is }}; git add -A; git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "film ${{ matrix.is }} ${{ github.run_number }}"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" film-${{ matrix.is }}
