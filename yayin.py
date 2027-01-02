@@ -456,7 +456,54 @@ def ozelgonder(o):
     if call('GET',f'/v1/reviewSubmissions/{r}/items',params={'limit':50})['data']: print('  DUR: gonderimde baska oge var',r); sys.exit(1)
     for x,v in V: yeni('reviewSubmissionItems',{},{'reviewSubmission':ref('reviewSubmissions',r),'appCustomProductPageVersion':ref('appCustomProductPageVersions',v['id'])}); print('  eklendi',x['attributes']['name'])
     yaz('reviewSubmissions',r,{'submitted':True}); print('  INCELEMEYE GONDERILDI',r)
+# ---------------- uygulama ici etkinlikler (App Store "In-App Events") ----------------
+def _etkinlikler(a): return (call('GET',f"/v1/apps/{a['id']}/appEvents",params={'limit':50}) or {}).get('data',[])
+def etkinlikdurum(o):
+    """Etkinliklerin durumu, takvimi, dilleri ve gorselleri (yalniz okur)."""
+    a=app(o['paket']); L=_etkinlikler(a); print('  etkinlik',len(L))
+    for e in L:
+        t=e['attributes']; print('  ETKINLIK',e['id'],repr(t.get('referenceName')),t.get('eventState'),t.get('badge'),t.get('deepLink'),t.get('purpose'),t.get('priority'),'| takvim',[(q.get('publishStart'),q.get('eventStart'),q.get('eventEnd'),len(q.get('territories') or [])) for q in t.get('territorySchedules') or []])
+        for l in call('GET',f"/v1/appEvents/{e['id']}/localizations",params={'limit':50})['data']:
+            g=[(q['attributes'].get('appEventAssetType'),(q['attributes'].get('assetDeliveryState') or {}).get('state')) for q in call('GET',f"/v1/appEventLocalizations/{l['id']}/appEventScreenshots")['data']]; print('     ',l['attributes']['locale'],repr(l['attributes'].get('name')),g)
+def _etkgorsel(dosya,tip,lid):
+    d=open(dosya,'rb').read(); x=yeni('appEventScreenshots',{'fileName':os.path.basename(dosya),'fileSize':len(d),'appEventAssetType':tip},{'appEventLocalization':ref('appEventLocalizations',lid)})['data']
+    for q in x['attributes']['uploadOperations']: requests.request(q['method'],q['url'],headers={h['name']:h['value'] for h in q.get('requestHeaders',[])},data=d[q['offset']:q['offset']+q['length']]).raise_for_status()
+    yaz('appEventScreenshots',x['id'],{'uploaded':True})
+def etkinlik(o):
+    """Etkinlik taslagini kurar/gunceller: istek.dal (bu acik depoda) icindeki etkinlik.json + gorseller; istek.takvim varsa [yayin, basla, bitis]. INCELEMEYE GONDERMEZ."""
+    import subprocess
+    a=app(o['paket']); subprocess.run(['rm','-rf','etk_gorsel']); subprocess.run(['git','clone','-q','--depth','1','-b',I['dal'],'https://github.com/dsco-studio/dedemindeposu-ios.git','etk_gorsel'],check=True); P=json.load(open('etk_gorsel/etkinlik.json',encoding='utf-8'))[o['ad']]
+    for l,d in P['diller'].items(): assert len(d['ad'])<=30 and len(d['kisa'])<=50 and len(d['uzun'])<=120,('UZUN',l)
+    t=dict(badge=P['rozet'],deepLink=P['link'],purchaseRequirement='NO_COST_ASSOCIATED',primaryLocale='en-GB',priority='HIGH',purpose='APPROPRIATE_FOR_ALL_USERS')
+    if I.get('takvim'): y,b,s=I['takvim']; t['territorySchedules']=[{'territories':sorted(k for k,v in ulkeler().items() if v),'publishStart':y,'eventStart':b,'eventEnd':s}]
+    e=next((x for x in _etkinlikler(a) if x['attributes'].get('referenceName')==P['ref']),None)
+    if e and e['attributes'].get('eventState') not in ('DRAFT','READY_FOR_REVIEW','REJECTED'): print('  DUR: etkinlik duzenlenemez',e['attributes'].get('eventState')); return
+    if not e: e=yeni('appEvents',dict(t,referenceName=P['ref']),{'app':ref('apps',a['id'])})['data']; print('  kuruldu',e['id'])
+    else: yaz('appEvents',e['id'],t); print('  guncellendi',e['id'])
+    ll={q['attributes']['locale']:q for q in call('GET',f"/v1/appEvents/{e['id']}/localizations",params={'limit':50})['data']}
+    for l,d in P['diller'].items():
+        m={'name':d['ad'],'shortDescription':d['kisa'],'longDescription':d['uzun']}
+        if l in ll: yaz('appEventLocalizations',ll[l]['id'],m); lid=ll[l]['id']
+        else:
+            q=yeni('appEventLocalizations',dict(m,locale=l),{'appEvent':ref('appEvents',e['id'])},sert=False)
+            if not q: print('  DIL EKLENEMEDI',l); continue
+            lid=q['data']['id']
+        var=call('GET',f'/v1/appEventLocalizations/{lid}/appEventScreenshots')['data']
+        for f,tip in ((P['kart'],'EVENT_CARD'),(P['ayrinti'],'EVENT_DETAILS_PAGE')):
+            f='etk_gorsel/'+f; v=[q for q in var if q['attributes'].get('appEventAssetType')==tip]
+            if len(v)==1 and v[0]['attributes'].get('fileSize')==os.path.getsize(f) and (v[0]['attributes'].get('assetDeliveryState') or {}).get('state')!='FAILED': continue
+            for q in v: call('DELETE',f"/v1/appEventScreenshots/{q['id']}")
+            _etkgorsel(f,tip,lid); print('  gorsel',l,tip)
+    time.sleep(40); etkinlikdurum(o)
+def etkinlikgonder(o):
+    """Hazir etkinligi AYRI bir gonderimle incelemeye yollar (surumden bagimsiz)."""
+    a=app(o['paket']); E=[e for e in _etkinlikler(a) if e['attributes'].get('eventState') in ('READY_FOR_REVIEW','DRAFT','REJECTED') and e['attributes'].get('territorySchedules')]; print('  hazir',[(e['attributes']['referenceName'],e['attributes']['eventState']) for e in E])
+    if not E: return
+    ac=call('GET','/v1/reviewSubmissions',params={'filter[app]':a['id'],'filter[platform]':'IOS','filter[state]':'READY_FOR_REVIEW'})['data']; r=ac[0]['id'] if ac else yeni('reviewSubmissions',{'platform':'IOS'},{'app':ref('apps',a['id'])})['data']['id']
+    if call('GET',f'/v1/reviewSubmissions/{r}/items',params={'limit':50})['data']: print('  DUR: gonderimde baska oge var',r); sys.exit(1)
+    for e in E: yeni('reviewSubmissionItems',{},{'reviewSubmission':ref('reviewSubmissions',r),'appEvent':ref('appEvents',e['id'])}); print('  eklendi',e['attributes']['referenceName'])
+    yaz('reviewSubmissions',r,{'submitted':True}); print('  INCELEMEYE GONDERILDI',r)
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
     if I['islem'] not in ('durum','surumler','yorum','aday') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'aday':aday,'ozel':ozel,'ozeldurum':ozeldurum,'ozelgonder':ozelgonder,'derleme':derleme,'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    {'aday':aday,'etkinlik':etkinlik,'etkinlikdurum':etkinlikdurum,'etkinlikgonder':etkinlikgonder,'ozel':ozel,'ozeldurum':ozeldurum,'ozelgonder':ozelgonder,'derleme':derleme,'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
