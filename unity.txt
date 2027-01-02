@@ -1,0 +1,400 @@
+01-02 09:46:40.951  2714  3125 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+01-02 09:46:40.951  2714  3125 E BugleRcsEngine: 	at libcore.io.Linux.open(Native Method)
+01-02 09:46:40.951  2714  3125 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:46:40.951  2714  3125 E BugleRcsEngine: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+01-02 09:46:40.951  2714  3125 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:46:40.951  2714  3125 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+01-02 09:46:42.914   781  4742 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+01-02 09:46:42.914   781  4742 E BackupHelper: 	at libcore.io.Linux.open(Native Method)
+01-02 09:46:42.914   781  4742 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:46:42.914   781  4742 E BackupHelper: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+01-02 09:46:42.914   781  4742 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:46:42.914   781  4742 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+01-02 09:46:44.204  4705  4781 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+01-02 09:46:44.748  2936  3458 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:46:44.748  2936  3458 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:46:44.871   524  2463 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity (has extras)} from uid 2000
+01-02 09:46:45.007   524   569 I ActivityManager: Start proc 4850:com.dsco.lokumustasi/u0a167 for pre-top-activity {com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity}
+01-02 09:46:47.806  4850  4850 V Unity   : Context Type: GameActivity
+01-02 09:46:47.904  4850  5064 I Unity   : UnityApplication::CreateInstance
+01-02 09:46:47.905  4850  5064 I Unity   : GameActivity Package Version '4.4.0'
+01-02 09:46:47.945  4850  5064 I Unity   : Starting Game Loop
+01-02 09:46:47.957  4850  5064 I Unity   : Handle cmd APP_CMD_START(11)
+01-02 09:46:47.967  4850  5064 I Unity   : Handle cmd APP_CMD_RESUME(12)
+01-02 09:46:47.981  4850  5064 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:46:48.025  4850  5064 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:46:48.095  4850  5064 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+01-02 09:46:48.096  4850  5064 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+01-02 09:46:48.229   524   567 D ArtManagerInternalImpl: /data/misc/iorapd/com.dsco.lokumustasi/41/com.unity3d.player.UnityPlayerGameActivity/compiled_traces/compiled_trace.pb doesn't exist
+01-02 09:46:48.229   524   567 I ActivityTaskManager: Displayed com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity: +3s357ms
+01-02 09:46:48.450   441   441 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+01-02 09:46:48.645  4850  5064 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+01-02 09:46:48.646  4850  5064 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+01-02 09:46:48.975  4850  5064 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~IXJWcDnZO-sEMtfGB9ieJQ==/com.dsco.lokumustasi-47d1GF6JRJo4SWD1XkQ9PA==/base.apk"],nativeLibraryDirectories=[/data/app/~~IXJWcDnZO-sEMtfGB9ieJQ==/com.dsco.lokumustasi-47d1GF6JRJo4SWD1XkQ9PA==/lib/arm, /data/app/~~IXJWcDnZO-sEMtfGB9ieJQ==/com.dsco.lokumustasi-47d1GF6JRJo4SWD1XkQ9PA==/base.apk!/lib/armeabi-v7a, /system/lib]]
+01-02 09:46:48.996  4850  5064 I Unity   : SystemInfo CPU = x86-64 SSE3 SSE4.1 SSE4.2 AVX AVX2, Cores = 1, Memory = 5939mb
+01-02 09:46:48.997  4850  5064 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+01-02 09:46:48.999  4850  5064 I Unity   : ApplicationInfo 'com.dsco.lokumustasi', Version '2.1.0', Min API Level '26', Target API Level '36'
+01-02 09:46:49.003  4850  5064 I Unity   : Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch, Version '6000.6.12f1 (ab2f669eaf9f)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'armeabi-v7a', Stripping 'Enabled'
+01-02 09:46:49.005  4850  5064 I Unity   : Device Model 'Google sdk_gphone_x86_64', OS 'Android OS 11 (API 30)'
+01-02 09:46:49.239  2936  3115 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:46:49.239  2936  3115 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:46:50.088   450  4845 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.dsco.lokumustasi/41/com.unity3d.player.UnityPlayerGameActivity/raw_traces/1798883210015184786.perfetto_trace.pb
+01-02 09:46:50.779  4850  5064 I Unity   : Company Name: D&S Co.
+01-02 09:46:50.779  4850  5064 I Unity   : Product Name: Lokum Ustası
+01-02 09:46:51.177  5367  5411 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+01-02 09:46:51.425  2936  3115 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:46:51.425  2936  3115 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:46:53.264  2936  3115 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:46:53.264  2936  3115 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:46:54.051  5599  5599 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:46:54.063  5599  5599 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:46:54.063  5599  5599 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:46:54.063  5599  5599 I AndroidRuntime: Using default boot image
+01-02 09:46:54.063  5599  5599 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:46:54.063  5599  5599 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:46:54.063  5599  5599 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:46:54.200  5599  5599 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-02 09:46:55.256  5599  5599 D AndroidRuntime: Shutting down VM
+01-02 09:46:55.804  5657  5657 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:46:55.819  5657  5657 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:46:55.819  5657  5657 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:46:55.819  5657  5657 I AndroidRuntime: Using default boot image
+01-02 09:46:55.819  5657  5657 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:46:55.819  5657  5657 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:46:55.819  5657  5657 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:46:55.856  5637  5669 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+01-02 09:46:55.955  5657  5657 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:46:55.960  5657  5657 D AndroidRuntime: Shutting down VM
+01-02 09:46:55.966  5657  5720 I AndroidRuntime: NOTE: attach of thread 'Binder:5657_1' failed
+01-02 09:46:58.890  4850  5064 I Unity   :     HasWindow = 1, HasFocus = 0
+01-02 09:46:58.891  4850  5064 I Unity   : Handle cmd APP_CMD_WINDOW_RESIZED(3)
+01-02 09:46:58.894  4850  5064 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+01-02 09:46:58.895  4850  5064 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+01-02 09:46:58.895  4850  5064 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:46:58.910  4850  5064 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:46:58.911  4850  5064 I Unity   : Handle cmd APP_CMD_LOST_FOCUS(8)
+01-02 09:46:58.912  4850  5064 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:46:58.913  4850  5064 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:46:58.913  4850  5064 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+01-02 09:47:03.147  4850  4850 I Unity   : PERDE|kuruldu 1
+01-02 09:47:03.147  4850  4850 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:47:03.147  4850  4850 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:47:03.147  4850  4850 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:47:03.147  4850  4850 I Unity   : LUAkici:PerdeKur(AndroidJavaObject)
+01-02 09:47:03.147  4850  4850 I Unity   : <>c__DisplayClass28_0:<Halka>b__0()
+01-02 09:47:03.147  4850  4850 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:47:03.147  4850  4850 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:47:03.147  4850  4850 I Unity   : 
+01-02 09:47:06.114   524   567 I ActivityTaskManager: Fully drawn com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity: +21s242ms
+01-02 09:47:06.141  4850  4850 I Unity   : PERDE|halka
+01-02 09:47:06.141  4850  4850 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:47:06.141  4850  4850 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:47:06.141  4850  4850 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:47:06.141  4850  4850 I Unity   : <>c:<PerdeKur>b__29_1()
+01-02 09:47:06.141  4850  4850 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:47:06.141  4850  4850 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:47:06.141  4850  4850 I Unity   : 
+01-02 09:47:07.406  4850  5064 W UnityNotifications: No custom_notification_android_activity found, attempting to find app activity class
+01-02 09:47:56.045  4850  5064 W Unity   : Lokum Ustasi: magaza baglantisi koptu
+01-02 09:47:56.045  4850  5064 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:47:56.045  4850  5064 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:47:56.045  4850  5064 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:47:56.045  4850  5064 W Unity   : System.Action`1:Invoke(T)
+01-02 09:47:56.045  4850  5064 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:SendDisconnectionEvent(StoreConnectionFailureDescription)
+01-02 09:47:56.045  4850  5064 W Unity   : UnityEngine.Purchasing.<OnStoreConnectionFailed>d__12:MoveNext()
+01-02 09:47:56.045  4850  5064 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+01-02 09:47:56.045  4850  5064 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:OnStoreConnectionFailed(StoreConnectionFailureDescription)
+01-02 09:47:56.045  4850  5064 W Unity   : System.Action`1:Invoke(T)
+01-02 09:47:56.045  4850  5064 W Unity   : UnityEngine.Purchasing.BillingClientStateListener:HandleBillingSetupFinished(AndroidJavaObject)
+01-02 09:47:56.045  4850  5064 W Unity   : System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+01-02 09:47:56.045  4850  5064 W Unity   : System.Reflection.MethodBase:Invoke(Object, Object[])
+01-02 09:47:56.045  4850  5064 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, Object[])
+01-02 09:47:56.045  4850  5064 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, IntPtr)
+01-02 09:47:56.045  4850  5064 W Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:47:56.045  4850  5064 W Unity   : 
+01-02 09:47:56.059  4850  5064 W Unity   : Lokum Ustasi: urunler alinamadi: Product Service couldn't execute its task, store connection state: Disconnected
+01-02 09:47:56.059  4850  5064 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:47:56.059  4850  5064 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:47:56.059  4850  5064 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Action`1:Invoke(T)
+01-02 09:47:56.059  4850  5064 W Unity   : <Baglan>d__29:MoveNext()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+01-02 09:47:56.059  4850  5064 W Unity   : LUIAP:Baglan()
+01-02 09:47:56.059  4850  5064 W Unity   : <Init>d__15:MoveNext()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(Task`1)
+01-02 09:47:56.059  4850  5064 W Unity   : <Sync>d__17:MoveNext()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(Task`1)
+01-02 09:47:56.059  4850  5064 W Unity   : <Upload>d__18:MoveNext()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:47:56.059  4850  5064 W Unity   : Unity.Services.CloudSave.Internal.<SaveAsync>d__17:MoveNext()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:47:56.059  4850  5064 W Unity   : Unity.Services.CloudSave.Internal.<SaveAsync>d__8:MoveNext()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:47:56.059  4850  5064 W Unity   : Unity.Services.CloudSave.Internal.<SaveWithErrorHandlingAsync>d__9:MoveNext()
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:47:56.059  4850  5064 W Unity   : System.Runtime.CompilerServices.Mo
+01-02 09:47:58.302  4850  4850 I Unity   : PERDE|kalkti
+01-02 09:47:58.302  4850  4850 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:47:58.302  4850  4850 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:47:58.302  4850  4850 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:47:58.302  4850  4850 I Unity   : LUAkici:PerdeAl()
+01-02 09:47:58.302  4850  4850 I Unity   : <>c__DisplayClass28_0:<Halka>b__0()
+01-02 09:47:58.302  4850  4850 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:47:58.302  4850  4850 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:47:58.302  4850  4850 I Unity   : 
+01-02 09:48:28.634  2936  3115 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:48:28.634  2936  3115 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:51:19.150  2936  5347 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:51:19.150  2936  5347 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:51:36.772  6840  6840 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:51:36.774  6840  6840 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:51:36.774  6840  6840 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:51:36.774  6840  6840 I AndroidRuntime: Using default boot image
+01-02 09:51:36.774  6840  6840 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:51:36.774  6840  6840 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:51:36.774  6840  6840 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:51:36.878  6840  6840 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:51:36.891  6840  6840 D AndroidRuntime: Shutting down VM
+01-02 09:51:45.761  6863  6863 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:51:45.766  6863  6863 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:51:45.767  6863  6863 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:51:45.767  6863  6863 I AndroidRuntime: Using default boot image
+01-02 09:51:45.767  6863  6863 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:51:45.767  6863  6863 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:51:45.767  6863  6863 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:51:45.865  6863  6863 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:51:45.878  6863  6863 D AndroidRuntime: Shutting down VM
+01-02 09:51:56.976  2936  3206 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:51:56.976  2936  3206 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:52:03.058   524  1759 W ActivityTaskManager: Force removing ActivityRecord{6dd2639 u0 com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity t9 f}}: app died, no saved state
+01-02 09:52:06.301   524  1889 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity (has extras)} from uid 0
+01-02 09:52:06.312   524   569 I ActivityManager: Start proc 7129:com.dsco.lokumustasi/u0a167 for pre-top-activity {com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity}
+01-02 09:52:06.921  7129  7129 V Unity   : Context Type: GameActivity
+01-02 09:52:06.942  7129  7195 I Unity   : UnityApplication::CreateInstance
+01-02 09:52:06.943  7129  7195 I Unity   : GameActivity Package Version '4.4.0'
+01-02 09:52:06.950  7129  7195 I Unity   : Starting Game Loop
+01-02 09:52:06.955  7129  7195 I Unity   : Handle cmd APP_CMD_START(11)
+01-02 09:52:06.965  7129  7195 I Unity   : Handle cmd APP_CMD_RESUME(12)
+01-02 09:52:07.064  7129  7195 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:52:07.193  7129  7195 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:52:07.225  7129  7195 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+01-02 09:52:07.226  7129  7195 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+01-02 09:52:07.315   524   567 D ArtManagerInternalImpl: /data/misc/iorapd/com.dsco.lokumustasi/41/com.unity3d.player.UnityPlayerGameActivity/compiled_traces/compiled_trace.pb doesn't exist
+01-02 09:52:07.316   524   567 I ActivityTaskManager: Displayed com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity: +1s13ms
+01-02 09:52:07.408  7129  7195 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+01-02 09:52:07.408  7129  7195 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+01-02 09:52:07.703  7129  7195 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~IXJWcDnZO-sEMtfGB9ieJQ==/com.dsco.lokumustasi-47d1GF6JRJo4SWD1XkQ9PA==/base.apk"],nativeLibraryDirectories=[/data/app/~~IXJWcDnZO-sEMtfGB9ieJQ==/com.dsco.lokumustasi-47d1GF6JRJo4SWD1XkQ9PA==/lib/arm, /data/app/~~IXJWcDnZO-sEMtfGB9ieJQ==/com.dsco.lokumustasi-47d1GF6JRJo4SWD1XkQ9PA==/base.apk!/lib/armeabi-v7a, /system/lib]]
+01-02 09:52:07.708  7129  7195 I Unity   : SystemInfo CPU = x86-64 SSE3 SSE4.1 SSE4.2 AVX AVX2, Cores = 1, Memory = 5939mb
+01-02 09:52:07.709  7129  7195 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+01-02 09:52:07.710  7129  7195 I Unity   : ApplicationInfo 'com.dsco.lokumustasi', Version '2.1.0', Min API Level '26', Target API Level '36'
+01-02 09:52:07.710  7129  7195 I Unity   : Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch, Version '6000.6.12f1 (ab2f669eaf9f)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'armeabi-v7a', Stripping 'Enabled'
+01-02 09:52:07.711  7129  7195 I Unity   : Device Model 'Google sdk_gphone_x86_64', OS 'Android OS 11 (API 30)'
+01-02 09:52:08.156  7129  7195 I chatty  : uid=10167(com.dsco.lokumustasi) Unity Main Thre identical 14 lines
+01-02 09:52:08.439  7129  7195 I Unity   : Company Name: D&S Co.
+01-02 09:52:08.439  7129  7195 I Unity   : Product Name: Lokum Ustası
+01-02 09:52:10.332  7129  7195 I Unity   :     HasWindow = 1, HasFocus = 0
+01-02 09:52:10.332  7129  7195 I Unity   : Handle cmd APP_CMD_WINDOW_RESIZED(3)
+01-02 09:52:10.334  7129  7195 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+01-02 09:52:10.334  7129  7195 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+01-02 09:52:10.335  7129  7195 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:52:10.342  7129  7195 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:52:11.308   441   441 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+01-02 09:52:11.317   450  7125 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.dsco.lokumustasi/41/com.unity3d.player.UnityPlayerGameActivity/raw_traces/1798883531317345820.perfetto_trace.pb
+01-02 09:52:13.242  7129  7129 I Unity   : PERDE|kuruldu 1
+01-02 09:52:13.242  7129  7129 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:52:13.242  7129  7129 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:52:13.242  7129  7129 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:52:13.242  7129  7129 I Unity   : LUAkici:PerdeKur(AndroidJavaObject)
+01-02 09:52:13.242  7129  7129 I Unity   : <>c__DisplayClass28_0:<Halka>b__0()
+01-02 09:52:13.242  7129  7129 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:52:13.242  7129  7129 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:52:13.242  7129  7129 I Unity   : 
+01-02 09:52:15.890   524   567 I ActivityTaskManager: Fully drawn com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity: +9s589ms
+01-02 09:52:16.252  7129  7129 I Unity   : PERDE|halka
+01-02 09:52:16.252  7129  7129 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:52:16.252  7129  7129 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:52:16.252  7129  7129 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:52:16.252  7129  7129 I Unity   : <>c:<PerdeKur>b__29_1()
+01-02 09:52:16.252  7129  7129 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:52:16.252  7129  7129 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:52:16.252  7129  7129 I Unity   : 
+01-02 09:52:17.098  7129  7195 W UnityNotifications: No custom_notification_android_activity found, attempting to find app activity class
+01-02 09:52:49.614  7129  7195 W Unity   : Lokum Ustasi: magaza baglantisi koptu
+01-02 09:52:49.614  7129  7195 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:52:49.614  7129  7195 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:52:49.614  7129  7195 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:52:49.614  7129  7195 W Unity   : System.Action`1:Invoke(T)
+01-02 09:52:49.614  7129  7195 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:SendDisconnectionEvent(StoreConnectionFailureDescription)
+01-02 09:52:49.614  7129  7195 W Unity   : UnityEngine.Purchasing.<OnStoreConnectionFailed>d__12:MoveNext()
+01-02 09:52:49.614  7129  7195 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+01-02 09:52:49.614  7129  7195 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:OnStoreConnectionFailed(StoreConnectionFailureDescription)
+01-02 09:52:49.614  7129  7195 W Unity   : System.Action`1:Invoke(T)
+01-02 09:52:49.614  7129  7195 W Unity   : UnityEngine.Purchasing.BillingClientStateListener:HandleBillingSetupFinished(AndroidJavaObject)
+01-02 09:52:49.614  7129  7195 W Unity   : System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+01-02 09:52:49.614  7129  7195 W Unity   : System.Reflection.MethodBase:Invoke(Object, Object[])
+01-02 09:52:49.614  7129  7195 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, Object[])
+01-02 09:52:49.614  7129  7195 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, IntPtr)
+01-02 09:52:49.614  7129  7195 W Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:52:49.614  7129  7195 W Unity   : 
+01-02 09:52:49.628  7129  7195 W Unity   : Lokum Ustasi: urunler alinamadi: Product Service couldn't execute its task, store connection state: Disconnected
+01-02 09:52:49.628  7129  7195 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:52:49.628  7129  7195 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:52:49.628  7129  7195 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Action`1:Invoke(T)
+01-02 09:52:49.628  7129  7195 W Unity   : <Baglan>d__29:MoveNext()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+01-02 09:52:49.628  7129  7195 W Unity   : LUIAP:Baglan()
+01-02 09:52:49.628  7129  7195 W Unity   : <Init>d__15:MoveNext()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(Task`1)
+01-02 09:52:49.628  7129  7195 W Unity   : <Sync>d__17:MoveNext()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(Task`1)
+01-02 09:52:49.628  7129  7195 W Unity   : <Upload>d__18:MoveNext()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:52:49.628  7129  7195 W Unity   : Unity.Services.CloudSave.Internal.<SaveAsync>d__17:MoveNext()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:52:49.628  7129  7195 W Unity   : Unity.Services.CloudSave.Internal.<SaveAsync>d__8:MoveNext()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:52:49.628  7129  7195 W Unity   : Unity.Services.CloudSave.Internal.<SaveWithErrorHandlingAsync>d__9:MoveNext()
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:52:49.628  7129  7195 W Unity   : System.Runtime.CompilerServices.Mo
+01-02 09:52:51.699  7284  7284 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+01-02 09:52:52.101  7129  7129 I Unity   : PERDE|kalkti
+01-02 09:52:52.101  7129  7129 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:52:52.101  7129  7129 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:52:52.101  7129  7129 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:52:52.101  7129  7129 I Unity   : LUAkici:PerdeAl()
+01-02 09:52:52.101  7129  7129 I Unity   : <>c__DisplayClass28_0:<Halka>b__0()
+01-02 09:52:52.101  7129  7129 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:52:52.101  7129  7129 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:52:52.101  7129  7129 I Unity   : 
+01-02 09:55:42.459  7663  7663 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 09:55:42.461  7663  7663 I AndroidRuntime: Using default boot image
+01-02 09:55:42.464  7663  7663 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:55:42.565  7663  7663 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:55:42.597  7663  7663 D AndroidRuntime: Shutting down VM
+01-02 09:55:50.017  7684  7684 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 09:55:50.019  7684  7684 I AndroidRuntime: Using default boot image
+01-02 09:55:50.019  7684  7684 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:55:50.106  7684  7684 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:55:50.141  7684  7684 D AndroidRuntime: Shutting down VM
+01-02 09:55:59.870  7708  7708 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 09:55:59.872  7708  7708 I AndroidRuntime: Using default boot image
+01-02 09:55:59.873  7708  7708 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:55:59.944  7708  7708 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:56:00.015  7708  7708 D AndroidRuntime: Shutting down VM
+01-02 09:56:07.286  7729  7729 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 09:56:07.293  7729  7729 I AndroidRuntime: Using default boot image
+01-02 09:56:07.296  7729  7729 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:56:07.398  7729  7729 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:56:07.415  7729  7729 D AndroidRuntime: Shutting down VM
+01-02 09:56:08.240  2936  3127 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:56:08.240  2936  3127 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:56:24.525  7765  7765 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 09:56:24.527  7765  7765 I AndroidRuntime: Using default boot image
+01-02 09:56:24.527  7765  7765 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:56:24.608  7765  7765 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:56:24.615  7765  7765 D AndroidRuntime: Shutting down VM
+01-02 09:56:24.619  7765  7779 I AndroidRuntime: NOTE: attach of thread 'Binder:7765_2' failed
+01-02 09:56:30.063  7786  7786 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 09:56:30.065  7786  7786 I AndroidRuntime: Using default boot image
+01-02 09:56:30.065  7786  7786 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:56:30.168  7786  7786 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:56:30.177  7786  7786 D AndroidRuntime: Shutting down VM
+01-02 09:56:36.272  7814  7814 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 09:56:36.274  7814  7814 I AndroidRuntime: Using default boot image
+01-02 09:56:36.276  7814  7814 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:56:36.388  7814  7814 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:56:36.624  7814  7814 D AndroidRuntime: Shutting down VM
+01-02 09:56:39.014  7829  7829 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 09:56:39.018  7829  7829 I AndroidRuntime: Using default boot image
+01-02 09:56:39.018  7829  7829 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:56:39.143  7829  7829 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:56:39.372  7829  7829 D AndroidRuntime: Shutting down VM
+01-02 09:56:41.623  7844  7844 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 09:56:41.629  7844  7844 I AndroidRuntime: Using default boot image
+01-02 09:56:41.632  7844  7844 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:56:41.736  7844  7844 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:56:42.035  7844  7844 D AndroidRuntime: Shutting down VM
+01-02 09:56:44.284  7859  7859 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 09:56:44.286  7859  7859 I AndroidRuntime: Using default boot image
+01-02 09:56:44.286  7859  7859 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:56:44.360  7859  7859 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:56:44.599  7859  7859 D AndroidRuntime: Shutting down VM
+01-02 09:56:48.146  7880  7880 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 09:56:48.148  7880  7880 I AndroidRuntime: Using default boot image

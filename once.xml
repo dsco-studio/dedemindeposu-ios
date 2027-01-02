@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="lu1_giftDay" value="0" />
+    <string name="unity.player_sessionid">4229294735188705528</string>
+    <int name="lu1_dayMap" value="0" />
+    <int name="lu1_tips" value="1" />
+    <int name="lu1_stSpin" value="0" />
+    <int name="lu1_badges" value="0" />
+    <string name="lu1_stamp">639344801056663610</string>
+    <string name="unity_connect.installation_id">a067bfbf-653c-9fd5-c9b4-c6c92ff379c0</string>
+    <int name="lu1_stSpill" value="0" />
+    <int name="lu1_sinceAd" value="0" />
+    <int name="Screenmanager%20Resolution%20Width" value="540" />
+    <string name="lu1_lastAd">0</string>
+    <string name="unity_connect.mega_session_id">feb427a8-d266-59d0-2a7c-b6f9fa47ec3e</string>
+    <int name="lu1_dil11" value="1" />
+    <string name="UnityAnalyticsUserId">a067bfbf-653c-9fd5-c9b4-c6c92ff379c0</string>
+    <int name="lu1_dayStreak" value="0" />
+    <int name="lu1_ktBiten" value="0" />
+    <int name="lu1_ktB" value="0" />
+    <int name="lu1_ktA" value="0" />
+    <int name="lu1_sound" value="1" />
+    <int name="lu1_stSpecial" value="0" />
+    <int name="lu1_notifAsk" value="0" />
+    <int name="lu1_stars" value="0" />
+    <int name="__UNITY_PLAYERPREFS_VERSION__" value="1" />
+    <int name="lu1_big" value="0" />
+    <int name="lu1_adC" value="0" />
+    <int name="lu1_adB" value="0" />
+    <float name="lu1_musicVol" value="1.0" />
+    <int name="lu1_b2" value="1" />
+    <int name="lu1_b1" value="1" />
+    <int name="lu1_giftN" value="0" />
+    <int name="lu1_b0" value="1" />
+    <int name="lu1_ktRek" value="0" />
+    <int name="lu1_b5" value="2" />
+    <int name="lu1_adDay" value="0" />
+    <string name="UnityInstallationId">a067bfbf-653c-9fd5-c9b4-c6c92ff379c0</string>
+    <int name="lu1_b4" value="2" />
+    <int name="lu1_stBake" value="0" />
+    <int name="lu1_b3" value="2" />
+    <float name="lu1_sfxVol" value="1.0" />
+    <int name="lu1_vib" value="1" />
+    <string name="unity.end_user_consent">%7B%22AdsIntent%22%3A2%2C%22AnalyticsIntent%22%3A1%7D</string>
+    <int name="lu1_notif" value="1" />
+    <int name="lu1_map" value="0" />
+    <int name="Screenmanager%20Resolution%20Height" value="1200" />
+    <string name="lu1_lang">en</string>
+    <int name="lu1_calm" value="0" />
+    <int name="lu1_festWeek" value="0" />
+    <string name="unity_connect.session_id">c435cfc2-6f6c-c8fb-0b84-04145078d94f</string>
+    <int name="lu1_dayWon" value="0" />
+    <int name="lu1_noAds" value="0" />
+    <int name="lu1_tasks" value="0" />
+    <int name="lu1_kt5" value="0" />
+    <int name="lu1_chest" value="0" />
+    <int name="lu1_kt4" value="0" />
+    <int name="lu1_kt3" value="0" />
+    <int name="lu1_kt2" value="0" />
+    <int name="lu1_festTaken" value="0" />
+    <int name="lu1_coins" value="200" />
+    <int name="lu1_kt1" value="0" />
+    <int name="lu1_kt0" value="0" />
+    <int name="lu1_level" value="0" />
+    <int name="lu1_analytics" value="1" />
+    <int name="lu1_dayBest" value="0" />
+    <int name="unity.services.analytics.data_deletion_status" value="0" />
+    <int name="lu1_master" value="0" />
+    <string name="unity.player_session_count">1</string>
+    <int name="lu1_dayMapDay" value="0" />
+    <int name="lu2_kademe_y" value="0" />
+    <string name="unity.cloud_userid">d2e0c6c21f311577f9cb7d967d609e78</string>
+    <int name="lu1_ktGun" value="0" />
+    <int name="Screenmanager%20Fullscreen%20mode" value="1" />
+    <string name="d1071f29-86a3-484f-8ae5-5f655a78cc18.default.unity.services.authentication.player_id">h3q546t5eKR4fTUB18oarVGoBrgM</string>
+    <int name="lu1_streak" value="0" />
+    <int name="lu1_festN" value="0" />
+    <int name="lu1_bestStreak" value="0" />
+    <string name="d1071f29-86a3-484f-8ae5-5f655a78cc18.default.unity.services.authentication.session_token">2s9UMKJHV0DZxRCkv_ceUm5qRU4wsJcgUpG9-9opUgpeBVcfF4J5210vN8Y6OL1U90jQEMORp6PM4T6yXXEFRMKsZILu7P5jE1nUiFlOAp8HlVLp9VvuGOCA6ltzp5D4WhB6nEnw66YSKf4FmAOT09saHxEu827SOfZT43tax0s.taXuEV7tdleLP_W-TJ9b7nRQbmcwgtCX5lutVmbzsrQ</string>
+</map>
