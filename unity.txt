@@ -1,0 +1,400 @@
+01-02 09:23:44.717  3052  3159 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:23:44.717  3052  3159 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:23:44.940   782  4480 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+01-02 09:23:44.940   782  4480 E BackupHelper: 	at libcore.io.Linux.open(Native Method)
+01-02 09:23:44.940   782  4480 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:23:44.940   782  4480 E BackupHelper: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+01-02 09:23:44.940   782  4480 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:23:44.940   782  4480 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+01-02 09:23:47.588  4486  4486 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+01-02 09:23:47.913   521  1247 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity} from uid 2000
+01-02 09:23:48.000   521   567 I ActivityManager: Start proc 4582:com.dsco.ucteuc/u0a167 for pre-top-activity {com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity}
+01-02 09:23:48.406  3052  3071 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:23:48.407  3052  3071 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:23:50.825  3052  3310 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:23:50.825  3052  3310 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:23:51.057  4582  4582 V Unity   : Context Type: GameActivity
+01-02 09:23:51.119  4582  4824 I Unity   : UnityApplication::CreateInstance
+01-02 09:23:51.120  4582  4824 I Unity   : GameActivity Package Version '4.4.0'
+01-02 09:23:51.136  4582  4824 I Unity   : Starting Game Loop
+01-02 09:23:51.145  4582  4824 I Unity   : Handle cmd APP_CMD_START(11)
+01-02 09:23:51.188  4582  4824 I Unity   : Handle cmd APP_CMD_RESUME(12)
+01-02 09:23:51.210  4582  4824 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:23:51.242  4582  4824 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:23:51.311  4582  4824 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+01-02 09:23:51.321  4582  4824 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+01-02 09:23:51.388   521   565 D ArtManagerInternalImpl: /data/misc/iorapd/com.dsco.ucteuc/32/com.unity3d.player.UnityPlayerGameActivity/compiled_traces/compiled_trace.pb doesn't exist
+01-02 09:23:51.409   521   565 I ActivityTaskManager: Displayed com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity: +3s525ms
+01-02 09:23:51.868  4582  4824 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+01-02 09:23:51.869  4582  4824 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+01-02 09:23:52.296  4582  4824 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~OtxtSGyBUJJRpARiW-Slmg==/com.dsco.ucteuc-mEwqQ50xBbhzlpW35ySM5w==/base.apk"],nativeLibraryDirectories=[/data/app/~~OtxtSGyBUJJRpARiW-Slmg==/com.dsco.ucteuc-mEwqQ50xBbhzlpW35ySM5w==/lib/arm, /data/app/~~OtxtSGyBUJJRpARiW-Slmg==/com.dsco.ucteuc-mEwqQ50xBbhzlpW35ySM5w==/base.apk!/lib/armeabi-v7a, /system/lib]]
+01-02 09:23:52.319  4582  4824 I Unity   : SystemInfo CPU = x86-64 SSE3 SSE4.1 SSE4.2 AVX AVX2, Cores = 1, Memory = 5939mb
+01-02 09:23:52.319  4582  4824 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+01-02 09:23:52.322  4582  4824 I Unity   : ApplicationInfo 'com.dsco.ucteuc', Version '2.1.0', Min API Level '26', Target API Level '36'
+01-02 09:23:52.322  4582  4824 I Unity   : Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch, Version '6000.6.12f1 (ab2f669eaf9f)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'armeabi-v7a', Stripping 'Enabled'
+01-02 09:23:52.323  4582  4824 I Unity   : Device Model 'Google sdk_gphone_x86_64', OS 'Android OS 11 (API 30)'
+01-02 09:23:52.411  4899  4948 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+01-02 09:23:52.701  3052  3309 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:23:52.701  3052  3309 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:23:52.907   439   439 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+01-02 09:23:53.741  3052  3072 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:23:53.741  3052  3072 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:23:53.922  4582  4824 I chatty  : uid=10167(com.dsco.ucteuc) Unity Main Thre identical 5 lines
+01-02 09:23:53.968  4582  4824 I chatty  : uid=10167(com.dsco.ucteuc) Unity Main Thre identical 3 lines
+01-02 09:23:54.556  4582  4824 I Unity   : Company Name: D&S Co.
+01-02 09:23:54.556  4582  4824 I Unity   : Product Name: Ucte Uc
+01-02 09:23:54.734  4582  4824 I chatty  : uid=10167(com.dsco.ucteuc) Unity Main Thre identical 2 lines
+01-02 09:23:54.760  4582  4824 I chatty  : uid=10167(com.dsco.ucteuc) Unity Main Thre identical 4 lines
+01-02 09:23:54.899  3052  3072 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:23:54.899  3052  3072 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:23:56.115  3052  3071 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:23:56.115  3052  3071 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:23:56.437  3052  3071 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:23:56.438  3052  3071 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:23:57.463  3052  3303 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:23:57.463  3052  3303 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:23:59.077  3052  3303 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:23:59.077  3052  3303 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:24:00.210  3052  3309 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:24:00.210  3052  3309 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:24:00.882  3052  3071 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:24:00.882  3052  3071 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:24:01.129  3052  3309 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:24:01.129  3052  3309 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:24:01.737  4582  4824 I Unity   :     HasWindow = 1, HasFocus = 0
+01-02 09:24:01.738  4582  4824 I Unity   : Handle cmd APP_CMD_WINDOW_RESIZED(3)
+01-02 09:24:01.741  4582  4824 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+01-02 09:24:01.744  4582  4824 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:24:01.747  4582  4824 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+01-02 09:24:01.758  4582  4824 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:24:02.124  3052  3309 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:24:02.124  3052  3309 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:24:03.349  3052  3309 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:24:03.350  3052  3309 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:24:04.028  3052  3309 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:24:04.028  3052  3309 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:24:04.721  3052  3309 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:24:04.721  3052  3309 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:24:05.754  4582  4582 I Unity   : PERDE|kuruldu 1
+01-02 09:24:05.754  4582  4582 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:24:05.754  4582  4582 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:24:05.754  4582  4582 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:24:05.754  4582  4582 I Unity   : UcteUc.UUAkici:PerdeKur(AndroidJavaObject)
+01-02 09:24:05.754  4582  4582 I Unity   : UcteUc.<>c__DisplayClass28_0:<Halka>b__0()
+01-02 09:24:05.754  4582  4582 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:24:05.754  4582  4582 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:24:05.754  4582  4582 I Unity   : 
+01-02 09:24:08.881  4582  4582 I Unity   : PERDE|halka
+01-02 09:24:08.881  4582  4582 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:24:08.881  4582  4582 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:24:08.881  4582  4582 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:24:08.881  4582  4582 I Unity   : UcteUc.<>c:<PerdeKur>b__29_1()
+01-02 09:24:08.881  4582  4582 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:24:08.881  4582  4582 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:24:08.881  4582  4582 I Unity   : 
+01-02 09:24:10.473   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5132607543603888128 seems implausible relative to expectedPresent 73954816667
+01-02 09:24:28.268  5888  5938 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+01-02 09:24:32.447   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1823918618853769216 seems implausible relative to expectedPresent 95938149121
+01-02 09:24:32.452   521   565 I ActivityTaskManager: Fully drawn com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity: +44s590ms
+01-02 09:24:33.080   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5874739065848332288 seems implausible relative to expectedPresent 96571482429
+01-02 09:24:33.563   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8506828903262715904 seems implausible relative to expectedPresent 97054815743
+01-02 09:24:40.395  4582  4824 W Unity   : Ucte Uc IAP baglanti koptu: GooglePlayStore connection failed
+01-02 09:24:40.395  4582  4824 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:24:40.395  4582  4824 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:24:40.395  4582  4824 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:24:40.395  4582  4824 W Unity   : System.Action`1:Invoke(T)
+01-02 09:24:40.395  4582  4824 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:SendDisconnectionEvent(StoreConnectionFailureDescription)
+01-02 09:24:40.395  4582  4824 W Unity   : UnityEngine.Purchasing.<OnStoreConnectionFailed>d__12:MoveNext()
+01-02 09:24:40.395  4582  4824 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+01-02 09:24:40.395  4582  4824 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:OnStoreConnectionFailed(StoreConnectionFailureDescription)
+01-02 09:24:40.395  4582  4824 W Unity   : System.Action`1:Invoke(T)
+01-02 09:24:40.395  4582  4824 W Unity   : UnityEngine.Purchasing.BillingClientStateListener:HandleBillingSetupFinished(AndroidJavaObject)
+01-02 09:24:40.395  4582  4824 W Unity   : System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+01-02 09:24:40.395  4582  4824 W Unity   : System.Reflection.MethodBase:Invoke(Object, Object[])
+01-02 09:24:40.395  4582  4824 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, Object[])
+01-02 09:24:40.395  4582  4824 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, IntPtr)
+01-02 09:24:40.395  4582  4824 W Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:24:40.395  4582  4824 W Unity   : 
+01-02 09:24:41.100  3052  3072 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:24:41.100  3052  3072 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:24:43.764   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6795438406089310208 seems implausible relative to expectedPresent 107254815335
+01-02 09:25:35.880  4582  4582 I Unity   : PERDE|kalkti
+01-02 09:25:35.880  4582  4582 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:25:35.880  4582  4582 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:25:35.880  4582  4582 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:25:35.880  4582  4582 I Unity   : UcteUc.UUAkici:PerdeAl()
+01-02 09:25:35.880  4582  4582 I Unity   : UcteUc.<>c:<PerdeKur>b__29_0()
+01-02 09:25:35.880  4582  4582 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:25:35.880  4582  4582 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:25:35.880  4582  4582 I Unity   : 
+01-02 09:26:11.787  3052  3071 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:26:11.787  3052  3071 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:26:21.063   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6327411520581926912 seems implausible relative to expectedPresent 204554811443
+01-02 09:26:23.582   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8457661711090974720 seems implausible relative to expectedPresent 207071478009
+01-02 09:26:26.530   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6105507323654963200 seems implausible relative to expectedPresent 210021477891
+01-02 09:26:27.597   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1360807770093256704 seems implausible relative to expectedPresent 211088144515
+01-02 09:26:27.963   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2938356048257351680 seems implausible relative to expectedPresent 211454811167
+01-02 09:26:28.296   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4474333939258884096 seems implausible relative to expectedPresent 211788144487
+01-02 09:26:28.630   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5923968066894430208 seems implausible relative to expectedPresent 212121477807
+01-02 09:26:29.030   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7348761916166111232 seems implausible relative to expectedPresent 212521477791
+01-02 09:26:29.347   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9065137045009072128 seems implausible relative to expectedPresent 212838144445
+01-02 09:26:31.780   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1185079964861464576 seems implausible relative to expectedPresent 215271477681
+01-02 09:26:32.099   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2439608120675139584 seems implausible relative to expectedPresent 215588144335
+01-02 09:26:32.379   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3781697615838576640 seems implausible relative to expectedPresent 215871477657
+01-02 09:26:32.699   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4974909912296456192 seems implausible relative to expectedPresent 216188144311
+01-02 09:26:32.996   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6311478733807026176 seems implausible relative to expectedPresent 216488144299
+01-02 09:26:33.297   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7638138846722392064 seems implausible relative to expectedPresent 216788144287
+01-02 09:26:33.650   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8969556061119840256 seems implausible relative to expectedPresent 217138144273
+01-02 09:26:36.213   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1495290085258559488 seems implausible relative to expectedPresent 219704810837
+01-02 09:26:36.563   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3011586589273882624 seems implausible relative to expectedPresent 220054810823
+01-02 09:26:36.863   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4507394411365138432 seems implausible relative to expectedPresent 220354810811
+01-02 09:26:37.187   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5855909521200775168 seems implausible relative to expectedPresent 220671477465
+01-02 09:26:37.479   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7179962193830477824 seems implausible relative to expectedPresent 220971477453
+01-02 09:26:37.797   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8513121708956188672 seems implausible relative to expectedPresent 221288144107
+01-02 09:26:44.013   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6971395317761572864 seems implausible relative to expectedPresent 227504810525
+01-02 09:26:46.130   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1482513919057592320 seems implausible relative to expectedPresent 229621477107
+01-02 09:26:47.096   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5842652477576445952 seems implausible relative to expectedPresent 230588143735
+01-02 09:26:49.963   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 325020456123891712 seems implausible relative to expectedPresent 233454810287
+01-02 09:26:50.930   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4496066164538998784 seems implausible relative to expectedPresent 234421476915
+01-02 09:26:51.896   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8651288835478519808 seems implausible relative to expectedPresent 235388143543
+01-02 09:26:55.064   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2554644919868194816 seems implausible relative to expectedPresent 238554810083
+01-02 09:26:56.047   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7159908446064607232 seems implausible relative to expectedPresent 239538143377
+01-02 09:26:58.830   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1772857483543445504 seems implausible relative to expectedPresent 242321476599
+01-02 09:26:59.800   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5817694362489847808 seems implausible relative to expectedPresent 243288143227
+01-02 09:27:03.713   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3745866000768172032 seems implausible relative to expectedPresent 247204809737
+01-02 09:27:04.646   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7985268261182767104 seems implausible relative to expectedPresent 248138143033
+01-02 09:27:07.430   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1935662462326013952 seems implausible relative to expectedPresent 250921476255
+01-02 09:27:08.531   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6238466029236781056 seems implausible relative to expectedPresent 252021476211
+01-02 09:27:11.663   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 509954875941978112 seems implausible relative to expectedPresent 255154809419
+01-02 09:27:12.946   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5012621383012712448 seems implausible relative to expectedPresent 256438142701
+01-02 09:27:16.496   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1637007732395474944 seems implausible relative to expectedPresent 259988142559
+01-02 09:27:17.846   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6940279344853942272 seems implausible relative to expectedPresent 261338142505
+01-02 09:27:25.089  6795  6795 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+01-02 09:27:25.346   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 377211614509662208 seems implausible relative to expectedPresent 268838142205
+01-02 09:27:25.422  6830  6885 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+01-02 09:27:26.647   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6689313792884473856 seems implausible relative to expectedPresent 270138142153
+01-02 09:27:29.179   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 268527213681311744 seems implausible relative to expectedPresent 272654808719
+01-02 09:27:30.497   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5868423376569106432 seems implausible relative to expectedPresent 273988141999
+01-02 09:27:34.063   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3813592867612393472 seems implausible relative to expectedPresent 277554808523
+01-02 09:27:34.996   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8944952117626404864 seems implausible relative to expectedPresent 278488141819
+01-02 09:27:37.880   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3213848912913760256 seems implausible relative to expectedPresent 281371475037
+01-02 09:27:38.996   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7411974884051386368 seems implausible relative to expectedPresent 282488141659
+01-02 09:27:41.996   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2505924026338115584 seems implausible relative to expectedPresent 285488141539
+01-02 09:27:42.980   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6577737191143768064 seems implausible relative to expectedPresent 286471474833
+01-02 09:27:45.781   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 748674428178530304 seems implausible relative to expectedPresent 289271474721
+01-02 09:27:46.713   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4782428281456558080 seems implausible relative to expectedPresent 290204808017
+01-02 09:27:47.630   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8691195721677799424 seems implausible relative to expectedPresent 291121474647
+01-02 09:27:50.463   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2110249627323203584 seems implausible relative to expectedPresent 293954807867
+01-02 09:27:51.514   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6151907959887626240 seems implausible relative to expectedPresent 295004807825
+01-02 09:27:54.480   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1056946624971931648 seems implausible relative to expectedPresent 297971474373
+01-02 09:27:55.413   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4939605852353986560 seems implausible relative to expectedPresent 298904807669
+01-02 09:27:56.380   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9005944754923372544 seems implausible relative to expectedPresent 299871474297
+01-02 09:27:59.230   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2837584093879730176 seems implausible relative to expectedPresent 302721474183
+01-02 09:28:00.280   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7108261730618179584 seems implausible relative to expectedPresent 303771474141
+01-02 09:28:03.130   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1407134717572022272 seems implausible relative to expectedPresent 306621474027
+01-02 09:28:04.063   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5404777907459457024 seems implausible relative to expectedPresent 307554807323
+01-02 09:28:07.780   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2898707220873084928 seems implausible relative to expectedPresent 311271473841
+01-02 09:28:08.730   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7116451228229304320 seems implausible relative to expectedPresent 312221473803
+01-02 09:28:11.646   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1004701968473522176 seems implausible relative to expectedPresent 315138140353
+01-02 09:28:12.564   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5030893470970019840 seems implausible relative to expectedPresent 316054806983
+01-02 09:28:13.497   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8952584210086887424 seems implausible relative to expectedPresent 316988140279
+01-02 09:28:16.280   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2578289698380185600 seems implausible relative to expectedPresent 319771473501
+01-02 09:28:17.230   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6602210211149119488 seems implausible relative to expectedPresent 320721473463
+01-02 09:28:20.163   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 383266942871404544 seems implausible relative to expectedPresent 323654806679
+01-02 09:28:21.163   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4671587794160713728 seems implausible relative to expectedPresent 324654806639
+01-02 09:28:22.083   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8787954407074430976 seems implausible relative to expectedPresent 325571473269
+01-02 09:28:24.866   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2263022339891396608 seems implausible relative to expectedPresent 328354806491
+01-02 09:28:25.763   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6588809496573771776 seems implausible relative to expectedPresent 329254806455
+01-02 09:28:28.730   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 153488855415128064 seems implausible relative to expectedPresent 332221473003
+01-02 09:28:29.680   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4521182858408099840 seems implausible relative to expectedPresent 333171472965
+01-02 09:28:30.580   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8642085914564100096 seems implausible relative to expectedPresent 334071472929
+01-02 09:28:33.280   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1924784800518897664 seems implausible relative to expectedPresent 336771472821
+01-02 09:28:34.213   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6008684570231177216 seems implausible relative to expectedPresent 337704806117
+01-02 09:28:38.048   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3424847573695856640 seems implausible relative to expectedPresent 341538139297
+01-02 09:28:39.130   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7600246162745982976 seems implausible relative to expectedPresent 342621472587
+01-02 09:28:42.030   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2597444277562769408 seems implausible relative to expectedPresent 345521472471
+01-02 09:28:42.997   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6296293958536396800 seems implausible relative to expectedPresent 346488139099
+01-02 09:28:45.963   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 196333069748142080 seems implausible relative to expectedPresent 349454805647
+01-02 09:28:46.897   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4403662490081165312 seems implausible relative to expectedPresent 350388138943
+01-02 09:28:47.847   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8937835365406867456 seems implausible relative to expectedPresent 351338138905
+01-02 09:28:50.613   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2274561576985952256 seems implausible relative to expectedPresent 354104805461
+01-02 09:28:51.530   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6388615161032212480 seems implausible relative to expectedPresent 355021472091
+01-02 09:28:52.232  7279  7300 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:28:52.233  7279  7300 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:28:54.546   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 140148369166172160 seems implausible relative to expectedPresent 358038138637
+01-02 09:28:55.496   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4506165999178874880 seems implausible relative to expectedPresent 358988138599
+01-02 09:28:56.430   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8963716816857726976 seems implausible relative to expectedPresent 359921471895
+01-02 09:28:59.247   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2795045943211196416 seems implausible relative to expectedPresent 362738138449
+01-02 09:29:00.164   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6780051307794268160 seems implausible relative to expectedPresent 363654805079
+01-02 09:29:03.447   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 281168195786637312 seems implausible relative to expectedPresent 366938138281
+01-02 09:29:04.497   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4444045164167561216 seems implausible relative to expectedPresent 367988138239
+01-02 09:29:07.580   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 500818222077968384 seems implausible relative to expectedPresent 371071471449
+01-02 09:29:08.547   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5790002449179738112 seems implausible relative to expectedPresent 372038138077
+01-02 09:29:12.330   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3533844072617738240 seems implausible relative to expectedPresent 375821471259
+01-02 09:29:13.380   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7284581833314926592 seems implausible relative to expectedPresent 376871471217
+01-02 09:29:16.215   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1697554053870911488 seems implausible relative to expectedPresent 379704804437
+01-02 09:29:17.130   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5421369563692400640 seems implausible relative to expectedPresent 380621471067
+01-02 09:29:20.813   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3316403660971311104 seems implausible relative to expectedPresent 384304804253
+01-02 09:29:21.846   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7118335962958004224 seems implausible relative to expectedPresent 385338137545
+01-02 09:29:24.696   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1130304099451928576 seems implausible relative to expectedPresent 388188137431
+01-02 09:29:25.646   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5199549419275419648 seems implausible relative to expectedPresent 389138137393
+01-02 09:29:26.580   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9045491259006779392 seems implausible relative to expectedPresent 390071470689
+01-02 09:29:29.396   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2913532009164832768 seems implausible relative to expectedPresent 392888137243
+01-02 09:29:30.330   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6733848811287871488 seems implausible relative to expectedPresent 393821470539
+01-02 09:29:33.363   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1343484418936799232 seems implausible relative to expectedPresent 396854803751
+01-02 09:29:34.280   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5508408682263609344 seems implausible relative to expectedPresent 397771470381
+01-02 09:29:38.013   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3267992838310199296 seems implausible relative to expectedPresent 401504803565
+01-02 09:29:39.182   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7277675165125705728 seems implausible relative to expectedPresent 402671470185
+01-02 09:29:42.280   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2710283363465297920 seems implausible relative to expectedPresent 405771470061
+01-02 09:29:43.213   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6849741447139164160 seems implausible relative to expectedPresent 406704803357
+01-02 09:29:45.963   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 532701001266757632 seems implausible relative to expectedPresent 409454803247
+01-02 09:29:46.880   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4455336568764235776 seems implausible relative to expectedPresent 410371469877
+01-02 09:29:47.863   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8446603613412786176 seems implausible relative to expectedPresent 411354803171
+01-02 09:29:50.730   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2223493917620305920 seems implausible relative to expectedPresent 414221469723
+01-02 09:29:51.680   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6593816865800192000 seems implausible relative to expectedPresent 415171469685
+01-02 09:29:55.430   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4106735896076746752 seems implausible relative to expectedPresent 418921469535
+01-02 09:29:56.363   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8066534655945342976 seems implausible relative to expectedPresent 419854802831
+01-02 09:29:59.248   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1560216560411344896 seems implausible relative to expectedPresent 422738136049
+01-02 09:30:00.214   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6095915832754307072 seems implausible relative to expectedPresent 423704802677
+01-02 09:30:03.947   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3703304700225912832 seems implausible relative to expectedPresent 427438135861
+01-02 09:30:04.913   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7729147258104446976 seems implausible relative to expectedPresent 428404802489
+01-02 09:30:07.864   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1538683793412456448 seems implausible relative to expectedPresent 431354802371
+01-02 09:30:08.813   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5662234980374282240 seems implausible relative to expectedPresent 432304802333
+01-02 09:30:12.597   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3821085420880396288 seems implausible relative to expectedPresent 436088135515
+01-02 09:30:13.530   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8039315399491190784 seems implausible relative to expectedPresent 437021468811
+01-02 09:30:16.496   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1818933544802582528 seems implausible relative to expectedPresent 439988135359
+01-02 09:30:17.447   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5913707510283370496 seems implausible relative to expectedPresent 440938135321
+01-02 09:30:20.246   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 13705395260358656 seems implausible relative to expectedPresent 443738135209
+01-02 09:30:21.181   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3933132128266485760 seems implausible relative to expectedPresent 444671468505
+01-02 09:30:22.096   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7887564708750819328 seems implausible relative to expectedPresent 445588135135
+01-02 09:30:24.963   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1651508693038006272 seems implausible relative to expectedPresent 448454801687
+01-02 09:30:26.013   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5708892000384712704 seems implausible relative to expectedPresent 449504801645
+01-02 09:30:29.630   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3452604912242786304 seems implausible relative to expectedPresent 453121468167
+01-02 09:30:30.580   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7273209790707269632 seems implausible relative to expectedPresent 454071468129
+01-02 09:30:33.330   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 972181519785263104 seems implausible relative to expectedPresent 456821468019
+01-02 09:30:34.396   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4683390935520772096 seems implausible relative to expectedPresent 457888134643
+01-02 09:30:35.363   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8875265272521424896 seems implausible relative to expectedPresent 458854801271
+01-02 09:30:38.097   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2936490533507301376 seems implausible relative to expectedPresent 461588134495
+01-02 09:30:39.130   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6901237091405922304 seems implausible relative to expectedPresent 462621467787
+01-02 09:30:42.046   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1363120481133133824 seems implausible relative to expectedPresent 465538134337
+01-02 09:30:43.098   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5734240738451914752 seems implausible relative to expectedPresent 466588134295
+01-02 09:30:46.931   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3925289118552031232 seems implausible relative to expectedPresent 470421467475
+01-02 09:30:47.914   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7752517175889362944 seems implausible relative to expectedPresent 471404800769
+01-02 09:30:50.747   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1772933367025631232 seems implausible relative to expectedPresent 474238133989
+01-02 09:30:51.696   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5815574005855289344 seems implausible relative to expectedPresent 475188133951
+01-02 09:30:55.463   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3601622152651997184 seems implausible relative to expectedPresent 478954800467
+01-02 09:30:56.513   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7666644166708822016 seems implausible relative to expectedPresent 480004800425
+01-02 09:30:57.669  7498  7498 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:30:57.671  7498  7498 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:30:57.671  7498  7498 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:30:57.671  7498  7498 I AndroidRuntime: Using default boot image
+01-02 09:30:57.671  7498  7498 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:30:57.671  7498  7498 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:30:57.671  7498  7498 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:30:57.807  7498  7498 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:30:57.838  7498  7498 D AndroidRuntime: Shutting down VM
+01-02 09:30:59.530   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2598499520962625536 seems implausible relative to expectedPresent 483021466971
+01-02 09:31:00.010  7513  7513 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:31:00.015  7513  7513 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:31:00.015  7513  7513 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:31:00.015  7513  7513 I AndroidRuntime: Using default boot image
+01-02 09:31:00.015  7513  7513 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:31:00.015  7513  7513 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:31:00.015  7513  7513 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:31:00.159  7513  7513 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:31:00.183  7513  7513 D AndroidRuntime: Shutting down VM
+01-02 09:31:00.496   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6726044851416072192 seems implausible relative to expectedPresent 483988133599
+01-02 09:31:02.317  7528  7528 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:31:02.319  7528  7528 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:31:02.319  7528  7528 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:31:02.319  7528  7528 I AndroidRuntime: Using default boot image
+01-02 09:31:02.319  7528  7528 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:31:02.319  7528  7528 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:31:02.319  7528  7528 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:31:02.417  7528  7528 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:31:02.430  7528  7528 D AndroidRuntime: Shutting down VM
+01-02 09:31:03.397   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 592867132237152256 seems implausible relative to expectedPresent 486888133483
+01-02 09:31:04.313   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4861771462878429184 seems implausible relative to expectedPresent 487804800113
+01-02 09:31:04.557  7545  7545 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:31:04.559  7545  7545 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:31:04.559  7545  7545 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:31:04.559  7545  7545 I AndroidRuntime: Using default boot image
+01-02 09:31:04.559  7545  7545 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:31:04.559  7545  7545 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:31:04.559  7545  7545 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:31:04.701  7545  7545 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:31:04.715  7545  7545 D AndroidRuntime: Shutting down VM
+01-02 09:31:05.263   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8765854038672539648 seems implausible relative to expectedPresent 488754800075
+01-02 09:31:06.906  7560  7560 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:31:06.916  7560  7560 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:31:06.916  7560  7560 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:31:06.916  7560  7560 I AndroidRuntime: Using default boot image
+01-02 09:31:06.916  7560  7560 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:31:06.916  7560  7560 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:31:06.916  7560  7560 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:31:07.087  7560  7560 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:31:07.096  7560  7560 D AndroidRuntime: Shutting down VM
+01-02 09:31:08.146   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2854104784368041984 seems implausible relative to expectedPresent 491638133293
+01-02 09:31:09.080   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6848989965301317632 seems implausible relative to expectedPresent 492571466589
+01-02 09:31:09.292  7575  7575 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:31:09.294  7575  7575 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:31:09.294  7575  7575 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:31:09.294  7575  7575 I AndroidRuntime: Using default boot image
+01-02 09:31:09.294  7575  7575 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:31:09.294  7575  7575 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:31:09.294  7575  7575 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:31:09.405  7575  7575 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:31:09.436  7575  7575 D AndroidRuntime: Shutting down VM
+01-02 09:31:11.624  7590  7590 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:31:11.629  7590  7590 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:31:11.629  7590  7590 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:31:11.629  7590  7590 I AndroidRuntime: Using default boot image
+01-02 09:31:11.629  7590  7590 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:31:11.629  7590  7590 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:31:11.632  7590  7590 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:31:11.755  7590  7590 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:31:11.766  7590  7590 D AndroidRuntime: Shutting down VM
+01-02 09:31:11.930   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 775989900490047488 seems implausible relative to expectedPresent 495421466475
+01-02 09:31:12.913   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4387600119847976960 seems implausible relative to expectedPresent 496404799769
+01-02 09:31:13.847   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8895468549573705728 seems implausible relative to expectedPresent 497338133065
+01-02 09:31:13.907  7607  7607 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:31:13.909  7607  7607 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:31:13.909  7607  7607 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:31:13.909  7607  7607 I AndroidRuntime: Using default boot image
+01-02 09:31:13.909  7607  7607 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:31:13.909  7607  7607 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:31:13.909  7607  7607 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:31:14.028  7607  7607 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:31:14.039  7607  7607 D AndroidRuntime: Shutting down VM
+01-02 09:31:16.262  7622  7622 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:31:16.269  7622  7622 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:31:16.270  7622  7622 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:31:16.270  7622  7622 I AndroidRuntime: Using default boot image
+01-02 09:31:16.270  7622  7622 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:31:16.270  7622  7622 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:31:16.270  7622  7622 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:31:16.432  7622  7622 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:31:16.446  7622  7622 D AndroidRuntime: Shutting down VM
+01-02 09:31:16.680   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2663406015927549952 seems implausible relative to expectedPresent 500171466285
+01-02 09:31:17.565   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6503132934902382592 seems implausible relative to expectedPresent 501054799583
+01-02 09:31:21.363   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4985687814898188288 seems implausible relative to expectedPresent 504854799431
+01-02 09:31:22.247   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8618226546601099264 seems implausible relative to expectedPresent 505738132729
+01-02 09:31:24.896   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1437989315949887488 seems implausible relative to expectedPresent 508388132623
+01-02 09:31:25.746   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5283935296029720576 seems implausible relative to expectedPresent 509238132589
+01-02 09:31:26.630   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9051288927985467392 seems implausible relative to expectedPresent 510121465887
+01-02 09:31:28.500  7651  7651 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:31:28.502  7651  7651 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:31:28.502  7651  7651 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:31:28.502  7651  7651 I AndroidRuntime: Using default boot image
+01-02 09:31:28.502  7651  7651 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:31:28.502  7651  7651 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:31:28.502  7651  7651 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:31:28.652  7651  7651 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:31:28.659  7651  7651 D AndroidRuntime: Shutting down VM
+01-02 09:31:29.363   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1572365077271543808 seems implausible relative to expectedPresent 512854799111
+01-02 09:31:30.247   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5802319311578071040 seems implausible relative to expectedPresent 513738132409
+01-02 09:31:33.697   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2521351905347633152 seems implausible relative to expectedPresent 517188132271
+01-02 09:31:34.563   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6263597691066908672 seems implausible relative to expectedPresent 518054798903
+01-02 09:31:38.080   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2720129309703405568 seems implausible relative to expectedPresent 521571465429
+01-02 09:31:39.081   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6535550871311220736 seems implausible relative to expectedPresent 522571465389
+01-02 09:31:41.830   382   382 W BufferQueueLayer: [SurfaceView - com.dsco.ucteuc/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 334291396435378176 seems implausible relative to expectedPresent 525321465279
