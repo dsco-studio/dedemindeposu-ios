@@ -1,0 +1,31 @@
+# Rastgele dokunan denetci: oyunun web derlemesini cizmeden, sabit saatle calistirir; hata ve kilitlenme arar. isler.json degisince calisir.
+name: Maymun
+on:
+  push:
+    branches: [maymun]
+permissions: { contents: read }
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs: { isler: "${{ steps.l.outputs.isler }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "isler=$(cat isler.json)" >> $GITHUB_OUTPUT
+  kos:
+    needs: liste
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { i: "${{ fromJson(needs.liste.outputs.isler) }}" } }
+    name: "${{ matrix.i.ad }}"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Web derlemesini ac
+        env: { ASC_KEY_P8: "${{ secrets.ASC_KEY_P8 }}", O: "${{ matrix.i.oyun }}" }      # yalniz sifreli paketi (kasa) acmak icin, yalniz bu adimda
+        run: |
+          git clone -q --depth 1 -b kasa-web-$O https://github.com/dsco-studio/dedemindeposu-ios.git web; pip3 install -q "cryptography<46"; python3 kasa_ac.py web; rm -rf web/.git
+      - name: Kos
+        env: { ARG: "${{ matrix.i.arg }}", EN: "${{ matrix.i.en }}", BOY: "${{ matrix.i.boy }}", EK: "${{ matrix.i.ek }}", SURE: "${{ matrix.i.sure }}", ARA: "${{ matrix.i.ara }}" }
+        run: |
+          npm i --silent --no-save playwright@1.56.0 >/dev/null 2>&1; export PW=$PWD/node_modules/playwright
+          node kos.js web cik.txt "$ARG" $EN $BOY || true; echo "@@BAS"; cat cik.txt; echo "@@SON"
