@@ -104,7 +104,7 @@
    "enaz_derleme": 31,
    "gorsel": [
     "dedemindeposu-ios",
-    "magaza204-uu-ios"
+    "magaza210-uu"
    ],
    "kisa": {
     "tr": "tr",
@@ -501,8 +501,8 @@
    "surum": "1.2.0",
    "enaz_derleme": 31,
    "gorsel": [
-    "ucteuc",
-    "magaza-pati11"
+    "dedemindeposu-ios",
+    "magaza120-pati"
    ],
    "kisa": {
     "tr": "tr",
@@ -530,7 +530,7 @@
   "enaz_derleme": 51,
   "gorsel": [
    "dedemindeposu-ios",
-   "magaza300-hali"
+   "magaza310-hali"
   ],
   "kisa": {
    "tr": "tr",
@@ -1155,8 +1155,8 @@
    "surum": "1.1.0",
    "enaz_derleme": 6,
    "gorsel": [
-    "ucteuc",
-    "tikir-magaza"
+    "dedemindeposu-ios",
+    "magaza110-tikir"
    ],
    "kisa": {
     "tr": "tr",
