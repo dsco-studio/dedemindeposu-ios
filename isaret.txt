@@ -1,0 +1,5 @@
+hortum1 24
+firca1 106
+kazan 284
+kart 479
+son 605
