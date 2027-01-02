@@ -1,0 +1,68 @@
+acilis com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity
+Starting: Intent { cmp=com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity }
+h01 142 ms pid 4531
+h02 1067 ms pid 4531
+h03 1997 ms pid 4531
+h04 2289 ms pid 4531
+h05 2539 ms pid 4531
+h06 2929 ms pid 4531
+h07 3627 ms pid 4531
+h08 4700 ms pid 4531
+h09 5504 ms pid 4531
+h10 6097 ms pid 4531
+h11 6762 ms pid 4531
+h12 7394 ms pid 4531
+h13 8178 ms pid 4531
+h14 9044 ms pid 4531
+h15 9783 ms pid 4531
+h16 10457 ms pid 4531
+h17 11206 ms pid 4531
+h18 11831 ms pid 4531
+h19 12505 ms pid 4531
+h20 13144 ms pid 4531
+h21 13815 ms pid 4531
+h22 14440 ms pid 4531
+h23 15350 ms pid 4531
+h24 16467 ms pid 4531
+h25 18100 ms pid 4531
+h26 20116 ms pid 4531
+h27 22101 ms pid 4531
+h28 23718 ms pid 4531
+h29 25556 ms pid 4531
+h30 27100 ms pid 4531
+h31 28327 ms pid 4531
+h32 28778 ms pid 4531
+h33 29447 ms pid 4531
+h34 30179 ms pid 4531
+a01 38795 ms pid 4531
+a02 48660 ms pid 4531
+a03 58127 ms pid 4531
+a04 67379 ms pid 4531
+a05 77176 ms pid 4531
+a06 86647 ms pid 4531
+a07 95624 ms pid 4531
+a08 104663 ms pid 4531
+a09 113963 ms pid 4531
+ACILIS|motor|4.15
+ACILIS|resim|21.88
+ACILIS|kurulum|23.82
+ACILIS|kapak|72.15
+ACILIS|sahne|74.40
+ACILIS|ana sayfa|103.19
+ev 127158 ms pid 4531
+boy 540x1200
+o1 128314 ms pid 4531
+b1 134268 ms pid 4531
+b2 146618 ms pid 4531
+b3 152264 ms pid 4531
+b4 163889 ms pid 4531
+b5 169439 ms pid 4531
+b6 183079 ms pid 4531
+b7 192264 ms pid 4531
+n1 207865 ms pid 4531
+n2 208728 ms pid 4531
+g0 224509 ms pid 4531
+g1 236063 ms pid 4531
+g2 240593 ms pid 4531
+g5 253865 ms pid 4531
+    mResumedActivity: ActivityRecord{7aef28b u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t8}
