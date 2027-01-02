@@ -1,0 +1,419 @@
+{
+ "pirilhali": {
+  "ref": "2027-01 Keyif Kosesi",
+  "rozet": "MAJOR_UPDATE",
+  "link": "pirilhali://keyif",
+  "kart": "hali_kart.jpg",
+  "ayrinti": "hali_ayrinti.jpg",
+  "diller": {
+   "tr": {
+    "ad": "Keyif Köşesi",
+    "kisa": "Su sınırı yok, acele yok. Yıka ve rahatla.",
+    "uzun": "10 eğlenceli yeni halı seni bekliyor. Halını pırıl pırıl yap, önce ve sonra fotoğrafını arkadaşlarınla paylaş."
+   },
+   "en-US": {
+    "ad": "Relax Corner",
+    "kisa": "No water limit, no rush. Just wash and unwind.",
+    "uzun": "Ten playful new rugs are waiting. Make your rug sparkle and share the before and after photo with friends."
+   },
+   "en-GB": {
+    "ad": "Relax Corner",
+    "kisa": "No water limit, no rush. Just wash and unwind.",
+    "uzun": "Ten playful new rugs are waiting. Make your rug sparkle and share the before and after photo with friends."
+   },
+   "de-DE": {
+    "ad": "Wohlfühlecke",
+    "kisa": "Kein Wasserlimit, keine Eile. Einfach waschen.",
+    "uzun": "Zehn fröhliche neue Teppiche warten. Bring deinen zum Strahlen und teile das Vorher-Nachher-Foto."
+   },
+   "es-ES": {
+    "ad": "Rincón Relax",
+    "kisa": "Sin límite de agua ni prisas: lava y relájate.",
+    "uzun": "Te esperan diez alfombras nuevas y divertidas. Déjala reluciente y comparte la foto del antes y el después."
+   },
+   "es-MX": {
+    "ad": "Rincón Relax",
+    "kisa": "Sin límite de agua ni prisas: lava y relájate.",
+    "uzun": "Te esperan diez alfombras nuevas y divertidas. Déjala reluciente y comparte la foto del antes y el después."
+   },
+   "fr-FR": {
+    "ad": "Coin Détente",
+    "kisa": "Eau illimitée, rien ne presse : lave et savoure.",
+    "uzun": "Dix nouveaux tapis amusants t’attendent. Fais briller le tien et partage la photo avant/après avec tes amis."
+   },
+   "it": {
+    "ad": "Angolo Relax",
+    "kisa": "Acqua illimitata, niente fretta: solo relax.",
+    "uzun": "Ti aspettano dieci nuovi tappeti divertenti. Falli brillare e condividi la foto del prima e dopo con gli amici."
+   },
+   "pt-BR": {
+    "ad": "Cantinho Relax",
+    "kisa": "Água sem limite e sem pressa: lave e relaxe.",
+    "uzun": "Dez tapetes novos e divertidos esperam por você. Deixe tudo brilhando e compartilhe a foto do antes e depois."
+   }
+  }
+ },
+ "cayocagi": {
+  "ref": "2027-01 Cay Ismarla",
+  "rozet": "MAJOR_UPDATE",
+  "link": "cayocagi://ismarla",
+  "kart": "cay_kart.jpg",
+  "ayrinti": "cay_ayrinti.jpg",
+  "diller": {
+   "tr": {
+    "ad": "Hediye Çay Kartları",
+    "kisa": "Uzaktaki dostuna sıcacık bir çay gönder.",
+    "uzun": "Altı çaydan birini seç, notunu ekle ve kartını dostuna yolla. Yeni Şeker Kavanozu da kazandıkça doluyor."
+   },
+   "en-US": {
+    "ad": "Gift Tea Cards",
+    "kisa": "Treat a faraway friend to a warm glass of tea.",
+    "uzun": "Pick one of six teas, add a note and send your card to a friend. The new Sugar Jar fills up as you win, too."
+   },
+   "en-GB": {
+    "ad": "Gift Tea Cards",
+    "kisa": "Treat a faraway friend to a warm glass of tea.",
+    "uzun": "Pick one of six teas, add a note and send your card to a friend. The new Sugar Jar fills up as you win, too."
+   },
+   "de-DE": {
+    "ad": "Teekarten zum Verschenken",
+    "kisa": "Schick einem Freund ein Glas warmen Tee.",
+    "uzun": "Wähle einen von sechs Tees, schreib einen Gruß und verschicke die Karte. Neu: das Zuckerglas füllt sich mit."
+   },
+   "es-ES": {
+    "ad": "Tarjetas de Té",
+    "kisa": "Envía un té calentito a quien quieras.",
+    "uzun": "Elige entre seis tés, añade un mensaje y envía la tarjeta. El nuevo tarro de azúcar se llena cuando ganas."
+   },
+   "es-MX": {
+    "ad": "Tarjetas de Té",
+    "kisa": "Envía un té calentito a quien quieras.",
+    "uzun": "Elige entre seis tés, añade un mensaje y envía la tarjeta. El nuevo tarro de azúcar se llena cuando ganas."
+   },
+   "fr-FR": {
+    "ad": "Cartes de Thé",
+    "kisa": "Envoie un thé bien chaud à un proche.",
+    "uzun": "Choisis parmi six thés, ajoute un mot et envoie ta carte. Le nouveau pot à sucre se remplit quand tu gagnes."
+   },
+   "it": {
+    "ad": "Cartoline di Tè",
+    "kisa": "Manda un tè caldo a una persona cara.",
+    "uzun": "Scegli tra sei tè, aggiungi un messaggio e invia la cartolina. Il nuovo barattolo di zucchero si riempie giocando."
+   },
+   "pt-BR": {
+    "ad": "Cartões de Chá",
+    "kisa": "Mande um chá quentinho para alguém querido.",
+    "uzun": "Escolha entre seis chás, escreva um recado e envie o cartão. O novo pote de açúcar enche quando você vence."
+   }
+  }
+ },
+ "ucteuc": {
+  "ref": "2027-01 Pazarlik",
+  "rozet": "MAJOR_UPDATE",
+  "link": "ucteuc://pazarlik",
+  "kart": "uu_kart.jpg",
+  "ayrinti": "uu_ayrinti.jpg",
+  "diller": {
+   "tr": {
+    "ad": "Pazarlık Tezgâhı",
+    "kisa": "Bohçanın fiyatını pazarlıkla sen indir.",
+    "uzun": "Çarşıda yeni bir tezgâh açıldı. Boncuk tam ortadayken teklif ver, esnaf fiyatı kırsın, bohça senin olsun."
+   },
+   "en-US": {
+    "ad": "The Haggling Stall",
+    "kisa": "Talk down the price of the bazaar bundle.",
+    "uzun": "A new stall has opened in the bazaar. Make your offer when the bead is dead centre and watch the price drop."
+   },
+   "en-GB": {
+    "ad": "The Haggling Stall",
+    "kisa": "Talk down the price of the bazaar bundle.",
+    "uzun": "A new stall has opened in the bazaar. Make your offer when the bead is dead centre and watch the price drop."
+   },
+   "de-DE": {
+    "ad": "Der Feilschstand",
+    "kisa": "Handle den Preis des Bündels herunter.",
+    "uzun": "Im Basar gibt es einen neuen Stand. Biete, wenn die Perle genau in der Mitte ist, und der Preis sinkt."
+   },
+   "es-ES": {
+    "ad": "El Puesto del Regateo",
+    "kisa": "Baja tú el precio del atado del bazar.",
+    "uzun": "Hay un puesto nuevo en el bazar. Haz tu oferta con la cuenta justo en el centro y verás bajar el precio."
+   },
+   "es-MX": {
+    "ad": "El Puesto del Regateo",
+    "kisa": "Baja tú el precio del atado del bazar.",
+    "uzun": "Hay un puesto nuevo en el bazar. Haz tu oferta con la cuenta justo en el centro y verás bajar el precio."
+   },
+   "fr-FR": {
+    "ad": "L’Étal du Marchandage",
+    "kisa": "Fais baisser le prix du baluchon.",
+    "uzun": "Un nouvel étal ouvre au bazar. Fais ton offre quand la perle est au milieu et regarde le prix baisser."
+   },
+   "it": {
+    "ad": "Il Banco delle Trattative",
+    "kisa": "Fai scendere il prezzo del fagotto.",
+    "uzun": "Nel bazar ha aperto un nuovo banco. Fai l’offerta con la perla al centro e guarda scendere il prezzo."
+   },
+   "pt-BR": {
+    "ad": "A Barraca da Pechincha",
+    "kisa": "Baixe você mesmo o preço da trouxa.",
+    "uzun": "Abriu uma barraca nova no bazar. Faça sua oferta com a conta bem no meio e veja o preço cair."
+   }
+  }
+ },
+ "lokum": {
+  "ref": "2027-01 Lokum Kutum",
+  "rozet": "MAJOR_UPDATE",
+  "link": "lokumustasi://kutu",
+  "kart": "lokum_kart.jpg",
+  "ayrinti": "lokum_ayrinti.jpg",
+  "diller": {
+   "tr": {
+    "ad": "Lokum Kutum",
+    "kisa": "Kutunu diz, selamını seç, arkadaşına gönder.",
+    "uzun": "Her bölümde lokum topla, 16 gözü doldur. Dört aynı ya da dört farklı lokum dizen fazladan altın kazanır."
+   },
+   "en-US": {
+    "ad": "My Delight Box",
+    "kisa": "Fill your box, pick a greeting, send it off.",
+    "uzun": "Collect delights in every level and fill all 16 spaces. Four alike or four different in a row earn extra coins."
+   },
+   "en-GB": {
+    "ad": "My Delight Box",
+    "kisa": "Fill your box, pick a greeting, send it off.",
+    "uzun": "Collect delights in every level and fill all 16 spaces. Four alike or four different in a row earn extra coins."
+   },
+   "de-DE": {
+    "ad": "Meine Lokumbox",
+    "kisa": "Füll die Box, wähl einen Gruß, schick sie los.",
+    "uzun": "Sammle Lokum in jedem Level und fülle 16 Fächer. Vier gleiche oder vier verschiedene bringen Extra-Münzen."
+   },
+   "es-ES": {
+    "ad": "Mi Caja de Dulces",
+    "kisa": "Llena tu caja, elige un saludo y envíala.",
+    "uzun": "Consigue dulces en cada nivel y llena los 16 huecos. Cuatro iguales o cuatro distintos dan monedas extra."
+   },
+   "es-MX": {
+    "ad": "Mi Caja de Dulces",
+    "kisa": "Llena tu caja, elige un saludo y envíala.",
+    "uzun": "Consigue dulces en cada nivel y llena los 16 huecos. Cuatro iguales o cuatro distintos dan monedas extra."
+   },
+   "fr-FR": {
+    "ad": "Ma Boîte de Loukoums",
+    "kisa": "Remplis-la, choisis un mot doux, envoie-la.",
+    "uzun": "Gagne des loukoums à chaque niveau et remplis les 16 cases. Quatre pareils ou tous différents : bonus garanti."
+   },
+   "it": {
+    "ad": "La Mia Scatola",
+    "kisa": "Riempila, scegli un saluto e inviala.",
+    "uzun": "Raccogli dolcetti in ogni livello e riempi i 16 spazi. Quattro uguali o tutti diversi danno monete extra."
+   },
+   "pt-BR": {
+    "ad": "Minha Caixa de Doces",
+    "kisa": "Encha a caixa, escolha um recado e envie.",
+    "uzun": "Junte doces em cada nível e preencha os 16 espaços. Quatro iguais ou todos diferentes rendem moedas extras."
+   }
+  }
+ },
+ "vizir": {
+  "ref": "2027-01 Mektup Arsivi",
+  "rozet": "MAJOR_UPDATE",
+  "link": "vizir://arsiv",
+  "kart": "vizir_kart.jpg",
+  "ayrinti": "vizir_ayrinti.jpg",
+  "diller": {
+   "tr": {
+    "ad": "Mektup Arşivi",
+    "kisa": "Kaçırdığın kelimeleri şimdi oyna.",
+    "uzun": "Kraliçenin son 14 mektubu burada. Gizli kelimeleri bul, serini kurtar, sonucunu arkadaşlarınla paylaş."
+   },
+   "en-US": {
+    "ad": "The Letter Archive",
+    "kisa": "Play the words you missed.",
+    "uzun": "The Queen’s last 14 letters are here. Find the hidden words, save your streak and share your result."
+   },
+   "en-GB": {
+    "ad": "The Letter Archive",
+    "kisa": "Play the words you missed.",
+    "uzun": "The Queen’s last 14 letters are here. Find the hidden words, save your streak and share your result."
+   },
+   "de-DE": {
+    "ad": "Das Briefarchiv",
+    "kisa": "Spiel die Wörter nach, die du verpasst hast.",
+    "uzun": "Die letzten 14 Briefe der Königin warten. Finde die versteckten Wörter, rette deine Serie und teile dein Ergebnis."
+   },
+   "es-ES": {
+    "ad": "El Archivo de Cartas",
+    "kisa": "Juega las palabras que te perdiste.",
+    "uzun": "Aquí están las últimas 14 cartas de la Reina. Halla las palabras ocultas, salva tu racha y comparte el resultado."
+   },
+   "es-MX": {
+    "ad": "El Archivo de Cartas",
+    "kisa": "Juega las palabras que te perdiste.",
+    "uzun": "Aquí están las últimas 14 cartas de la Reina. Halla las palabras ocultas, salva tu racha y comparte el resultado."
+   }
+  }
+ },
+ "pati": {
+  "ref": "2027-01 Kaptan Kedin",
+  "rozet": "MAJOR_UPDATE",
+  "link": "pativapuru://kaptan",
+  "kart": "pati_kart.jpg",
+  "ayrinti": "pati_ayrinti.jpg",
+  "diller": {
+   "tr": {
+    "ad": "Kaptan Kedin",
+    "kisa": "Rengini, desenini ve şapkasını sen seç.",
+    "uzun": "10 renk, 6 desen, 10 şapka: kendi kaptanını yarat, adını koy, resmini paylaş. Vapuru artık o sürecek."
+   },
+   "en-US": {
+    "ad": "Your Own Captain",
+    "kisa": "Pick the colour, coat and hat of your cat.",
+    "uzun": "10 colours, 6 coats, 10 hats: create your captain, give it a name and share its picture. It steers the ferry now."
+   },
+   "en-GB": {
+    "ad": "Your Own Captain",
+    "kisa": "Pick the colour, coat and hat of your cat.",
+    "uzun": "10 colours, 6 coats, 10 hats: create your captain, give it a name and share its picture. It steers the ferry now."
+   },
+   "de-DE": {
+    "ad": "Dein Eigener Kapitän",
+    "kisa": "Wähle Farbe, Fell und Hut deiner Katze.",
+    "uzun": "10 Farben, 6 Muster, 10 Hüte: Gestalte deinen Kapitän, gib ihm einen Namen und teile sein Bild."
+   },
+   "es-ES": {
+    "ad": "Tu Propio Capitán",
+    "kisa": "Elige el color, el pelaje y el sombrero.",
+    "uzun": "10 colores, 6 pelajes y 10 sombreros: crea a tu capitán, ponle nombre y comparte su foto. Él llevará el ferri."
+   },
+   "es-MX": {
+    "ad": "Tu Propio Capitán",
+    "kisa": "Elige el color, el pelaje y el sombrero.",
+    "uzun": "10 colores, 6 pelajes y 10 sombreros: crea a tu capitán, ponle nombre y comparte su foto. Él llevará el ferri."
+   },
+   "fr-FR": {
+    "ad": "Ton Propre Capitaine",
+    "kisa": "Choisis sa couleur, son pelage, son chapeau.",
+    "uzun": "10 couleurs, 6 pelages, 10 chapeaux : crée ton capitaine, donne-lui un nom et partage sa photo."
+   },
+   "it": {
+    "ad": "Il Tuo Capitano",
+    "kisa": "Scegli colore, manto e cappello del gatto.",
+    "uzun": "10 colori, 6 manti, 10 cappelli: crea il tuo capitano, dagli un nome e condividi la sua foto."
+   },
+   "pt-BR": {
+    "ad": "Seu Próprio Capitão",
+    "kisa": "Escolha a cor, a pelagem e o chapéu.",
+    "uzun": "10 cores, 6 pelagens, 10 chapéus: crie seu capitão, dê um nome e compartilhe a foto dele."
+   }
+  }
+ },
+ "misafir": {
+  "ref": "2027-01 Ceyiz Sandigi",
+  "rozet": "MAJOR_UPDATE",
+  "link": "misafirgeliyor://sandik",
+  "kart": "misafir_kart.jpg",
+  "ayrinti": "misafir_ayrinti.jpg",
+  "diller": {
+   "tr": {
+    "ad": "Çeyiz Sandığı",
+    "kisa": "Yıldız topla, 30 basamakta ödülleri al.",
+    "uzun": "Kazandığın her bölüm sandığa yıldız ekler. 30 basamakta altın, terlik, halı ve daha fazlası var."
+   },
+   "en-US": {
+    "ad": "The Hope Chest",
+    "kisa": "Collect stars and climb 30 reward steps.",
+    "uzun": "Every level you win adds stars to the chest. Coins, slippers, rugs and more are waiting on 30 steps."
+   },
+   "en-GB": {
+    "ad": "The Hope Chest",
+    "kisa": "Collect stars and climb 30 reward steps.",
+    "uzun": "Every level you win adds stars to the chest. Coins, slippers, rugs and more are waiting on 30 steps."
+   },
+   "de-DE": {
+    "ad": "Die Aussteuertruhe",
+    "kisa": "Sammle Sterne und hol dir 30 Belohnungen.",
+    "uzun": "Jedes gewonnene Level legt Sterne in die Truhe. Auf 30 Stufen warten Münzen, Pantoffeln, Teppiche und mehr."
+   },
+   "es-ES": {
+    "ad": "El Baúl de la Novia",
+    "kisa": "Junta estrellas y sube 30 pasos de premios.",
+    "uzun": "Cada nivel ganado suma estrellas al baúl. Monedas, zapatillas, alfombras y más te esperan en 30 pasos."
+   },
+   "es-MX": {
+    "ad": "El Baúl de la Novia",
+    "kisa": "Junta estrellas y sube 30 pasos de premios.",
+    "uzun": "Cada nivel ganado suma estrellas al baúl. Monedas, zapatillas, alfombras y más te esperan en 30 pasos."
+   },
+   "fr-FR": {
+    "ad": "Le Coffre de Mariée",
+    "kisa": "Gagne des étoiles, 30 paliers de cadeaux.",
+    "uzun": "Chaque niveau gagné ajoute des étoiles au coffre. Pièces, pantoufles, tapis et plus sur 30 paliers."
+   },
+   "it": {
+    "ad": "Il Baule della Sposa",
+    "kisa": "Raccogli stelle e ritira premi in 30 tappe.",
+    "uzun": "Ogni livello vinto aggiunge stelle al baule. Monete, pantofole, tappeti e altro ti aspettano in 30 tappe."
+   },
+   "pt-BR": {
+    "ad": "O Baú da Noiva",
+    "kisa": "Junte estrelas e pegue prêmios em 30 etapas.",
+    "uzun": "Cada nível vencido põe estrelas no baú. Moedas, chinelos, tapetes e mais esperam por você em 30 etapas."
+   }
+  }
+ },
+ "tikir": {
+  "ref": "2027-01 Mucit Masasi",
+  "rozet": "MAJOR_UPDATE",
+  "link": "tikirtikir://mucit",
+  "kart": "tikir_kart.jpg",
+  "ayrinti": "tikir_ayrinti.jpg",
+  "diller": {
+   "tr": {
+    "ad": "Mucit Masası",
+    "kisa": "Cihazları birleştir, kendi icadını yap.",
+    "uzun": "Tepe, yüz ve gövde seç: 1.728 farklı icat mümkün. En komik olanını yap, adını gör, arkadaşlarınla paylaş."
+   },
+   "en-US": {
+    "ad": "The Inventor’s Bench",
+    "kisa": "Mix old machines into your own invention.",
+    "uzun": "Choose a top, a face and a body: 1,728 inventions are possible. Build the funniest one and share it."
+   },
+   "en-GB": {
+    "ad": "The Inventor’s Bench",
+    "kisa": "Mix old machines into your own invention.",
+    "uzun": "Choose a top, a face and a body: 1,728 inventions are possible. Build the funniest one and share it."
+   },
+   "de-DE": {
+    "ad": "Der Erfindertisch",
+    "kisa": "Kombiniere Geräte zu deiner Erfindung.",
+    "uzun": "Wähle Oberteil, Front und Gehäuse: 1.728 Erfindungen sind möglich. Bau die lustigste und teile sie."
+   },
+   "es-ES": {
+    "ad": "La Mesa de Inventos",
+    "kisa": "Combina aparatos y crea tu propio invento.",
+    "uzun": "Elige parte de arriba, frente y cuerpo: hay 1728 inventos posibles. Crea el más divertido y compártelo."
+   },
+   "es-MX": {
+    "ad": "La Mesa de Inventos",
+    "kisa": "Combina aparatos y crea tu propio invento.",
+    "uzun": "Elige parte de arriba, frente y cuerpo: hay 1728 inventos posibles. Crea el más divertido y compártelo."
+   },
+   "fr-FR": {
+    "ad": "La Table d’Inventeur",
+    "kisa": "Mélange les machines, crée ton invention.",
+    "uzun": "Choisis le dessus, la façade et le corps : 1 728 inventions possibles. Crée la plus drôle et partage-la."
+   },
+   "it": {
+    "ad": "Il Banco dell’Inventore",
+    "kisa": "Combina gli apparecchi e crea un’invenzione.",
+    "uzun": "Scegli parte alta, frontale e corpo: 1.728 invenzioni possibili. Crea la più buffa e condividila."
+   },
+   "pt-BR": {
+    "ad": "A Mesa do Inventor",
+    "kisa": "Combine aparelhos e crie seu invento.",
+    "uzun": "Escolha topo, frente e corpo: 1.728 inventos possíveis. Crie o mais engraçado e compartilhe."
+   }
+  }
+ }
+}
