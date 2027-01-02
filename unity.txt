@@ -1,0 +1,400 @@
+01-02 09:35:22.055   782  4558 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+01-02 09:35:22.055   782  4558 E BackupHelper: 	at libcore.io.Linux.open(Native Method)
+01-02 09:35:22.055   782  4558 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:35:22.055   782  4558 E BackupHelper: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+01-02 09:35:22.055   782  4558 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:35:22.055   782  4558 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+01-02 09:35:22.729  3345  3411 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+01-02 09:35:22.729  3345  3411 E BugleRcsEngine: 	at libcore.io.Linux.open(Native Method)
+01-02 09:35:22.729  3345  3411 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:35:22.729  3345  3411 E BugleRcsEngine: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+01-02 09:35:22.729  3345  3411 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:35:22.729  3345  3411 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+01-02 09:35:24.801  3345  3493 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+01-02 09:35:24.801  3345  3493 E BugleRcsEngine: 	at libcore.io.Linux.open(Native Method)
+01-02 09:35:24.801  3345  3493 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:35:24.801  3345  3493 E BugleRcsEngine: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+01-02 09:35:24.801  3345  3493 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:35:24.801  3345  3493 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+01-02 09:35:25.363   522   730 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity} from uid 2000
+01-02 09:35:25.431   522   569 I ActivityManager: Start proc 4769:com.dsco.vizir/u0a167 for pre-top-activity {com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity}
+01-02 09:35:26.967  4780  4780 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+01-02 09:35:27.913  4769  4769 V Unity   : Context Type: GameActivity
+01-02 09:35:27.941  4769  5062 I Unity   : UnityApplication::CreateInstance
+01-02 09:35:27.943  4769  5062 I Unity   : GameActivity Package Version '4.4.0'
+01-02 09:35:27.950  4769  5062 I Unity   : Starting Game Loop
+01-02 09:35:27.957  4769  5062 I Unity   : Handle cmd APP_CMD_START(11)
+01-02 09:35:27.962  4769  5062 I Unity   : Handle cmd APP_CMD_RESUME(12)
+01-02 09:35:27.986  4769  5062 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:35:28.188  4769  5062 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:35:28.234  4769  5062 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+01-02 09:35:28.239  4769  5062 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+01-02 09:35:28.326   522   567 D ArtManagerInternalImpl: /data/misc/iorapd/com.dsco.vizir/31/com.unity3d.player.UnityPlayerGameActivity/compiled_traces/compiled_trace.pb doesn't exist
+01-02 09:35:28.328   522   567 I ActivityTaskManager: Displayed com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity: +2s941ms
+01-02 09:35:28.638  4769  5062 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+01-02 09:35:28.639  4769  5062 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+01-02 09:35:28.759  5116  5212 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+01-02 09:35:28.992  4769  5062 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~LmAZ5Wdg9zpENQtiNvlbtg==/com.dsco.vizir-PV1vEnj53HGsR6DudgR_nQ==/base.apk"],nativeLibraryDirectories=[/data/app/~~LmAZ5Wdg9zpENQtiNvlbtg==/com.dsco.vizir-PV1vEnj53HGsR6DudgR_nQ==/lib/arm, /data/app/~~LmAZ5Wdg9zpENQtiNvlbtg==/com.dsco.vizir-PV1vEnj53HGsR6DudgR_nQ==/base.apk!/lib/armeabi-v7a, /system/lib]]
+01-02 09:35:29.017  4769  5062 I Unity   : SystemInfo CPU = x86-64 SSE3 SSE4.1 SSE4.2 AVX AVX2, Cores = 1, Memory = 5939mb
+01-02 09:35:29.018  4769  5062 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+01-02 09:35:29.019  4769  5062 I Unity   : ApplicationInfo 'com.dsco.vizir', Version '2.1.1', Min API Level '26', Target API Level '36'
+01-02 09:35:29.020  4769  5062 I Unity   : Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch, Version '6000.6.12f1 (ab2f669eaf9f)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'armeabi-v7a', Stripping 'Enabled'
+01-02 09:35:29.020  4769  5062 I Unity   : Device Model 'Google sdk_gphone_x86_64', OS 'Android OS 11 (API 30)'
+01-02 09:35:29.159  2952  5157 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:35:29.160  2952  5157 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:35:29.870  2952  3222 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:35:29.871  2952  3222 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:35:30.187  4769  5062 I chatty  : uid=10167(com.dsco.vizir) Unity Main Thre identical 1 line
+01-02 09:35:30.366   443   443 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+01-02 09:35:30.438  4769  5062 I Unity   : Company Name: D&S Co.
+01-02 09:35:30.438  4769  5062 I Unity   : Product Name: Vizir
+01-02 09:35:30.565  4769  5062 I chatty  : uid=10167(com.dsco.vizir) Unity Main Thre identical 2 lines
+01-02 09:35:30.581  4769  5062 I chatty  : uid=10167(com.dsco.vizir) Unity Main Thre identical 4 lines
+01-02 09:35:32.445  2952  3035 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:35:32.446  2952  3035 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:35:33.323  5654  5711 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+01-02 09:35:35.796  5900  5900 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+01-02 09:35:36.011  5940  5970 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+01-02 09:35:36.173  4769  5062 I Unity   :     HasWindow = 1, HasFocus = 0
+01-02 09:35:36.176  4769  5062 I Unity   : Handle cmd APP_CMD_WINDOW_RESIZED(3)
+01-02 09:35:36.179  4769  5062 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+01-02 09:35:36.181  4769  5062 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+01-02 09:35:36.181  4769  5062 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:35:36.202  4769  5062 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:35:38.461  2952  5641 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:35:38.461  2952  5641 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:35:40.253  4769  4769 I Unity   : PERDE|kuruldu 1
+01-02 09:35:40.253  4769  4769 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:35:40.253  4769  4769 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:35:40.253  4769  4769 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:35:40.253  4769  4769 I Unity   : Vizir.VZAkici:PerdeKur(AndroidJavaObject)
+01-02 09:35:40.253  4769  4769 I Unity   : Vizir.<>c__DisplayClass28_0:<Halka>b__0()
+01-02 09:35:40.253  4769  4769 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:35:40.253  4769  4769 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:35:40.253  4769  4769 I Unity   : 
+01-02 09:35:44.130  4769  4769 I Unity   : PERDE|halka
+01-02 09:35:44.130  4769  4769 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:35:44.130  4769  4769 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:35:44.130  4769  4769 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:35:44.130  4769  4769 I Unity   : Vizir.<>c:<PerdeKur>b__29_1()
+01-02 09:35:44.130  4769  4769 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:35:44.130  4769  4769 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:35:44.130  4769  4769 I Unity   : 
+01-02 09:35:59.519   522   567 I ActivityTaskManager: Fully drawn com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity: +34s159ms
+01-02 09:35:59.991   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 357939473482252288 seems implausible relative to expectedPresent 86476945172
+01-02 09:36:00.458   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2537736621466320896 seems implausible relative to expectedPresent 86943611820
+01-02 09:36:00.941   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4372173958825377792 seems implausible relative to expectedPresent 87426945134
+01-02 09:36:01.308   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6652681638859767808 seems implausible relative to expectedPresent 87793611786
+01-02 09:36:04.876   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8269274957905657856 seems implausible relative to expectedPresent 91360278310
+01-02 09:36:06.280  6446  6479 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+01-02 09:36:08.207   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7243310822552764416 seems implausible relative to expectedPresent 94693611510
+01-02 09:36:08.741   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 930195207989755904 seems implausible relative to expectedPresent 95226944822
+01-02 09:36:08.957   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3236434402166702080 seems implausible relative to expectedPresent 95443611480
+01-02 09:36:12.625   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4172991655017709568 seems implausible relative to expectedPresent 99110278000
+01-02 09:36:15.125   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8373189840501473280 seems implausible relative to expectedPresent 101610277900
+01-02 09:36:16.840   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6651240462583595008 seems implausible relative to expectedPresent 103326944498
+01-02 09:36:19.624   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2784131417699778560 seems implausible relative to expectedPresent 106110277720
+01-02 09:36:21.059   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8866189555653410816 seems implausible relative to expectedPresent 107543610996
+01-02 09:36:24.541   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2478221401379569664 seems implausible relative to expectedPresent 111026944190
+01-02 09:36:24.587  4769  4769 I Unity   : PERDE|kalkti
+01-02 09:36:24.587  4769  4769 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:36:24.587  4769  4769 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:36:24.587  4769  4769 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:36:24.587  4769  4769 I Unity   : Vizir.VZAkici:PerdeAl()
+01-02 09:36:24.587  4769  4769 I Unity   : Vizir.<>c__DisplayClass28_0:<Halka>b__0()
+01-02 09:36:24.587  4769  4769 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:36:24.587  4769  4769 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:36:24.587  4769  4769 I Unity   : 
+01-02 09:36:26.458   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8427707054390509568 seems implausible relative to expectedPresent 112943610780
+01-02 09:36:30.207   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7044471974394855424 seems implausible relative to expectedPresent 116693610630
+01-02 09:36:33.074   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4906512373424062464 seems implausible relative to expectedPresent 119560277182
+01-02 09:36:37.508   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5065985011635716096 seems implausible relative to expectedPresent 123993610338
+01-02 09:36:41.707   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5209287222531981312 seems implausible relative to expectedPresent 128193610170
+01-02 09:36:46.008   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5012487049320595456 seems implausible relative to expectedPresent 132493609998
+01-02 09:36:50.158   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5107694749012197376 seems implausible relative to expectedPresent 136643609832
+01-02 09:36:54.391   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4162381732881891328 seems implausible relative to expectedPresent 140876942996
+01-02 09:36:58.508   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3934864069533630464 seems implausible relative to expectedPresent 144993609498
+01-02 09:37:02.807   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3087752276580761600 seems implausible relative to expectedPresent 149293609326
+01-02 09:37:06.924   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3286227366778503168 seems implausible relative to expectedPresent 153410275828
+01-02 09:37:11.124   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2498218584426151936 seems implausible relative to expectedPresent 157610275660
+01-02 09:37:12.541   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8537931686325780480 seems implausible relative to expectedPresent 159026942270
+01-02 09:37:13.822  2952  2977 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:37:13.822  2952  2977 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:37:15.274   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2336768530386518016 seems implausible relative to expectedPresent 161760275494
+01-02 09:37:16.591   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8221824910838726656 seems implausible relative to expectedPresent 163076942108
+01-02 09:37:19.307   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1211002952941043712 seems implausible relative to expectedPresent 165793608666
+01-02 09:37:20.908   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7331131053941194752 seems implausible relative to expectedPresent 167393608602
+01-02 09:37:23.641   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1306788110985592832 seems implausible relative to expectedPresent 170126941826
+01-02 09:37:25.041   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7585864962971533312 seems implausible relative to expectedPresent 171526941770
+01-02 09:37:27.724   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 863281661922508800 seems implausible relative to expectedPresent 174210274996
+01-02 09:37:29.075   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6434679750433701888 seems implausible relative to expectedPresent 175560274942
+01-02 09:37:29.432  4769  5062 W UnityNotifications: No custom_notification_android_activity found, attempting to find app activity class
+01-02 09:37:29.463  4769  6845 D UnityNotifications: Checking for invalid notification IDs still hanging around
+01-02 09:37:31.068  4769  5062 W Unity   : Vizir IAP baglanti koptu: GooglePlayStore connection failed
+01-02 09:37:31.068  4769  5062 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:37:31.068  4769  5062 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:37:31.068  4769  5062 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:37:31.068  4769  5062 W Unity   : System.Action`1:Invoke(T)
+01-02 09:37:31.068  4769  5062 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:SendDisconnectionEvent(StoreConnectionFailureDescription)
+01-02 09:37:31.068  4769  5062 W Unity   : UnityEngine.Purchasing.<OnStoreConnectionFailed>d__12:MoveNext()
+01-02 09:37:31.068  4769  5062 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+01-02 09:37:31.068  4769  5062 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:OnStoreConnectionFailed(StoreConnectionFailureDescription)
+01-02 09:37:31.068  4769  5062 W Unity   : System.Action`1:Invoke(T)
+01-02 09:37:31.068  4769  5062 W Unity   : UnityEngine.Purchasing.BillingClientStateListener:HandleBillingSetupFinished(AndroidJavaObject)
+01-02 09:37:31.068  4769  5062 W Unity   : System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+01-02 09:37:31.068  4769  5062 W Unity   : System.Reflection.MethodBase:Invoke(Object, Object[])
+01-02 09:37:31.068  4769  5062 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, Object[])
+01-02 09:37:31.068  4769  5062 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, IntPtr)
+01-02 09:37:31.068  4769  5062 W Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:37:31.068  4769  5062 W Unity   : 
+01-02 09:37:32.374   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1382113234537938944 seems implausible relative to expectedPresent 178860274810
+01-02 09:37:33.758   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8177765521408655360 seems implausible relative to expectedPresent 180243608088
+01-02 09:37:36.974   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1427253538387394560 seems implausible relative to expectedPresent 183460274626
+01-02 09:37:38.458   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8769576628561903616 seems implausible relative to expectedPresent 184943607900
+01-02 09:37:41.241   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3111903831168909312 seems implausible relative to expectedPresent 187726941122
+01-02 09:37:42.691   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8810418473306947584 seems implausible relative to expectedPresent 189176941064
+01-02 09:37:43.991   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3622298086560235520 seems implausible relative to expectedPresent 190476941012
+01-02 09:37:44.441   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6040524382567137280 seems implausible relative to expectedPresent 190926940994
+01-02 09:37:44.841   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8222610241313832960 seems implausible relative to expectedPresent 191326940978
+01-02 09:37:47.741   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1089019563837751296 seems implausible relative to expectedPresent 194226940862
+01-02 09:37:48.207   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3614293757874143232 seems implausible relative to expectedPresent 194693607510
+01-02 09:37:48.724   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6067400187666497536 seems implausible relative to expectedPresent 195210274156
+01-02 09:37:49.157   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8018880662356361216 seems implausible relative to expectedPresent 195643607472
+01-02 09:37:52.057   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1866333714414305280 seems implausible relative to expectedPresent 198543607356
+01-02 09:37:52.524   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3858453053694803968 seems implausible relative to expectedPresent 199010274004
+01-02 09:37:52.958   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6259142508605865984 seems implausible relative to expectedPresent 199443607320
+01-02 09:37:53.562   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8104231841600372736 seems implausible relative to expectedPresent 200043607296
+01-02 09:37:56.816   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1204204891589836800 seems implausible relative to expectedPresent 203285273833
+01-02 09:37:57.317   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6141806862527365120 seems implausible relative to expectedPresent 203785273813
+01-02 09:37:57.707   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8314438909845045248 seems implausible relative to expectedPresent 204193607130
+01-02 09:38:00.124   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 113710186874535936 seems implausible relative to expectedPresent 206610273700
+01-02 09:38:00.508   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1983165818527023104 seems implausible relative to expectedPresent 206993607018
+01-02 09:38:00.925   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3690417281487077376 seems implausible relative to expectedPresent 207410273668
+01-02 09:38:01.341   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5380827026628280320 seems implausible relative to expectedPresent 207826940318
+01-02 09:38:01.708   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7100470470964674560 seems implausible relative to expectedPresent 208193606970
+01-02 09:38:02.108   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8705965800676130816 seems implausible relative to expectedPresent 208593606954
+01-02 09:38:04.457   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 533239315287769088 seems implausible relative to expectedPresent 210943606860
+01-02 09:38:04.857   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2136747032918884352 seems implausible relative to expectedPresent 211343606844
+01-02 09:38:05.241   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3870393230281408512 seems implausible relative to expectedPresent 211726940162
+01-02 09:38:05.624   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5489546246756499456 seems implausible relative to expectedPresent 212110273480
+01-02 09:38:06.141   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7133690110263951360 seems implausible relative to expectedPresent 212626940126
+01-02 09:38:06.593   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8931431921355849728 seems implausible relative to expectedPresent 213076940108
+01-02 09:38:08.924   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1268948972366462976 seems implausible relative to expectedPresent 215410273348
+01-02 09:38:09.341   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2901403678650925056 seems implausible relative to expectedPresent 215826939998
+01-02 09:38:09.727   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4686878814037344256 seems implausible relative to expectedPresent 216210273316
+01-02 09:38:10.091   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6314054567428358144 seems implausible relative to expectedPresent 216576939968
+01-02 09:38:10.524   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7931835101334208512 seems implausible relative to expectedPresent 217010273284
+01-02 09:38:13.274   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1452279041510866944 seems implausible relative to expectedPresent 219760273174
+01-02 09:38:13.657   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3150202423914528768 seems implausible relative to expectedPresent 220143606492
+01-02 09:38:14.074   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4776345293505429504 seems implausible relative to expectedPresent 220560273142
+01-02 09:38:14.474   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6539046274610495488 seems implausible relative to expectedPresent 220960273126
+01-02 09:38:14.974   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8220868052254720000 seems implausible relative to expectedPresent 221460273106
+01-02 09:38:17.374   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 518465383703773184 seems implausible relative to expectedPresent 223860273010
+01-02 09:38:17.741   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2209414327629250560 seems implausible relative to expectedPresent 224226939662
+01-02 09:38:18.175   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3907780641420214272 seems implausible relative to expectedPresent 224660272978
+01-02 09:38:18.574   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5613669092213915648 seems implausible relative to expectedPresent 225060272962
+01-02 09:38:18.957   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7353557874217320448 seems implausible relative to expectedPresent 225443606280
+01-02 09:38:19.391   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9023704668030631936 seems implausible relative to expectedPresent 225876939596
+01-02 09:38:21.708   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 601487720010743808 seems implausible relative to expectedPresent 228193606170
+01-02 09:38:22.091   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2472773493062631424 seems implausible relative to expectedPresent 228576939488
+01-02 09:38:22.491   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4078665239665573888 seems implausible relative to expectedPresent 228976939472
+01-02 09:38:22.941   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5773966986916659200 seems implausible relative to expectedPresent 229426939454
+01-02 09:38:23.308   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7587951015702298624 seems implausible relative to expectedPresent 229793606106
+01-02 09:38:26.141   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1309728634574995456 seems implausible relative to expectedPresent 232626939326
+01-02 09:38:26.541   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2992726258300747776 seems implausible relative to expectedPresent 233026939310
+01-02 09:38:26.908   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4780328540665020416 seems implausible relative to expectedPresent 233393605962
+01-02 09:38:27.308   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6317595725014237184 seems implausible relative to expectedPresent 233793605946
+01-02 09:38:27.724   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8096534770579668992 seems implausible relative to expectedPresent 234210272596
+01-02 09:38:30.474   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1641698790165446656 seems implausible relative to expectedPresent 236960272486
+01-02 09:38:30.874   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3201561900538134528 seems implausible relative to expectedPresent 237360272470
+01-02 09:38:31.241   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4943163721657614336 seems implausible relative to expectedPresent 237726939122
+01-02 09:38:31.707   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6536402224023601152 seems implausible relative to expectedPresent 238193605770
+01-02 09:38:32.091   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8430453913609568256 seems implausible relative to expectedPresent 238576939088
+01-02 09:38:34.576   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 465612985038012416 seems implausible relative to expectedPresent 241060272322
+01-02 09:38:34.974   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2372572773630345216 seems implausible relative to expectedPresent 241460272306
+01-02 09:38:35.408   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4109179788302745600 seems implausible relative to expectedPresent 241893605622
+01-02 09:38:35.808   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5839974101610921984 seems implausible relative to expectedPresent 242293605606
+01-02 09:38:36.191   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7652848461171130368 seems implausible relative to expectedPresent 242676938924
+01-02 09:38:39.091   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1236251811543777280 seems implausible relative to expectedPresent 245576938808
+01-02 09:38:39.492   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3095650175977259008 seems implausible relative to expectedPresent 245976938792
+01-02 09:38:39.875   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4995742865914068992 seems implausible relative to expectedPresent 246360272110
+01-02 09:38:40.341   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6680664076642680832 seems implausible relative to expectedPresent 246826938758
+01-02 09:38:40.708   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8543509659137343488 seems implausible relative to expectedPresent 247193605410
+01-02 09:38:43.374   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1675956102153371648 seems implausible relative to expectedPresent 249860271970
+01-02 09:38:43.741   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3284235343766749184 seems implausible relative to expectedPresent 250226938622
+01-02 09:38:44.142   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4843606766283390976 seems implausible relative to expectedPresent 250626938606
+01-02 09:38:44.540   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6632818742260662272 seems implausible relative to expectedPresent 251026938590
+01-02 09:38:44.941   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8323183175496892416 seems implausible relative to expectedPresent 251426938574
+01-02 09:38:47.391   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 321982509791313920 seems implausible relative to expectedPresent 253876938476
+01-02 09:38:47.824   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2094773597435330560 seems implausible relative to expectedPresent 254310271792
+01-02 09:38:48.207   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3950627187920470016 seems implausible relative to expectedPresent 254693605110
+01-02 09:38:48.608   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5515495683244687360 seems implausible relative to expectedPresent 255093605094
+01-02 09:38:49.057   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7220057959806533632 seems implausible relative to expectedPresent 255543605076
+01-02 09:38:51.807   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 843268003381379072 seems implausible relative to expectedPresent 258293604966
+01-02 09:38:52.341   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2558570322408243200 seems implausible relative to expectedPresent 258826938278
+01-02 09:38:52.759   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4391801555641171968 seems implausible relative to expectedPresent 259243604928
+01-02 09:38:53.176   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6701653865286074368 seems implausible relative to expectedPresent 259660271578
+01-02 09:38:53.557   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8465271809023934464 seems implausible relative to expectedPresent 260043604896
+01-02 09:38:55.907   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 58545502370660352 seems implausible relative to expectedPresent 262393604802
+01-02 09:38:56.291   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1738623166810423296 seems implausible relative to expectedPresent 262776938120
+01-02 09:38:56.693   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3377157910403481600 seems implausible relative to expectedPresent 263176938104
+01-02 09:38:57.107   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5186599079265697792 seems implausible relative to expectedPresent 263593604754
+01-02 09:38:57.493   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6923102542276591616 seems implausible relative to expectedPresent 263976938072
+01-02 09:38:57.908   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8483027933970038784 seems implausible relative to expectedPresent 264393604722
+01-02 09:39:00.494   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 368578635755421696 seems implausible relative to expectedPresent 266976937952
+01-02 09:39:01.024   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2492639473448255488 seems implausible relative to expectedPresent 267510271264
+01-02 09:39:01.441   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4864484443395457024 seems implausible relative to expectedPresent 267926937914
+01-02 09:39:01.807   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7029550918706135040 seems implausible relative to expectedPresent 268293604566
+01-02 09:39:02.224   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8565071949741424640 seems implausible relative to expectedPresent 268710271216
+01-02 09:39:04.608   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 515732070811566080 seems implausible relative to expectedPresent 271093604454
+01-02 09:39:05.043   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2176719335765049344 seems implausible relative to expectedPresent 271526937770
+01-02 09:39:05.441   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4031386527434014720 seems implausible relative to expectedPresent 271926937754
+01-02 09:39:05.825   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5729997160439611392 seems implausible relative to expectedPresent 272310271072
+01-02 09:39:06.257   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7455590590474878976 seems implausible relative to expectedPresent 272743604388
+01-02 09:39:09.057   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1141601366678962176 seems implausible relative to expectedPresent 275543604276
+01-02 09:39:09.458   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2930655532672876544 seems implausible relative to expectedPresent 275943604260
+01-02 09:39:09.941   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4598864063580078080 seems implausible relative to expectedPresent 276426937574
+01-02 09:39:10.459   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6573958212628774912 seems implausible relative to expectedPresent 276943604220
+01-02 09:39:10.874   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8532668886804332544 seems implausible relative to expectedPresent 277360270870
+01-02 09:39:13.241   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 743729808424304640 seems implausible relative to expectedPresent 279726937442
+01-02 09:39:13.640   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2365205401479151616 seems implausible relative to expectedPresent 280126937426
+01-02 09:39:14.041   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4071576911539601408 seems implausible relative to expectedPresent 280526937410
+01-02 09:39:14.410   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5804065293093306368 seems implausible relative to expectedPresent 280893604062
+01-02 09:39:14.791   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7372026727511359488 seems implausible relative to expectedPresent 281276937380
+01-02 09:39:15.191   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9113816255881543680 seems implausible relative to expectedPresent 281676937364
+01-02 09:39:17.491   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 513152586468032512 seems implausible relative to expectedPresent 283976937272
+01-02 09:39:17.908   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2185983786380951552 seems implausible relative to expectedPresent 284393603922
+01-02 09:39:18.274   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4005442781777494016 seems implausible relative to expectedPresent 284760270574
+01-02 09:39:18.691   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5558835334940196864 seems implausible relative to expectedPresent 285176937224
+01-02 09:39:19.141   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7392596004496736256 seems implausible relative to expectedPresent 285626937206
+01-02 09:39:22.024   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1396887642863304704 seems implausible relative to expectedPresent 288510270424
+01-02 09:39:22.407   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3146969937038278656 seems implausible relative to expectedPresent 288893603742
+01-02 09:39:22.824   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4889093532259713024 seems implausible relative to expectedPresent 289310270392
+01-02 09:39:23.308   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6678039258919337984 seems implausible relative to expectedPresent 289793603706
+01-02 09:39:23.691   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8755678101507145728 seems implausible relative to expectedPresent 290176937024
+01-02 09:39:26.157   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 784129872833282048 seems implausible relative to expectedPresent 292643603592
+01-02 09:39:26.574   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2501439397581291520 seems implausible relative to expectedPresent 293060270242
+01-02 09:39:26.991   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4289507280170254336 seems implausible relative to expectedPresent 293476936892
+01-02 09:39:27.374   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6082290658893103104 seems implausible relative to expectedPresent 293860270210
+01-02 09:39:27.807   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7741191501748633600 seems implausible relative to expectedPresent 294293603526
+01-02 09:39:30.390   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 194682260413218816 seems implausible relative to expectedPresent 296876936756
+01-02 09:39:30.774   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2146246379591172096 seems implausible relative to expectedPresent 297260270074
+01-02 09:39:31.157   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3892180117610299392 seems implausible relative to expectedPresent 297643603392
+01-02 09:39:31.524   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5535683777587576832 seems implausible relative to expectedPresent 298010270044
+01-02 09:39:31.907   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7088793086247043072 seems implausible relative to expectedPresent 298393603362
+01-02 09:39:32.291   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8840367245902217216 seems implausible relative to expectedPresent 298776936680
+01-02 09:39:34.674   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 702105725580607488 seems implausible relative to expectedPresent 301160269918
+01-02 09:39:35.191   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2261712967571603456 seems implausible relative to expectedPresent 301676936564
+01-02 09:39:35.608   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4152191648094224384 seems implausible relative to expectedPresent 302093603214
+01-02 09:39:36.008   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6190960392408137728 seems implausible relative to expectedPresent 302493603198
+01-02 09:39:36.374   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7928161813374435328 seems implausible relative to expectedPresent 302860269850
+01-02 09:39:38.941   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 554172801204879360 seems implausible relative to expectedPresent 305426936414
+01-02 09:39:39.308   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2115149708266569728 seems implausible relative to expectedPresent 305793603066
+01-02 09:39:39.691   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3726245194295672832 seems implausible relative to expectedPresent 306176936384
+01-02 09:39:40.141   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5292399564173606912 seems implausible relative to expectedPresent 306626936366
+01-02 09:39:40.527   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7240854938778075136 seems implausible relative to expectedPresent 307010269684
+01-02 09:39:40.941   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8932382801345380352 seems implausible relative to expectedPresent 307426936334
+01-02 09:39:43.324   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 805786657012842496 seems implausible relative to expectedPresent 309810269572
+01-02 09:39:43.741   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2423985001042280448 seems implausible relative to expectedPresent 310226936222
+01-02 09:39:44.124   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4217160660603109376 seems implausible relative to expectedPresent 310610269540
+01-02 09:39:44.508   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5938960247241572352 seems implausible relative to expectedPresent 310993602858
+01-02 09:39:44.925   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7598347795791085568 seems implausible relative to expectedPresent 311410269508
+01-02 09:39:47.474   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 169327852989186048 seems implausible relative to expectedPresent 313960269406
+01-02 09:39:47.874   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1867252914725060608 seems implausible relative to expectedPresent 314360269390
+01-02 09:39:48.264   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3630330560167018496 seems implausible relative to expectedPresent 314743602708
+01-02 09:39:48.641   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5217646216732475392 seems implausible relative to expectedPresent 315126936026
+01-02 09:39:49.024   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6839012150682320896 seems implausible relative to expectedPresent 315510269344
+01-02 09:39:49.408   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8572232751145549824 seems implausible relative to expectedPresent 315893602662
+01-02 09:39:51.794   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 216541517941047296 seems implausible relative to expectedPresent 318276935900
+01-02 09:39:52.210   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1991372891144323072 seems implausible relative to expectedPresent 318693602550
+01-02 09:39:52.609   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3703287692155420672 seems implausible relative to expectedPresent 319093602534
+01-02 09:39:52.974   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5431613971226427392 seems implausible relative to expectedPresent 319460269186
+01-02 09:39:53.375   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7082642031654207488 seems implausible relative to expectedPresent 319860269170
+01-02 09:39:53.757   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8713129148995862528 seems implausible relative to expectedPresent 320243602488
+01-02 09:39:56.307   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1287033511986855936 seems implausible relative to expectedPresent 322793602386
+01-02 09:39:56.724   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2912939269318246400 seems implausible relative to expectedPresent 323210269036
+01-02 09:39:57.107   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4759624384526680064 seems implausible relative to expectedPresent 323593602354
+01-02 09:39:57.507   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6397860894180638720 seems implausible relative to expectedPresent 323993602338
+01-02 09:39:57.907   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8092872323117350912 seems implausible relative to expectedPresent 324393602322
+01-02 09:40:00.710   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1540532154063126528 seems implausible relative to expectedPresent 327193602210
+01-02 09:40:01.141   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3323430639784427520 seems implausible relative to expectedPresent 327626935526
+01-02 09:40:01.524   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5186927214767112192 seems implausible relative to expectedPresent 328010268844
+01-02 09:40:01.892   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6839030683466203136 seems implausible relative to expectedPresent 328376935496
+01-02 09:40:02.359   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8465260831087525888 seems implausible relative to expectedPresent 328843602144
+01-02 09:40:04.907   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 922247199209816064 seems implausible relative to expectedPresent 331393602042
+01-02 09:40:05.291   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2957762372653023232 seems implausible relative to expectedPresent 331776935360
+01-02 09:40:05.690   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4520064659377618944 seems implausible relative to expectedPresent 332176935344
+01-02 09:40:06.057   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6323032749884047360 seems implausible relative to expectedPresent 332543601996
+01-02 09:40:06.457   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7907395547714027520 seems implausible relative to expectedPresent 332943601980
+01-02 09:40:09.274   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1422402651999436800 seems implausible relative to expectedPresent 335760268534
+01-02 09:40:09.691   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3267010961541693440 seems implausible relative to expectedPresent 336176935184
+01-02 09:40:10.109   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5018612089296519168 seems implausible relative to expectedPresent 336593601834
+01-02 09:40:10.509   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6891547413257912320 seems implausible relative to expectedPresent 336993601818
+01-02 09:40:10.925   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8537898975854854144 seems implausible relative to expectedPresent 337410268468
+01-02 09:40:13.360   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 555612332508577792 seems implausible relative to expectedPresent 339843601704
+01-02 09:40:13.874   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2379464521103179776 seems implausible relative to expectedPresent 340360268350
+01-02 09:40:14.208  2952  3035 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:40:14.208  2952  3035 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:40:14.291   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4250313942657662976 seems implausible relative to expectedPresent 340776935000
+01-02 09:40:14.691   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6334692928962691072 seems implausible relative to expectedPresent 341176934984
+01-02 09:40:15.091   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8108107800476909568 seems implausible relative to expectedPresent 341576934968
+01-02 09:40:17.824   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1356956846581088256 seems implausible relative to expectedPresent 344310268192
+01-02 09:40:18.191   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3120613934650884096 seems implausible relative to expectedPresent 344676934844
+01-02 09:40:18.574   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4735836622258438144 seems implausible relative to expectedPresent 345060268162
+01-02 09:40:18.992   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6299453744501227520 seems implausible relative to expectedPresent 345476934812
+01-02 09:40:19.376   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8079500728420270080 seems implausible relative to expectedPresent 345860268130
+01-02 09:40:22.158   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1578646183474102272 seems implausible relative to expectedPresent 348643601352
+01-02 09:40:22.692   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3282568093297016832 seems implausible relative to expectedPresent 349176934664
+01-02 09:40:23.191   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5210732427487477760 seems implausible relative to expectedPresent 349676934644
+01-02 09:40:23.574   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7610699876921245696 seems implausible relative to expectedPresent 350060267962
+01-02 09:40:26.307   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1066343309040943104 seems implausible relative to expectedPresent 352793601186
+01-02 09:40:26.707   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2593329883576795136 seems implausible relative to expectedPresent 353193601170
+01-02 09:40:27.124   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4300166048969129984 seems implausible relative to expectedPresent 353610267820
+01-02 09:40:27.525   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6115926364559245312 seems implausible relative to expectedPresent 354010267804
+01-02 09:40:27.891   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7882063572904181760 seems implausible relative to expectedPresent 354376934456
+01-02 09:40:30.674   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 977776084055490560 seems implausible relative to expectedPresent 357160267678
+01-02 09:40:31.057   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2876292065728135168 seems implausible relative to expectedPresent 357543600996
+01-02 09:40:31.524   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4649332613662638080 seems implausible relative to expectedPresent 358010267644
+01-02 09:40:32.110   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6385238165686321152 seems implausible relative to expectedPresent 358593600954
+01-02 09:40:32.640   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8332656799610044416 seems implausible relative to expectedPresent 359126934266
+01-02 09:40:34.791   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 528579043843375104 seems implausible relative to expectedPresent 361276934180
+01-02 09:40:35.226   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2158988752989454336 seems implausible relative to expectedPresent 361710267496
+01-02 09:40:35.757   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4041838884399611904 seems implausible relative to expectedPresent 362243600808
+01-02 09:40:36.207   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6029370670327005184 seems implausible relative to expectedPresent 362693600790
+01-02 09:40:36.644   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8210455432326545408 seems implausible relative to expectedPresent 363126934106
+01-02 09:40:39.024   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 252096567182360576 seems implausible relative to expectedPresent 365510267344
+01-02 09:40:39.391   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1832488216775622656 seems implausible relative to expectedPresent 365876933996
+01-02 09:40:39.775   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3520823226424885248 seems implausible relative to expectedPresent 366260267314
+01-02 09:40:40.175   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5155123540285980672 seems implausible relative to expectedPresent 366660267298
+01-02 09:40:40.558   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6852584311762190336 seems implausible relative to expectedPresent 367043600616
+01-02 09:40:40.991   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8487616114388369408 seems implausible relative to expectedPresent 367476933932
+01-02 09:40:43.558   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1038806177762246656 seems implausible relative to expectedPresent 370043600496
+01-02 09:40:43.924   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2929850183355203584 seems implausible relative to expectedPresent 370410267148
+01-02 09:40:44.324   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4535379194200195072 seems implausible relative to expectedPresent 370810267132
+01-02 09:40:44.724   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6251475437931724800 seems implausible relative to expectedPresent 371210267116
+01-02 09:40:45.124   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7959043199463325696 seems implausible relative to expectedPresent 371610267100
+01-02 09:40:47.891   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1360867740721610752 seems implausible relative to expectedPresent 374376933656
+01-02 09:40:48.291   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3131352568366628864 seems implausible relative to expectedPresent 374776933640
+01-02 09:40:48.758   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4814096277920808960 seems implausible relative to expectedPresent 375243600288
+01-02 09:40:49.141   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6874114454536060928 seems implausible relative to expectedPresent 375626933606
+01-02 09:40:49.542   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8399952365838401536 seems implausible relative to expectedPresent 376026933590
+01-02 09:40:52.058   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1039502275996811264 seems implausible relative to expectedPresent 378543600156
+01-02 09:40:52.507   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2536360831772262400 seems implausible relative to expectedPresent 378993600138
+01-02 09:40:52.874   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4348159229010378752 seems implausible relative to expectedPresent 379360266790
+01-02 09:40:53.291   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6111509458846744576 seems implausible relative to expectedPresent 379776933440
+01-02 09:40:53.674   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7907020412385492992 seems implausible relative to expectedPresent 380160266758
+01-02 09:40:56.357   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1066722228235665408 seems implausible relative to expectedPresent 382843599984
+01-02 09:40:56.741   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2624614562799812608 seems implausible relative to expectedPresent 383226933302
+01-02 09:40:57.157   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4280824243572178944 seems implausible relative to expectedPresent 383643599952
+01-02 09:40:57.524   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5992846989996326912 seems implausible relative to expectedPresent 384010266604
+01-02 09:40:57.942   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7563206777102139392 seems implausible relative to expectedPresent 384426933254
+01-02 09:41:00.441   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3707106532261888 seems implausible relative to expectedPresent 386926933154
+01-02 09:41:00.808   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1683922089666412544 seems implausible relative to expectedPresent 387293599806
+01-02 09:41:01.190   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3285763097993674752 seems implausible relative to expectedPresent 387676933124
+01-02 09:41:01.591   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4784409300762099712 seems implausible relative to expectedPresent 388076933108
+01-02 09:41:01.991   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6657386157057245184 seems implausible relative to expectedPresent 388476933092
+01-02 09:41:02.361   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8358405893053743104 seems implausible relative to expectedPresent 388843599744
+01-02 09:41:05.111   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1484756235583488000 seems implausible relative to expectedPresent 391593599634
+01-02 09:41:05.491   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3215117203871367168 seems implausible relative to expectedPresent 391976932952
+01-02 09:41:05.907   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4923175558042353664 seems implausible relative to expectedPresent 392393599602
+01-02 09:41:06.324   383   383 W BufferQueueLayer: [SurfaceView - com.dsco.vizir/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6675414084713709568 seems implausible relative to expectedPresent 392810266252
