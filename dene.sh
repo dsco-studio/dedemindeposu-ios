@@ -11,7 +11,7 @@ AK=$(adb shell cmd package resolve-activity --brief $PAKET | tail -1 | tr -d '\r
 cek(){ local t=$(( ($(date +%s%N)-T0)/1000000 )); adb exec-out screencap -p > cik/$1.png; echo "$1 $t ms pid $(adb shell pidof $PAKET)" >> cik/sonuc.txt; }
 if [ "$API" = gl ] || [ "$API" = ag ]; then sleep 9; adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; if adb shell cat /sdcard/u.xml 2>/dev/null | grep -q 'hardware requirements'; then echo UYARI >> cik/sonuc.txt; adb shell input tap 430 660; fi; fi
 if [ "$API" = ag ]; then   # 2 Oca 2027: internetsiz ilk acilis: reklam/onay baslayamaz; internet gelince kendiliginden baslamali. Sonra gun ileri alinir: oyun one gelince ana sayfa yenilenip gunun hediyesi acilmali.
-  bekle(){ for i in $(seq 1 60); do adb logcat -d -s Unity | grep -q 'ACILIS|ana sayfa' && break; sleep 5; done; sleep ${1:-12}; }
+  bekle(){ for i in $(seq 1 60); do [ "$(adb get-state 2>/dev/null | tr -d '\r')" = device ] || { echo "SANAL TELEFON COKTU" >> cik/sonuc.txt; gzip -9 -f cik/canli.txt; exit 0; }; adb logcat -d -s Unity | grep -q 'ACILIS|ana sayfa' && break; sleep 5; done; sleep ${1:-12}; }
   say(){ adb logcat -d > l.txt; echo "SAY $1 | onay $(grep -c 'UserMessagingPlatform' l.txt) | reklam istegi $(grep -c 'sent from a test device' l.txt) | UMP uyari $(grep -c 'UMP' l.txt) | cokme $(grep -cE 'FATAL EXCEPTION|signal 11|signal 6' l.txt)" | tee -a cik/sonuc.txt; }
   case $OYUN in hali) OK=ph2_;; cay) OK=co1_;; esac
   bekle 25; cek ilk; say ilk_internetsiz; adb root | tee -a cik/sonuc.txt; sleep 5; adb wait-for-device; adb shell am force-stop $PAKET; sleep 3
