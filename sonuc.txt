@@ -1,0 +1,62 @@
+acilis com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity
+Starting: Intent { cmp=com.dsco.cayocagi/com.unity3d.player.UnityPlayerGameActivity (has extras) }
+UYARI
+h01 11324 ms pid 4587
+h02 11772 ms pid 4587
+h03 12141 ms pid 4587
+h04 12513 ms pid 4587
+h05 12881 ms pid 4587
+h06 13262 ms pid 4587
+h07 13656 ms pid 4587
+h08 14061 ms pid 4587
+h09 14440 ms pid 4587
+h10 14792 ms pid 4587
+h11 15289 ms pid 4587
+h12 15721 ms pid 4587
+h13 16261 ms pid 4587
+h14 17330 ms pid 4587
+h15 17980 ms pid 4587
+h16 18737 ms pid 4587
+h17 19211 ms pid 4587
+h18 19658 ms pid 4587
+h19 20308 ms pid 4587
+h20 21014 ms pid 4587
+h21 21591 ms pid 4587
+h22 22203 ms pid 4587
+h23 23063 ms pid 4587
+h24 29620 ms pid 4587
+h25 35041 ms pid 4587
+h26 39975 ms pid 4587
+h27 45092 ms pid 4587
+h28 45886 ms pid 4587
+h29 50501 ms pid 4587
+h30 50982 ms pid 4587
+h31 51769 ms pid 4587
+h32 52728 ms pid 4587
+h33 53607 ms pid 4587
+h34 54369 ms pid 4587
+a01 63387 ms pid 4587
+a02 72793 ms pid 4587
+ACILIS|motor|2.14
+ACILIS|resim|5.54
+ACILIS|kurulum|8.50
+ACILIS|kapak|9.79
+ACILIS|sahne|38.41
+ACILIS|ana sayfa|53.04
+ev 85928 ms pid 4587
+boy 540x1200
+o1 87039 ms pid 4587
+b1 93253 ms pid 4587
+b2 104854 ms pid 4587
+b3 110769 ms pid 4587
+b4 122454 ms pid 4587
+b5 128279 ms pid 4587
+b6 142192 ms pid 4587
+b7 151093 ms pid 4587
+n1 166495 ms pid 4587
+n2 167216 ms pid 4587
+g0 182602 ms pid 4587
+g1 194229 ms pid 4587
+g2 198836 ms pid 4587
+g5 211995 ms pid 4587
+    mResumedActivity: ActivityRecord{d03585c u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t8}
