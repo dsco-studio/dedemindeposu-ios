@@ -8,9 +8,10 @@ def hali_yol(n,ters=False,ic=.032):          # halinin yamuk alaninda yukaridan 
         for q in range(10): t=q/9; x=a+(b-a)*(t if j%2==0 else 1-t); P.append([round(x,4),round(y+.0035*math.sin(q*1.9+j*2.1),4)])
     return P[::-1] if ters else P
 def hali(l,r,kart):
-    A=[["yukle",3500],["atla",5.5],["komut","temiz"],["komut","dil "+l],["komut","seviye 3"],["komut","jeton 1240"],["komut","kenar 130"],["komut","ev"],["atla",1.5],["komut",f"keyifoyna {r}"],["ciz",1],["atla",3.0],["ciz",0],["komut","alet 1"],["atla",.4],
-       ["kayit","k"],["git",.8],["isaret","hortum1"],["surt",hali_yol(9),2.5],["komut","alet 0"],["git",.25],["isaret","firca1"],["surt",hali_yol(13),3.2],["surt",hali_yol(13,True),3.0],["komut","alet 1"],["git",.25],["isaret","hortum2"],["surt",hali_yol(9),2.8],["isaret","kazan"],["komut","kazan"],["git",10.5 if kart else 3.4],["isaret","son"],["kayit",0],["komut","durum"]]
-    return dict(q=f"?test=1&dil={l}",w=432,h=768,dsf=2.5,adim=A)
+    A=[["yukle",3500],["atla",14],["komut","temiz"],["komut","dil "+l],["komut","seviye 3"],["komut","jeton 1240"],["komut","kenar 130"],["komut","ev"],["atla",2],["komut",f"keyifoyna {r}"],["atla",1.2],["ciz",1],["atla",3.0],["ciz",0],["komut","alet 1"],["atla",.4],
+       ["kayit","k"],["git",.8],["isaret","hortum1"],["surt",hali_yol(9),2.4],["komut","alet 0"],["git",.25],["isaret","firca1"],["surt",hali_yol(13),3.0],["surt",hali_yol(13,True),2.8],["isaret","kazan"],["komut","kazan"]]
+    A+=[["git",6.5],["isaret","kart"],["komut","kenar 20"],["git",4.2]] if kart else [["git",4.4]]
+    return dict(q=f"?test=1&dil={l}",w=432,h=768,dsf=2.5,adim=A+[["isaret","son"],["kayit",0],["komut","durum"]])
 def tikir(l):
     L=[(8,8,8),(7,8,8),(7,8,0),(10,1,5),(6,0,2),(11,2,8),(4,3,0),(5,1,2),(10,0,7),(6,8,5),(0,2,3),(7,0,1)]
     A=[["yukle",3500],["atla",5.5],["ciz",0],["komut","temiz"],["komut","dil "+l],["komut","seviye 300"],["komut","sahtereklam 1"],["komut","ev"],["atla",1.2],["komut","mucit 8 8 8"],["atla",7.0],["kayit","k"],["git",1.2]]
