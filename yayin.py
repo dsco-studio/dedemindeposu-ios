@@ -363,6 +363,16 @@ def yorum(o):
     if not a: return
     r=call('GET',f"/v1/apps/{a['id']}/customerReviews",params={'limit':20,'sort':'-createdDate'},sert=False) or {}; print('  yorum',len(r.get('data',[])))
     for x in r.get('data',[]): t=x['attributes']; print('   ',t.get('createdDate','')[:10],t.get('territory'),t.get('rating'),'|',t.get('title'),'|',(t.get('body') or '').replace('\n',' ')[:400])
+def cokme(o):
+    """Apple'in topladigi cokme/donma imzalari (son 4 derleme) ve TestFlight cokme bildirimleri (yalniz okur; magaza verisi azsa Apple bos dondurur)."""
+    a=app(o['paket'])
+    if not a: return
+    for b in call('GET','/v1/builds',params={'filter[app]':a['id'],'sort':'-uploadedDate','limit':4})['data']:
+        r=call('GET',f"/v1/builds/{b['id']}/diagnosticSignatures",params={'limit':20},sert=False) or {}; print('  derleme',b['attributes']['version'],'imza',len(r.get('data',[])))
+        for x in r.get('data',[]): t=x['attributes']; print('    ',t.get('diagnosticType'),t.get('weight'),(t.get('signature') or '')[:200])
+    for yol in ('betaFeedbackCrashSubmissions','betaFeedbackScreenshotSubmissions'):
+        r=call('GET',f"/v1/apps/{a['id']}/{yol}",params={'limit':20},sert=False) or {}; print('  ',yol,len(r.get('data',[])))
+        for x in r.get('data',[]): t=x['attributes']; print('    ',(t.get('createdDate') or '')[:16],t.get('deviceModel'),t.get('osVersion'),(t.get('comment') or '')[:200].replace('\n',' '))
 def surumler(o):
     """Yalniz surum durumlari (hizli)."""
     a=app(o['paket'])
@@ -505,5 +515,5 @@ def etkinlikgonder(o):
     yaz('reviewSubmissions',r,{'submitted':True}); print('  INCELEMEYE GONDERILDI',r)
 for ad in (list(J) if I['oyun']=='hepsi' else [I['oyun']]):
     o=dict(J[ad],ad=ad); print('==',ad,o['paket'],I['islem'])
-    if I['islem'] not in ('durum','surumler','yorum','aday') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
-    {'aday':aday,'etkinlik':etkinlik,'etkinlikdurum':etkinlikdurum,'etkinlikgonder':etkinlikgonder,'ozel':ozel,'ozeldurum':ozeldurum,'ozelgonder':ozelgonder,'derleme':derleme,'durum':durum,'yorum':yorum,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
+    if I['islem'] not in ('durum','surumler','yorum','aday','cokme') and I['oyun']=='hepsi': print('hepsi yalniz durum icin'); sys.exit(1)
+    {'aday':aday,'etkinlik':etkinlik,'etkinlikdurum':etkinlikdurum,'etkinlikgonder':etkinlikgonder,'ozel':ozel,'ozeldurum':ozeldurum,'ozelgonder':ozelgonder,'derleme':derleme,'durum':durum,'yorum':yorum,'cokme':cokme,'surumler':surumler,'tf':tf,'derlemebak':derlemebak,'rapbak':rapbak,'satis':satis,'satisanahtar':satisanahtar,'tfgrup':tfgrup,'tfolcu':tfolcu,'anadil':anadil,'urunbak':urunbak,'urungorsel':urungorsel,'kimlik':kimlik,'icloud':icloud,'oku':oku,'guncelle':guncelle,'onizdurum':onizdurum,'notu':notu,'fiyat':fiyat,'hazirla':hazirla,'beyan':beyan,'geri':geri,'taslak':taslak,'ulkekapat':ulkekapat,'gonder':gonder}[I['islem']](o)
