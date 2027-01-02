@@ -1,0 +1,30 @@
+ag kapali: connect: Network is unreachable
+acilis com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity
+Starting: Intent { cmp=com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity (has extras) }
+ilk 73501 ms pid 5395
+SAY ilk_internetsiz | onay 7 | reklam istegi 0 | UMP uyari 2 | cokme 0
+ev1 145576 ms pid 6232
+SAY ev_internetsiz | onay 7 | reklam istegi 0 | UMP uyari 2 | cokme 0
+ev2 152110 ms pid 6232
+SAY ev_internetsiz2 | onay 7 | reklam istegi 0 | UMP uyari 2 | cokme 0
+AG ACILDI 173814 ms
+SAY agli1 | onay 18 | reklam istegi 0 | UMP uyari 7 | cokme 0
+SAY agli2 | onay 18 | reklam istegi 2 | UMP uyari 7 | cokme 0
+SAY agli3 | onay 18 | reklam istegi 2 | UMP uyari 7 | cokme 0
+SAY agli4 | onay 18 | reklam istegi 2 | UMP uyari 7 | cokme 0
+SAY agli5 | onay 18 | reklam istegi 2 | UMP uyari 7 | cokme 0
+SAY agli6 | onay 18 | reklam istegi 2 | UMP uyari 7 | cokme 0
+SAY agli7 | onay 18 | reklam istegi 2 | UMP uyari 7 | cokme 0
+SAY agli8 | onay 18 | reklam istegi 2 | UMP uyari 7 | cokme 0
+SAY agli9 | onay 18 | reklam istegi 2 | UMP uyari 7 | cokme 0
+SAY agli10 | onay 18 | reklam istegi 2 | UMP uyari 7 | cokme 0
+ev3 265432 ms pid 6232
+arka 271598 ms pid 6232
+Sun Jan  3 10:05:29 UTC 2027
+ertesi1 275258 ms pid 6232
+ertesi2 280247 ms pid 6232
+ertesi3 285079 ms pid 6232
+ertesi4 290014 ms pid 6232
+ertesi5 294635 ms pid 6232
+    mResumedActivity: ActivityRecord{ced8b5b u0 com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity t10}
+SAY ertesi | onay 18 | reklam istegi 4 | UMP uyari 7 | cokme 0

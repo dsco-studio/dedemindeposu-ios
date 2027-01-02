@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="unity.player_sessionid">2439140951183716977</string>
+    <int name="ph3_kademe_y" value="0" />
+    <int name="ph2_adCnt" value="0" />
+    <int name="ph2_sStub" value="0" />
+    <int name="ph2_dStreak" value="0" />
+    <int name="ph2_items" value="0" />
+    <int name="ph2_book" value="0" />
+    <int name="ph2_remindAsked" value="0" />
+    <int name="ph2_miles" value="0" />
+    <int name="ph2_sStone" value="0" />
+    <int name="ph2_sDaily" value="0" />
+    <int name="ph2_kfBits" value="0" />
+    <string name="unity_connect.installation_id">eb8307f0-653b-8419-ba73-e3ce06991126</string>
+    <int name="ph2_hap" value="1" />
+    <int name="ph2_streak" value="0" />
+    <int name="ph2_sSec" value="0" />
+    <int name="Screenmanager%20Resolution%20Width" value="540" />
+    <int name="ph2_remind" value="1" />
+    <int name="ph2_best" value="0" />
+    <int name="ph2_decor" value="0" />
+    <int name="ph2_rm" value="0" />
+    <int name="ph2_tut" value="0" />
+    <int name="ph2_wkClaim" value="0" />
+    <string name="unity_connect.mega_session_id">37db21ba-a2c7-745a-985d-5a35ed2e7b13</string>
+    <string name="ph2_stars"></string>
+    <int name="ph2_bSWid" value="1" />
+    <int name="ph2_gLast" value="0" />
+    <int name="ph2_sItem" value="0" />
+    <int name="ph2_coins" value="300" />
+    <string name="ph2_lang">en</string>
+    <int name="ph2_sCarp" value="0" />
+    <int name="ph2_wkKey" value="156" />
+    <int name="ph2_bWide" value="2" />
+    <string name="ph2_ach"></string>
+    <int name="ph2_level" value="1" />
+    <int name="ph2_sfx" value="1" />
+    <int name="ph2_sHint" value="0" />
+    <int name="ph2_sKnot" value="0" />
+    <int name="ph2_album" value="0" />
+    <int name="ph2_noAds" value="0" />
+    <int name="__UNITY_PLAYERPREFS_VERSION__" value="1" />
+    <int name="ph2_bMag" value="1" />
+    <int name="ph2_adDay" value="0" />
+    <int name="ph2_jrny" value="0" />
+    <int name="ph2_ilkGun" value="20270102" />
+    <string name="UnityInstallationId">eb8307f0-653b-8419-ba73-e3ce06991126</string>
+    <int name="ph2_dBest" value="0" />
+    <int name="ph2_bSWat" value="1" />
+    <int name="ph2_sWeek" value="0" />
+    <int name="Screenmanager%20Resolution%20Height" value="1200" />
+    <int name="ph2_sTear" value="0" />
+    <int name="ph2_rated" value="0" />
+    <string name="unity_connect.session_id">458ea2ce-4842-c283-58bc-6b52a8c828bc</string>
+    <int name="ph2_sPerf" value="0" />
+    <int name="ph2_v2" value="1" />
+    <int name="ph2_gDay" value="0" />
+    <int name="ph2_kfOpen" value="0" />
+    <int name="ph2_mus" value="1" />
+    <int name="ph2_bBomb" value="1" />
+    <int name="ph2_wkStars" value="0" />
+    <int name="ph2_kfPaid" value="0" />
+    <int name="ph2_wkSeen" value="0" />
+    <string name="unity.player_session_count">1</string>
+    <int name="ph2_big" value="0" />
+    <int name="ph3_kademe" value="3" />
+    <string name="ph2_savedAt">639344808715912760</string>
+    <int name="ph2_inter" value="0" />
+    <int name="ph2_kfDay" value="0" />
+    <string name="unity.cloud_userid">8b3e1489b0c96d4b293d103dd042192a</string>
+    <int name="ph2_played" value="0" />
+    <int name="Screenmanager%20Fullscreen%20mode" value="1" />
+    <int name="ph2_dLast" value="0" />
+    <int name="ph2_bWater" value="2" />
+    <int name="ph2_sGum" value="0" />
+</map>

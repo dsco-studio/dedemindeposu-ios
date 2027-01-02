@@ -1,0 +1,238 @@
+01-02 10:02:22.992   518  1678 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity (has extras)} from uid 0
+01-02 10:02:23.092   518   565 I ActivityManager: Start proc 6232:com.dsco.dedemindeposu/u0a167 for pre-top-activity {com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity}
+01-02 10:02:23.683  6232  6232 V Unity   : Context Type: GameActivity
+01-02 10:02:23.701  6232  6303 I Unity   : UnityApplication::CreateInstance
+01-02 10:02:23.702  6232  6303 I Unity   : GameActivity Package Version '4.4.0'
+01-02 10:02:23.705  6232  6303 I Unity   : Starting Game Loop
+01-02 10:02:23.709  6232  6303 I Unity   : Handle cmd APP_CMD_START(11)
+01-02 10:02:23.712  6232  6303 I Unity   : Handle cmd APP_CMD_RESUME(12)
+01-02 10:02:23.718  6232  6303 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 10:02:23.791  6232  6303 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 10:02:23.857  6232  6303 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+01-02 10:02:23.860  6232  6303 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+01-02 10:02:23.963  6232  6303 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+01-02 10:02:23.967  6232  6303 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+01-02 10:02:23.999   518   563 D ArtManagerInternalImpl: /data/misc/iorapd/com.dsco.dedemindeposu/52/com.unity3d.player.UnityPlayerGameActivity/compiled_traces/compiled_trace.pb doesn't exist
+01-02 10:02:23.999   518   563 I ActivityTaskManager: Displayed com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity: +1s5ms
+01-02 10:02:24.298  6232  6303 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~Sp1dnjlanULkc8YPIwPS_A==/com.dsco.dedemindeposu-rsvlLcgFyARD5FE5MoCqWQ==/base.apk"],nativeLibraryDirectories=[/data/app/~~Sp1dnjlanULkc8YPIwPS_A==/com.dsco.dedemindeposu-rsvlLcgFyARD5FE5MoCqWQ==/lib/arm, /data/app/~~Sp1dnjlanULkc8YPIwPS_A==/com.dsco.dedemindeposu-rsvlLcgFyARD5FE5MoCqWQ==/base.apk!/lib/armeabi-v7a, /system/lib]]
+01-02 10:02:24.329  6232  6303 I Unity   : SystemInfo CPU = x86-64 SSE3 SSE4.1 SSE4.2 AVX AVX2, Cores = 1, Memory = 5939mb
+01-02 10:02:24.333  6232  6303 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+01-02 10:02:24.338  6232  6303 I Unity   : ApplicationInfo 'com.dsco.dedemindeposu', Version '3.1.1', Min API Level '26', Target API Level '36'
+01-02 10:02:24.343  6232  6303 I Unity   : Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch, Version '6000.6.12f1 (ab2f669eaf9f)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'armeabi-v7a', Stripping 'Enabled'
+01-02 10:02:24.346  6232  6303 I Unity   : Device Model 'Google sdk_gphone_x86_64', OS 'Android OS 11 (API 30)'
+01-02 10:02:24.704  6232  6303 I chatty  : uid=10167(com.dsco.dedemindeposu) Unity Main Thre identical 14 lines
+01-02 10:02:24.865  6232  6303 I Unity   : Company Name: D&S Co.
+01-02 10:02:24.865  6232  6303 I Unity   : Product Name: Piril Hali
+01-02 10:02:26.179  6232  6303 I Unity   :     HasWindow = 1, HasFocus = 0
+01-02 10:02:26.180  6232  6303 I Unity   : Handle cmd APP_CMD_WINDOW_RESIZED(3)
+01-02 10:02:26.181  6232  6303 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+01-02 10:02:26.182  6232  6303 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 10:02:26.183  6232  6303 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+01-02 10:02:26.189  6232  6303 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 10:02:27.736  6232  6303 I Unity   : ACILIS|motor|1.42
+01-02 10:02:27.736  6232  6303 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:27.736  6232  6303 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:27.736  6232  6303 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:27.736  6232  6303 I Unity   : PirilHali.PHApp:Sure(String)
+01-02 10:02:27.736  6232  6303 I Unity   : PirilHali.<OnAcilis>d__35:MoveNext()
+01-02 10:02:27.736  6232  6303 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 10:02:27.736  6232  6303 I Unity   : 
+01-02 10:02:27.786  6232  6232 I Unity   : PERDE|kuruldu 1
+01-02 10:02:27.786  6232  6232 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:27.786  6232  6232 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:27.786  6232  6232 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:27.786  6232  6232 I Unity   : PirilHali.PHAkici:PerdeKur(AndroidJavaObject)
+01-02 10:02:27.786  6232  6232 I Unity   : PirilHali.<>c__DisplayClass28_0:<Halka>b__0()
+01-02 10:02:27.786  6232  6232 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 10:02:27.786  6232  6232 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 10:02:27.786  6232  6232 I Unity   : 
+01-02 10:02:28.013   450  6227 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.dsco.dedemindeposu/52/com.unity3d.player.UnityPlayerGameActivity/raw_traces/1798884148013529766.perfetto_trace.pb
+01-02 10:02:29.637   518   563 I ActivityTaskManager: Fully drawn com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity: +6s644ms
+01-02 10:02:30.807  6232  6232 I Unity   : PERDE|halka
+01-02 10:02:30.807  6232  6232 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:30.807  6232  6232 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:30.807  6232  6232 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:30.807  6232  6232 I Unity   : PirilHali.<>c:<PerdeKur>b__29_1()
+01-02 10:02:30.807  6232  6232 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 10:02:30.807  6232  6232 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 10:02:30.807  6232  6232 I Unity   : 
+01-02 10:02:30.890  6232  6303 I Unity   : ACILIS|resim|4.51
+01-02 10:02:30.890  6232  6303 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:30.890  6232  6303 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:30.890  6232  6303 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:30.890  6232  6303 I Unity   : PirilHali.PHApp:Sure(String)
+01-02 10:02:30.890  6232  6303 I Unity   : PirilHali.<OnAcilis>d__35:MoveNext()
+01-02 10:02:30.890  6232  6303 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 10:02:30.890  6232  6303 I Unity   : 
+01-02 10:02:32.873  6232  6303 I Unity   : ACILIS|kurulum|6.58
+01-02 10:02:32.873  6232  6303 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:32.873  6232  6303 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:32.873  6232  6303 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:32.873  6232  6303 I Unity   : PirilHali.PHApp:Sure(String)
+01-02 10:02:32.873  6232  6303 I Unity   : PirilHali.<OnAcilis>d__35:MoveNext()
+01-02 10:02:32.873  6232  6303 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 10:02:32.873  6232  6303 I Unity   : 
+01-02 10:02:33.529  6232  6303 W Unity   : Piril Hali IAP baglanti koptu: GooglePlayStore connection failed
+01-02 10:02:33.529  6232  6303 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:33.529  6232  6303 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:33.529  6232  6303 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:33.529  6232  6303 W Unity   : System.Action`1:Invoke(T)
+01-02 10:02:33.529  6232  6303 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:SendDisconnectionEvent(StoreConnectionFailureDescription)
+01-02 10:02:33.529  6232  6303 W Unity   : UnityEngine.Purchasing.<OnStoreConnectionFailed>d__12:MoveNext()
+01-02 10:02:33.529  6232  6303 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+01-02 10:02:33.529  6232  6303 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:OnStoreConnectionFailed(StoreConnectionFailureDescription)
+01-02 10:02:33.529  6232  6303 W Unity   : System.Action`1:Invoke(T)
+01-02 10:02:33.529  6232  6303 W Unity   : UnityEngine.Purchasing.BillingClientStateListener:HandleBillingSetupFinished(AndroidJavaObject)
+01-02 10:02:33.529  6232  6303 W Unity   : System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+01-02 10:02:33.529  6232  6303 W Unity   : System.Reflection.MethodBase:Invoke(Object, Object[])
+01-02 10:02:33.529  6232  6303 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, Object[])
+01-02 10:02:33.529  6232  6303 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, IntPtr)
+01-02 10:02:33.529  6232  6303 W Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 10:02:33.529  6232  6303 W Unity   : 
+01-02 10:02:33.819  6232  6303 I Unity   : ACILIS|kapak|7.52
+01-02 10:02:33.819  6232  6303 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:33.819  6232  6303 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:33.819  6232  6303 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:33.819  6232  6303 I Unity   : PirilHali.PHApp:Sure(String)
+01-02 10:02:33.819  6232  6303 I Unity   : PirilHali.<BootCover>d__37:MoveNext()
+01-02 10:02:33.819  6232  6303 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 10:02:33.819  6232  6303 I Unity   : 
+01-02 10:02:35.465  6232  6303 I Unity   : ACILIS|sahne|9.16
+01-02 10:02:35.465  6232  6303 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:35.465  6232  6303 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:35.465  6232  6303 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:35.465  6232  6303 I Unity   : PirilHali.PHApp:Sure(String)
+01-02 10:02:35.465  6232  6303 I Unity   : PirilHali.<BootCover>d__37:MoveNext()
+01-02 10:02:35.465  6232  6303 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 10:02:35.465  6232  6303 I Unity   : 
+01-02 10:02:37.630  6232  6232 I Unity   : PERDE|kalkti
+01-02 10:02:37.630  6232  6232 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:37.630  6232  6232 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:37.630  6232  6232 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:37.630  6232  6232 I Unity   : PirilHali.PHAkici:PerdeAl()
+01-02 10:02:37.630  6232  6232 I Unity   : PirilHali.<>c__DisplayClass28_0:<Halka>b__0()
+01-02 10:02:37.630  6232  6232 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 10:02:37.630  6232  6232 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 10:02:37.630  6232  6232 I Unity   : 
+01-02 10:02:57.129  6232  6303 I Unity   : ACILIS|ana sayfa|30.81
+01-02 10:02:57.129  6232  6303 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:57.129  6232  6303 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:57.129  6232  6303 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:57.129  6232  6303 I Unity   : PirilHali.PHApp:Sure(String)
+01-02 10:02:57.129  6232  6303 I Unity   : PirilHali.<BootCover>d__37:MoveNext()
+01-02 10:02:57.129  6232  6303 I Unity   : UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+01-02 10:02:57.129  6232  6303 I Unity   : 
+01-02 10:02:58.321  6232  6441 D UserMessagingPlatform: Stored info not exists: IABTCF_TCString
+01-02 10:02:58.321  6232  6441 D UserMessagingPlatform: Stored info not exists: IABGPP_HDR_GppString
+01-02 10:02:58.321  6232  6441 D UserMessagingPlatform: Stored info not exists: IABGPP_GppSID
+01-02 10:02:58.321  6232  6441 D UserMessagingPlatform: Stored info not exists: IABUSPrivacy_String
+01-02 10:02:58.371  6232  6441 W UserMessagingPlatform: Metrics reporting URL is not set yet.
+01-02 10:02:58.371  6232  6232 W UserMessagingPlatform: Error making request.
+01-02 10:02:58.475  6232  6303 W Unity   : Piril Hali UMP: Error making request.
+01-02 10:02:58.475  6232  6303 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:58.475  6232  6303 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:58.475  6232  6303 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:58.475  6232  6303 W Unity   : PirilHali.<>c__DisplayClass40_0:<IzinIste>b__1()
+01-02 10:02:58.475  6232  6303 W Unity   : PirilHali.PHReklamBekci:Update()
+01-02 10:02:58.475  6232  6303 W Unity   : 
+01-02 10:02:58.500  6232  6232 W UserMessagingPlatform: No available form can be built.
+01-02 10:02:59.228  6232  6303 W Unity   : Piril Hali UMP form: No available form can be built.
+01-02 10:02:59.228  6232  6303 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 10:02:59.228  6232  6303 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 10:02:59.228  6232  6303 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 10:02:59.228  6232  6303 W Unity   : PirilHali.<>c__DisplayClass40_1:<IzinIste>b__3()
+01-02 10:02:59.228  6232  6303 W Unity   : PirilHali.PHReklamBekci:Update()
+01-02 10:02:59.228  6232  6303 W Unity   : 
+01-02 10:03:25.478  6514  6514 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 10:03:25.480  6514  6514 I AndroidRuntime: Using default boot image
+01-02 10:03:25.480  6514  6514 I AndroidRuntime: Leaving lock profiling enabled
+01-02 10:03:25.556  6514  6514 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 10:03:25.577  6514  6514 D AndroidRuntime: Shutting down VM
+01-02 10:03:53.051  6232  6796 D UserMessagingPlatform: Stored info not exists: IABTCF_TCString
+01-02 10:03:53.051  6232  6796 D UserMessagingPlatform: Stored info not exists: IABGPP_HDR_GppString
+01-02 10:03:53.051  6232  6796 D UserMessagingPlatform: Stored info not exists: IABGPP_GppSID
+01-02 10:03:53.051  6232  6796 D UserMessagingPlatform: Stored info not exists: IABUSPrivacy_String
+01-02 10:03:53.605  6232  6796 D UserMessagingPlatform: Action[clear]: {"keys":["UMP_eids"]}
+01-02 10:03:53.605  6232  6796 D UserMessagingPlatform: Action[write]: {"UMP_consentModeValues":"4444","IABTCF_CmpSdkID":300,"IABTCF_gdprApplies":0}
+01-02 10:03:53.605  6232  6796 D UserMessagingPlatform: Writing to storage: [UMP_consentModeValues] 4444
+01-02 10:03:53.605  6232  6796 D UserMessagingPlatform: Writing to storage: [IABTCF_CmpSdkID] 300
+01-02 10:03:53.605  6232  6796 D UserMessagingPlatform: Writing to storage: [IABTCF_gdprApplies] 0
+01-02 10:03:53.665  6232  6796 D UserMessagingPlatform: Action[write]: {"UMP_cdd":"ChQtNDg0OTQ4NTEyMDE5MjA5ODU5NRIMCIiX49kGEPClnMUC"}
+01-02 10:03:53.665  6232  6796 D UserMessagingPlatform: Writing to storage: [UMP_cdd] ChQtNDg0OTQ4NTEyMDE5MjA5ODU5NRIMCIiX49kGEPClnMUC
+01-02 10:04:00.063  6232  6232 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1128)
+01-02 10:04:01.265  6232  7315 I Ads     : This request is sent from a test device.
+01-02 10:04:01.444  6232  7315 I Ads     : This request is sent from a test device.
+01-02 10:04:01.467  6232  6948 W Ads     : Not retrying to fetch app settings
+01-02 10:04:01.848  6232  6232 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02:1116)
+01-02 10:04:01.902  6232  7279 I Ads     : SDK version: afma-sdk-a-v263305000.263305000.0
+01-02 10:04:01.902  6232  7279 I Ads     : HTTP timeout: 60000 milliseconds.
+01-02 10:04:01.972  6232  6939 I Ads     : SDK version: afma-sdk-a-v263305000.263305000.0
+01-02 10:04:01.972  6232  6939 I Ads     : HTTP timeout: 60000 milliseconds.
+01-02 10:04:06.584  6232  6232 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1128)
+01-02 10:04:12.712  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:04:12.715  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:04:12.715  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:04:12.716  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:04:12.716  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:04:12.716  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:04:12.994  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:04:12.995  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:04:12.995  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:04:13.046  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:04:13.046  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:04:13.046  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-02 10:05:25.003  7589  7589 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-02 10:05:25.005  7589  7589 I AndroidRuntime: Using default boot image
+01-02 10:05:25.005  7589  7589 I AndroidRuntime: Leaving lock profiling enabled
+01-02 10:05:25.085  7589  7589 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 10:05:25.104  7589  7589 D AndroidRuntime: Shutting down VM
+01-02 10:05:25.686  6232  6303 I Unity   : Handle cmd APP_CMD_PAUSE(14)
+01-02 10:05:26.333  6232  6303 W UnityNotifications: No custom_notification_android_activity found, attempting to find app activity class
+01-02 10:05:26.395  6232  7620 D UnityNotifications: Checking for invalid notification IDs still hanging around
+01-02 10:05:26.447  6232  6303 I Unity   : Handle cmd APP_CMD_LOST_FOCUS(8)
+01-02 10:05:26.450  6232  6303 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 10:05:26.510  6232  6303 I Unity   : Handle cmd APP_CMD_TERM_WINDOW(2)
+01-02 10:05:27.247  6232  6303 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 10:05:27.255  6232  6303 I Unity   : Handle cmd APP_CMD_LOW_MEMORY(10)
+01-02 10:05:27.262  6232  6303 I Unity   : Handle cmd APP_CMD_STOP(15)
+01-02 10:05:27.264  6232  6303 I Unity   : Handle cmd APP_CMD_SAVE_STATE(13)
+01-03 10:05:29.130  7649  7649 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-03 10:05:29.131  7649  7649 I AndroidRuntime: Using default boot image
+01-03 10:05:29.131  7649  7649 I AndroidRuntime: Leaving lock profiling enabled
+01-03 10:05:29.245  7649  7649 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+01-03 10:05:29.317   518   841 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.dsco.dedemindeposu/com.unity3d.player.UnityPlayerGameActivity} from uid 0
+01-03 10:05:29.399  6232  6303 I Unity   : Handle cmd APP_CMD_START(11)
+01-03 10:05:29.401  7649  7649 I AndroidRuntime: VM exiting with result code 0.
+01-03 10:05:29.406  6232  6303 I Unity   : Handle cmd APP_CMD_RESUME(12)
+01-03 10:05:29.541  6232  6303 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-03 10:05:29.594  6232  6303 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+01-03 10:05:29.598   518   563 D ArtManagerInternalImpl: /data/misc/iorapd/com.dsco.dedemindeposu/52/com.unity3d.player.UnityPlayerGameActivity/compiled_traces/compiled_trace.pb doesn't exist
+01-03 10:05:29.914  6232  6303 I Unity   :     HasWindow = 1, HasFocus = 0
+01-03 10:05:29.914  6232  6303 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+01-03 10:05:29.914  6232  6303 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+01-03 10:05:29.915  6232  6303 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-03 10:05:30.212  6232  7315 I Ads     : This request is sent from a test device.
+01-03 10:05:30.257  6232  7315 I Ads     : This request is sent from a test device.
+01-03 10:05:30.294  6232  7809 W Ads     : Not retrying to fetch app settings
+01-03 10:05:30.348  6232  7615 I Ads     : SDK version: afma-sdk-a-v263305000.263305000.0
+01-03 10:05:30.348  6232  7615 I Ads     : HTTP timeout: 60000 milliseconds.
+01-03 10:05:30.367  6232  7804 I Ads     : SDK version: afma-sdk-a-v263305000.263305000.0
+01-03 10:05:30.367  6232  7804 I Ads     : HTTP timeout: 60000 milliseconds.
+01-03 10:05:36.876  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:36.876  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:36.876  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:36.885  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:36.886  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:36.886  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:36.919  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:36.920  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:36.920  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:36.949  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:36.949  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:36.949  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:37.912  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:37.912  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:37.912  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:37.986  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:37.991  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-IsDownloaded" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
+01-03 10:05:37.991  6232  6232 E Ads     : JS: Refused to get unsafe header "X-Afma-Gcache-CachedBytes" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20261215_01.0/simid_player_core.js:572)
