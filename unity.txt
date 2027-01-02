@@ -1,0 +1,400 @@
+01-02 09:46:49.646   768  5030 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+01-02 09:46:49.646   768  5030 E BackupHelper: 	at libcore.io.Linux.open(Native Method)
+01-02 09:46:49.646   768  5030 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:46:49.646   768  5030 E BackupHelper: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+01-02 09:46:49.646   768  5030 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+01-02 09:46:49.646   768  5030 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+01-02 09:46:52.443  3062  3526 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:46:52.443  3062  3526 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:46:52.735   518  2292 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity} from uid 2000
+01-02 09:46:53.207   518   566 I ActivityManager: Start proc 5130:com.dsco.lokumustasi/u0a167 for pre-top-activity {com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity}
+01-02 09:46:54.433   438   438 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+01-02 09:46:55.253  5130  5130 V Unity   : Context Type: GameActivity
+01-02 09:46:55.328  5130  5288 I Unity   : UnityApplication::CreateInstance
+01-02 09:46:55.329  5130  5288 I Unity   : GameActivity Package Version '4.4.0'
+01-02 09:46:55.337  5130  5288 I Unity   : Starting Game Loop
+01-02 09:46:55.353  5130  5288 I Unity   : Handle cmd APP_CMD_START(11)
+01-02 09:46:55.357  5130  5288 I Unity   : Handle cmd APP_CMD_RESUME(12)
+01-02 09:46:55.365  5130  5288 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:46:55.393  5130  5288 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:46:55.454  5130  5288 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+01-02 09:46:55.457  5130  5288 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+01-02 09:46:55.539   518   564 D ArtManagerInternalImpl: /data/misc/iorapd/com.dsco.lokumustasi/41/com.unity3d.player.UnityPlayerGameActivity/compiled_traces/compiled_trace.pb doesn't exist
+01-02 09:46:55.548   518   564 I ActivityTaskManager: Displayed com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity: +2s795ms
+01-02 09:46:55.967  5130  5288 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+01-02 09:46:55.968  5130  5288 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+01-02 09:46:56.317  5130  5288 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~y1-MXETcHdCW5eWdo8hrMw==/com.dsco.lokumustasi-V0Jsik1F6X-nfFUnN7oxyg==/base.apk"],nativeLibraryDirectories=[/data/app/~~y1-MXETcHdCW5eWdo8hrMw==/com.dsco.lokumustasi-V0Jsik1F6X-nfFUnN7oxyg==/lib/arm, /data/app/~~y1-MXETcHdCW5eWdo8hrMw==/com.dsco.lokumustasi-V0Jsik1F6X-nfFUnN7oxyg==/base.apk!/lib/armeabi-v7a, /system/lib]]
+01-02 09:46:56.332  5130  5288 I Unity   : SystemInfo CPU = x86-64 SSE3 SSE4.1 SSE4.2 AVX AVX2, Cores = 1, Memory = 5939mb
+01-02 09:46:56.333  5130  5288 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+01-02 09:46:56.338  5130  5288 I Unity   : ApplicationInfo 'com.dsco.lokumustasi', Version '2.1.0', Min API Level '26', Target API Level '36'
+01-02 09:46:56.339  5130  5288 I Unity   : Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch, Version '6000.6.12f1 (ab2f669eaf9f)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'armeabi-v7a', Stripping 'Enabled'
+01-02 09:46:56.340  5130  5288 I Unity   : Device Model 'Google sdk_gphone_x86_64', OS 'Android OS 11 (API 30)'
+01-02 09:46:57.774  3062  3526 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:46:57.774  3062  3526 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:46:58.051  5552  5584 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+01-02 09:46:58.185  5130  5288 I Unity   : Company Name: D&S Co.
+01-02 09:46:58.185  5130  5288 I Unity   : Product Name: Lokum Ustası
+01-02 09:46:59.221   446  5125 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.dsco.lokumustasi/41/com.unity3d.player.UnityPlayerGameActivity/raw_traces/1798883219011346518.perfetto_trace.pb
+01-02 09:47:01.114  3062  3526 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:47:01.114  3062  3526 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:47:02.176  5130  5288 I Unity   :     HasWindow = 1, HasFocus = 0
+01-02 09:47:02.177  5130  5288 I Unity   : Handle cmd APP_CMD_WINDOW_RESIZED(3)
+01-02 09:47:02.180  5130  5288 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+01-02 09:47:02.181  5130  5288 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+01-02 09:47:02.182  5130  5288 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:47:02.200  5130  5288 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:47:04.093  5883  5936 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+01-02 09:47:06.773  5130  5130 I Unity   : PERDE|kuruldu 1
+01-02 09:47:06.773  5130  5130 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:47:06.773  5130  5130 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:47:06.773  5130  5130 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:47:06.773  5130  5130 I Unity   : LUAkici:PerdeKur(AndroidJavaObject)
+01-02 09:47:06.773  5130  5130 I Unity   : <>c__DisplayClass28_0:<Halka>b__0()
+01-02 09:47:06.773  5130  5130 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:47:06.773  5130  5130 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:47:06.773  5130  5130 I Unity   : 
+01-02 09:47:09.794  5130  5130 I Unity   : PERDE|halka
+01-02 09:47:09.794  5130  5130 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:47:09.794  5130  5130 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:47:09.794  5130  5130 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:47:09.794  5130  5130 I Unity   : <>c:<PerdeKur>b__29_1()
+01-02 09:47:09.794  5130  5130 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:47:09.794  5130  5130 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:47:09.794  5130  5130 I Unity   : 
+01-02 09:47:25.967   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3115001318633111552 seems implausible relative to expectedPresent 91551152639
+01-02 09:47:26.671   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5990865910561243136 seems implausible relative to expectedPresent 92251152611
+01-02 09:47:26.688   518   564 I ActivityTaskManager: Fully drawn com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity: +33s952ms
+01-02 09:47:27.016   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9048334888133984256 seems implausible relative to expectedPresent 92601152597
+01-02 09:47:28.334  5130  5288 W UnityNotifications: No custom_notification_android_activity found, attempting to find app activity class
+01-02 09:47:30.617  6248  6279 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+01-02 09:48:37.120  5130  5130 I Unity   : PERDE|kalkti
+01-02 09:48:37.120  5130  5130 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:48:37.120  5130  5130 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:48:37.120  5130  5130 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:48:37.120  5130  5130 I Unity   : LUAkici:PerdeAl()
+01-02 09:48:37.120  5130  5130 I Unity   : <>c:<PerdeKur>b__29_0()
+01-02 09:48:37.120  5130  5130 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:48:37.120  5130  5130 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:48:37.120  5130  5130 I Unity   : 
+01-02 09:48:55.200   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 775008242764873728 seems implausible relative to expectedPresent 180784482403
+01-02 09:48:56.787  5130  5288 W Unity   : Lokum Ustasi: magaza baglantisi koptu
+01-02 09:48:56.787  5130  5288 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:48:56.787  5130  5288 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:48:56.787  5130  5288 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:48:56.787  5130  5288 W Unity   : System.Action`1:Invoke(T)
+01-02 09:48:56.787  5130  5288 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:SendDisconnectionEvent(StoreConnectionFailureDescription)
+01-02 09:48:56.787  5130  5288 W Unity   : UnityEngine.Purchasing.<OnStoreConnectionFailed>d__12:MoveNext()
+01-02 09:48:56.787  5130  5288 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+01-02 09:48:56.787  5130  5288 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:OnStoreConnectionFailed(StoreConnectionFailureDescription)
+01-02 09:48:56.787  5130  5288 W Unity   : System.Action`1:Invoke(T)
+01-02 09:48:56.787  5130  5288 W Unity   : UnityEngine.Purchasing.BillingClientStateListener:HandleBillingSetupFinished(AndroidJavaObject)
+01-02 09:48:56.787  5130  5288 W Unity   : System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+01-02 09:48:56.787  5130  5288 W Unity   : System.Reflection.MethodBase:Invoke(Object, Object[])
+01-02 09:48:56.787  5130  5288 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, Object[])
+01-02 09:48:56.787  5130  5288 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, IntPtr)
+01-02 09:48:56.787  5130  5288 W Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:48:56.787  5130  5288 W Unity   : 
+01-02 09:48:56.803  5130  5288 W Unity   : Lokum Ustasi: urunler alinamadi: Product Service couldn't execute its task, store connection state: Disconnected
+01-02 09:48:56.803  5130  5288 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:48:56.803  5130  5288 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:48:56.803  5130  5288 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Action`1:Invoke(T)
+01-02 09:48:56.803  5130  5288 W Unity   : <Baglan>d__29:MoveNext()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+01-02 09:48:56.803  5130  5288 W Unity   : LUIAP:Baglan()
+01-02 09:48:56.803  5130  5288 W Unity   : <Init>d__15:MoveNext()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(Task`1)
+01-02 09:48:56.803  5130  5288 W Unity   : <Sync>d__17:MoveNext()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(Task`1)
+01-02 09:48:56.803  5130  5288 W Unity   : <Upload>d__18:MoveNext()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:48:56.803  5130  5288 W Unity   : Unity.Services.CloudSave.Internal.<SaveAsync>d__17:MoveNext()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:48:56.803  5130  5288 W Unity   : Unity.Services.CloudSave.Internal.<SaveAsync>d__8:MoveNext()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:48:56.803  5130  5288 W Unity   : Unity.Services.CloudSave.Internal.<SaveWithErrorHandlingAsync>d__9:MoveNext()
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:48:56.803  5130  5288 W Unity   : System.Runtime.CompilerServices.Mo
+01-02 09:48:57.833   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4702078866506645504 seems implausible relative to expectedPresent 183417815631
+01-02 09:49:00.883   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 664977013206941696 seems implausible relative to expectedPresent 186467815509
+01-02 09:49:01.883   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4845511077473026048 seems implausible relative to expectedPresent 187467815469
+01-02 09:49:05.416   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1403255030663872512 seems implausible relative to expectedPresent 191001148661
+01-02 09:49:06.416   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5975749760278069248 seems implausible relative to expectedPresent 192001148621
+01-02 09:49:09.366   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 584561477235507200 seems implausible relative to expectedPresent 194951148503
+01-02 09:49:10.351   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4639354781863772160 seems implausible relative to expectedPresent 195934481797
+01-02 09:49:11.400   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8834158183481081856 seems implausible relative to expectedPresent 196984481755
+01-02 09:49:14.583   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4112620495193505792 seems implausible relative to expectedPresent 200167814961
+01-02 09:49:15.600   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8424698575828549632 seems implausible relative to expectedPresent 201184481587
+01-02 09:49:18.616   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3185738583889674240 seems implausible relative to expectedPresent 204201148133
+01-02 09:49:19.600   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7422715059660390400 seems implausible relative to expectedPresent 205184481427
+01-02 09:49:22.816   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2356363073134002176 seems implausible relative to expectedPresent 208401147965
+01-02 09:49:23.883   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7125988705621245952 seems implausible relative to expectedPresent 209467814589
+01-02 09:49:26.934   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1750992152931860480 seems implausible relative to expectedPresent 212517814467
+01-02 09:49:27.950   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6241524595707346944 seems implausible relative to expectedPresent 213534481093
+01-02 09:49:31.283   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1086830517791227904 seems implausible relative to expectedPresent 216867814293
+01-02 09:49:32.283   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6173026850952970240 seems implausible relative to expectedPresent 217867814253
+01-02 09:49:34.288  6692  6711 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:49:34.289  6692  6711 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:49:40.001   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3363225977093095424 seems implausible relative to expectedPresent 225584480611
+01-02 09:50:03.800   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6478017061372035072 seems implausible relative to expectedPresent 249384479659
+01-02 09:50:06.684   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3170656905014018048 seems implausible relative to expectedPresent 252267812877
+01-02 09:50:10.849   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3797964903256424448 seems implausible relative to expectedPresent 256434479377
+01-02 09:50:12.183   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9201288964286185472 seems implausible relative to expectedPresent 257767812657
+01-02 09:50:14.783   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2535346399151652864 seems implausible relative to expectedPresent 260367812553
+01-02 09:50:16.066   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7909993663625691136 seems implausible relative to expectedPresent 261651145835
+01-02 09:50:18.750   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 464871738107232256 seems implausible relative to expectedPresent 264334479061
+01-02 09:50:19.917   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6883497905810833408 seems implausible relative to expectedPresent 265501145681
+01-02 09:50:23.566   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3806445552405577728 seems implausible relative to expectedPresent 269151145535
+01-02 09:50:24.783   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9199401124296130560 seems implausible relative to expectedPresent 270367812153
+01-02 09:50:27.566   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1039397212506816512 seems implausible relative to expectedPresent 273151145375
+01-02 09:50:28.816   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7200402149350572032 seems implausible relative to expectedPresent 274401145325
+01-02 09:50:31.350   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6659324849460084736 seems implausible relative to expectedPresent 276934478557
+01-02 09:50:31.833   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8890914531325247488 seems implausible relative to expectedPresent 277417811871
+01-02 09:50:34.166   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 166669130794008576 seems implausible relative to expectedPresent 279751145111
+01-02 09:50:34.666   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2208585510610272256 seems implausible relative to expectedPresent 280251145091
+01-02 09:50:35.151   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4626674264584486912 seems implausible relative to expectedPresent 280734478405
+01-02 09:50:35.732   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6613719697005215744 seems implausible relative to expectedPresent 281301145049
+01-02 09:50:36.302   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8776114835801767936 seems implausible relative to expectedPresent 281884478359
+01-02 09:50:38.984   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2213758120113471488 seems implausible relative to expectedPresent 284551144919
+01-02 09:50:39.499   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4450595118142980096 seems implausible relative to expectedPresent 285084478231
+01-02 09:50:40.117   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6824437166278443008 seems implausible relative to expectedPresent 285684478207
+01-02 09:50:40.701   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9025560952895963136 seems implausible relative to expectedPresent 286284478183
+01-02 09:50:43.016   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1622809034371366912 seems implausible relative to expectedPresent 288584478091
+01-02 09:50:43.399   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3642449506177384448 seems implausible relative to expectedPresent 288984478075
+01-02 09:50:43.783   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5187322051110633472 seems implausible relative to expectedPresent 289367811393
+01-02 09:50:44.216   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6939084021095727104 seems implausible relative to expectedPresent 289801144709
+01-02 09:50:44.667   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8809981365895299072 seems implausible relative to expectedPresent 290251144691
+01-02 09:50:47.233   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1667457482861051904 seems implausible relative to expectedPresent 292817811255
+01-02 09:50:47.601   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3293206662864699392 seems implausible relative to expectedPresent 293184477907
+01-02 09:50:47.983   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4891997187849846784 seems implausible relative to expectedPresent 293567811225
+01-02 09:50:48.420   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6570042783002787840 seems implausible relative to expectedPresent 294001144541
+01-02 09:50:48.867   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8425645491563266048 seems implausible relative to expectedPresent 294451144523
+01-02 09:50:51.317   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 597904209752358912 seems implausible relative to expectedPresent 296901144425
+01-02 09:50:51.733   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2343174212115496960 seems implausible relative to expectedPresent 297317811075
+01-02 09:50:52.150   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4166041075082854400 seems implausible relative to expectedPresent 297734477725
+01-02 09:50:52.566   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5905830879564922880 seems implausible relative to expectedPresent 298151144375
+01-02 09:50:52.967   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7712542811458895872 seems implausible relative to expectedPresent 298551144359
+01-02 09:50:55.750   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1184961921980301312 seems implausible relative to expectedPresent 301334477581
+01-02 09:50:56.166   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3004860167977172992 seems implausible relative to expectedPresent 301751144231
+01-02 09:50:56.599   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4782609413112332288 seems implausible relative to expectedPresent 302184477547
+01-02 09:50:56.966   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6659324072071004160 seems implausible relative to expectedPresent 302551144199
+01-02 09:50:57.383   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8230212754334547968 seems implausible relative to expectedPresent 302967810849
+01-02 09:51:00.100   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 869075564214878208 seems implausible relative to expectedPresent 305684477407
+01-02 09:51:00.297  7077  7077 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:51:00.299  7077  7077 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:51:00.299  7077  7077 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:51:00.299  7077  7077 I AndroidRuntime: Using default boot image
+01-02 09:51:00.299  7077  7077 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:51:00.299  7077  7077 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:51:00.299  7077  7077 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:51:00.422  7077  7077 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:51:00.473  7077  7077 D AndroidRuntime: Shutting down VM
+01-02 09:51:00.616   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2946483569490395136 seems implausible relative to expectedPresent 306184477387
+01-02 09:51:01.066   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5493657239128375296 seems implausible relative to expectedPresent 306634477369
+01-02 09:51:01.466   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7373293854532829184 seems implausible relative to expectedPresent 307051144019
+01-02 09:51:01.900   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 9026994780483092480 seems implausible relative to expectedPresent 307484477335
+01-02 09:51:04.349   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1100050238149754880 seems implausible relative to expectedPresent 309934477237
+01-02 09:51:04.766   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3063601615345811456 seems implausible relative to expectedPresent 310351143887
+01-02 09:51:05.167   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4789021593126830080 seems implausible relative to expectedPresent 310751143871
+01-02 09:51:05.550   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6532553074332925952 seems implausible relative to expectedPresent 311134477189
+01-02 09:51:05.934   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8127553346513928192 seems implausible relative to expectedPresent 311517810507
+01-02 09:51:08.886   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1899317830591971328 seems implausible relative to expectedPresent 314467810389
+01-02 09:51:09.336   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3786121161570516992 seems implausible relative to expectedPresent 314917810371
+01-02 09:51:09.391  7106  7106 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 09:51:09.394  7106  7106 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+01-02 09:51:09.394  7106  7106 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+01-02 09:51:09.394  7106  7106 I AndroidRuntime: Using default boot image
+01-02 09:51:09.394  7106  7106 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+01-02 09:51:09.394  7106  7106 I AndroidRuntime: Leaving lock profiling enabled
+01-02 09:51:09.394  7106  7106 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+01-02 09:51:09.536  7106  7106 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-02 09:51:09.557  7106  7106 D AndroidRuntime: Shutting down VM
+01-02 09:51:09.783   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5834702441571942400 seems implausible relative to expectedPresent 315351143687
+01-02 09:51:10.249   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7866016046077968384 seems implausible relative to expectedPresent 315834477001
+01-02 09:51:12.801   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 633703681287520256 seems implausible relative to expectedPresent 318384476899
+01-02 09:51:13.217   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2462485869567672320 seems implausible relative to expectedPresent 318801143549
+01-02 09:51:13.616   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4260897948960817152 seems implausible relative to expectedPresent 319201143533
+01-02 09:51:14.018   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5918561162630266880 seems implausible relative to expectedPresent 319601143517
+01-02 09:51:14.433   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 7639890630738444288 seems implausible relative to expectedPresent 320017810167
+01-02 09:51:17.283   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1411999223301275648 seems implausible relative to expectedPresent 322867810053
+01-02 09:51:17.699   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3114029951649579008 seems implausible relative to expectedPresent 323284476703
+01-02 09:51:18.066   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4982286329648775168 seems implausible relative to expectedPresent 323651143355
+01-02 09:51:18.483   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6567762314282401792 seems implausible relative to expectedPresent 324051143339
+01-02 09:51:18.899   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8440945883058536448 seems implausible relative to expectedPresent 324484476655
+01-02 09:51:21.466   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 1112103887772319744 seems implausible relative to expectedPresent 327051143219
+01-02 09:51:21.837   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2750238537981886464 seems implausible relative to expectedPresent 327417809871
+01-02 09:51:22.249   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4335175474155094016 seems implausible relative to expectedPresent 327834476521
+01-02 09:51:22.716   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6044782743856873472 seems implausible relative to expectedPresent 328301143169
+01-02 09:51:23.100   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8146443776617873408 seems implausible relative to expectedPresent 328684476487
+01-02 09:51:25.335   518   677 W ActivityTaskManager: Force removing ActivityRecord{8949f9b u0 com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity t9 f}}: app died, no saved state
+01-02 09:51:25.364  6832  6832 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-02 09:51:28.598   518  2401 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity} from uid 0
+01-02 09:51:28.616   518   566 I ActivityManager: Start proc 7178:com.dsco.lokumustasi/u0a167 for pre-top-activity {com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity}
+01-02 09:51:29.310  7178  7178 V Unity   : Context Type: GameActivity
+01-02 09:51:29.331  7178  7244 I Unity   : UnityApplication::CreateInstance
+01-02 09:51:29.332  7178  7244 I Unity   : GameActivity Package Version '4.4.0'
+01-02 09:51:29.338  7178  7244 I Unity   : Starting Game Loop
+01-02 09:51:29.344  7178  7244 I Unity   : Handle cmd APP_CMD_START(11)
+01-02 09:51:29.348  7178  7244 I Unity   : Handle cmd APP_CMD_RESUME(12)
+01-02 09:51:29.477  7178  7244 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:51:29.494  7178  7244 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:51:29.547  7178  7244 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+01-02 09:51:29.549  7178  7244 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+01-02 09:51:29.636   518   564 D ArtManagerInternalImpl: /data/misc/iorapd/com.dsco.lokumustasi/41/com.unity3d.player.UnityPlayerGameActivity/compiled_traces/compiled_trace.pb doesn't exist
+01-02 09:51:29.637   518   564 I ActivityTaskManager: Displayed com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity: +1s37ms
+01-02 09:51:29.893  7178  7244 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+01-02 09:51:29.893  7178  7244 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+01-02 09:51:30.184  7178  7244 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~y1-MXETcHdCW5eWdo8hrMw==/com.dsco.lokumustasi-V0Jsik1F6X-nfFUnN7oxyg==/base.apk"],nativeLibraryDirectories=[/data/app/~~y1-MXETcHdCW5eWdo8hrMw==/com.dsco.lokumustasi-V0Jsik1F6X-nfFUnN7oxyg==/lib/arm, /data/app/~~y1-MXETcHdCW5eWdo8hrMw==/com.dsco.lokumustasi-V0Jsik1F6X-nfFUnN7oxyg==/base.apk!/lib/armeabi-v7a, /system/lib]]
+01-02 09:51:30.191  7178  7244 I Unity   : SystemInfo CPU = x86-64 SSE3 SSE4.1 SSE4.2 AVX AVX2, Cores = 1, Memory = 5939mb
+01-02 09:51:30.191  7178  7244 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+01-02 09:51:30.193  7178  7244 I Unity   : ApplicationInfo 'com.dsco.lokumustasi', Version '2.1.0', Min API Level '26', Target API Level '36'
+01-02 09:51:30.193  7178  7244 I Unity   : Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch, Version '6000.6.12f1 (ab2f669eaf9f)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'armeabi-v7a', Stripping 'Enabled'
+01-02 09:51:30.194  7178  7244 I Unity   : Device Model 'Google sdk_gphone_x86_64', OS 'Android OS 11 (API 30)'
+01-02 09:51:30.665  7178  7244 I chatty  : uid=10167(com.dsco.lokumustasi) Unity Main Thre identical 14 lines
+01-02 09:51:30.893  7178  7244 I Unity   : Company Name: D&S Co.
+01-02 09:51:30.893  7178  7244 I Unity   : Product Name: Lokum Ustası
+01-02 09:51:30.989  7178  7244 I chatty  : uid=10167(com.dsco.lokumustasi) Unity Main Thre identical 2 lines
+01-02 09:51:31.003  7178  7244 I chatty  : uid=10167(com.dsco.lokumustasi) Unity Main Thre identical 4 lines
+01-02 09:51:32.997  7178  7244 I Unity   :     HasWindow = 1, HasFocus = 0
+01-02 09:51:32.998  7178  7244 I Unity   : Handle cmd APP_CMD_WINDOW_RESIZED(3)
+01-02 09:51:32.999  7178  7244 I Unity   : Handle cmd APP_CMD_WINDOW_REDRAW_NEEDED(4)
+01-02 09:51:33.001  7178  7244 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:51:33.003  7178  7244 I Unity   : Handle cmd APP_CMD_GAINED_FOCUS(7)
+01-02 09:51:33.012  7178  7244 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+01-02 09:51:33.603   438   438 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+01-02 09:51:33.605   446  7174 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.dsco.lokumustasi/41/com.unity3d.player.UnityPlayerGameActivity/raw_traces/1798883493605560693.perfetto_trace.pb
+01-02 09:51:35.863  7178  7178 I Unity   : PERDE|kuruldu 1
+01-02 09:51:35.863  7178  7178 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:51:35.863  7178  7178 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:51:35.863  7178  7178 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:51:35.863  7178  7178 I Unity   : LUAkici:PerdeKur(AndroidJavaObject)
+01-02 09:51:35.863  7178  7178 I Unity   : <>c__DisplayClass28_0:<Halka>b__0()
+01-02 09:51:35.863  7178  7178 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:51:35.863  7178  7178 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:51:35.863  7178  7178 I Unity   : 
+01-02 09:51:40.112  7178  7178 I Unity   : PERDE|halka
+01-02 09:51:40.112  7178  7178 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:51:40.112  7178  7178 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:51:40.112  7178  7178 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:51:40.112  7178  7178 I Unity   : <>c:<PerdeKur>b__29_1()
+01-02 09:51:40.112  7178  7178 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:51:40.112  7178  7178 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:51:40.112  7178  7178 I Unity   : 
+01-02 09:51:51.757   518   564 I ActivityTaskManager: Fully drawn com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity: +23s159ms
+01-02 09:51:51.767   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 2024637077844393984 seems implausible relative to expectedPresent 357351142007
+01-02 09:51:52.084   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 3887700921987104768 seems implausible relative to expectedPresent 357667808661
+01-02 09:51:52.350   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 5295203245809991680 seems implausible relative to expectedPresent 357934475317
+01-02 09:51:52.751   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 6469012628076232704 seems implausible relative to expectedPresent 358334475301
+01-02 09:51:52.916   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8116876169485221888 seems implausible relative to expectedPresent 358501141961
+01-02 09:51:53.087   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 8773816774895337472 seems implausible relative to expectedPresent 358667808621
+01-02 09:51:53.450  7178  7244 W UnityNotifications: No custom_notification_android_activity found, attempting to find app activity class
+01-02 09:52:05.483   389   389 W BufferQueueLayer: [SurfaceView - com.dsco.lokumustasi/com.unity3d.player.UnityPlayerGameActivity#0] Timestamp 4496216432559783936 seems implausible relative to expectedPresent 371067808125
+01-02 09:52:05.876  6692  6712 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+01-02 09:52:05.880  6692  6712 E libc    : Access denied finding property "service.adb.tls.port"
+01-02 09:52:46.046  7499  7499 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+01-02 09:53:05.919  7178  7178 I Unity   : PERDE|kalkti
+01-02 09:53:05.919  7178  7178 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:53:05.919  7178  7178 I Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:53:05.919  7178  7178 I Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:53:05.919  7178  7178 I Unity   : LUAkici:PerdeAl()
+01-02 09:53:05.919  7178  7178 I Unity   : <>c:<PerdeKur>b__29_0()
+01-02 09:53:05.919  7178  7178 I Unity   : UnityEngine.AndroidJavaRunnableProxy:Invoke(String, IntPtr)
+01-02 09:53:05.919  7178  7178 I Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:53:05.919  7178  7178 I Unity   : 
+01-02 09:53:37.856  7178  7244 W Unity   : Lokum Ustasi: magaza baglantisi koptu
+01-02 09:53:37.856  7178  7244 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:53:37.856  7178  7244 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:53:37.856  7178  7244 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:53:37.856  7178  7244 W Unity   : System.Action`1:Invoke(T)
+01-02 09:53:37.856  7178  7244 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:SendDisconnectionEvent(StoreConnectionFailureDescription)
+01-02 09:53:37.856  7178  7244 W Unity   : UnityEngine.Purchasing.<OnStoreConnectionFailed>d__12:MoveNext()
+01-02 09:53:37.856  7178  7244 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+01-02 09:53:37.856  7178  7244 W Unity   : UnityEngine.Purchasing.StoreConnectUseCase:OnStoreConnectionFailed(StoreConnectionFailureDescription)
+01-02 09:53:37.856  7178  7244 W Unity   : System.Action`1:Invoke(T)
+01-02 09:53:37.856  7178  7244 W Unity   : UnityEngine.Purchasing.BillingClientStateListener:HandleBillingSetupFinished(AndroidJavaObject)
+01-02 09:53:37.856  7178  7244 W Unity   : System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+01-02 09:53:37.856  7178  7244 W Unity   : System.Reflection.MethodBase:Invoke(Object, Object[])
+01-02 09:53:37.856  7178  7244 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, Object[])
+01-02 09:53:37.856  7178  7244 W Unity   : UnityEngine.AndroidJavaProxy:Invoke(String, IntPtr)
+01-02 09:53:37.856  7178  7244 W Unity   : UnityEngine._AndroidJNIHelper:InvokeJavaProxyMethod(AndroidJavaProxy, IntPtr, IntPtr)
+01-02 09:53:37.856  7178  7244 W Unity   : 
+01-02 09:53:37.875  7178  7244 W Unity   : Lokum Ustasi: urunler alinamadi: Product Service couldn't execute its task, store connection state: Disconnected
+01-02 09:53:37.875  7178  7244 W Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+01-02 09:53:37.875  7178  7244 W Unity   : UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+01-02 09:53:37.875  7178  7244 W Unity   : UnityEngine.Logger:Log(LogType, Object)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Action`1:Invoke(T)
+01-02 09:53:37.875  7178  7244 W Unity   : <Baglan>d__29:MoveNext()
+01-02 09:53:37.875  7178  7244 W Unity   : System.Runtime.CompilerServices.AsyncVoidMethodBuilder:Start(TStateMachine&)
+01-02 09:53:37.875  7178  7244 W Unity   : LUIAP:Baglan()
+01-02 09:53:37.875  7178  7244 W Unity   : <Init>d__15:MoveNext()
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(Task`1)
+01-02 09:53:37.875  7178  7244 W Unity   : <Sync>d__17:MoveNext()
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(Task`1)
+01-02 09:53:37.875  7178  7244 W Unity   : <Upload>d__18:MoveNext()
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run(Task, Boolean)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.Tasks.Task:FinishContinuations()
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.Tasks.Task`1:TrySetResult(TResult)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Runtime.CompilerServices.AsyncTaskMethodBuilder`1:SetResult(TResult)
+01-02 09:53:37.875  7178  7244 W Unity   : Unity.Services.CloudSave.Internal.<SaveAsync>d__17:MoveNext()
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.ExecutionContext:RunInternal(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.ExecutionContext:Run(ExecutionContext, ContextCallback, Object, Boolean)
+01-02 09:53:37.875  7178  7244 W Unity   : System.Runtime.CompilerServices.MoveNextRunner:Run()
+01-02 09:53:37.875  7178  7244 W Unity   : System.Threading.Tasks.AwaitTaskContinuation:RunCallback(ContextCallback, Object, Task&)
