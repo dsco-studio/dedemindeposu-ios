@@ -5,7 +5,7 @@
   "ank": "mahjong,zeka,taş,rahatlatıcı,internetsiz,türk,çay,lokum,mantık,match,tile,triple,raf,beyin,dükkan",
   "tan": "Yeni 2.0: Çarşı baştan yenilendi! Gerçek 3 boyutlu karolar, boyalı ahşap tezgâhlar, 16 dükkân. Aynı üçü bul, rafa gönder. Süre yok, can yok.",
   "ack": "Çarşıya hoş geldin! Tezgâhlar üst üste dizilmiş eşyalarla dolu: çay bardakları, lokumlar, nazar boncukları, bakır cezveler, yüzükler, köstekli saatler, eski kitaplar, oyuncaklar...\n\nÜÇ TANE BUL, RAFA GÖNDER\nAynı eşyadan üç tane bul ve dokun. Üçü rafta yan yana gelince kaybolur. Raf yedi eşya alır; dolmadan tezgâhı boşalt.\n\nBOYALI AHŞAPTAN BİR ÇARŞI\nKarolar, raf ve tezgâhlar gerçek 3 boyutlu. Eşyalar karoların üstünde kabartma gibi durur; sokakta güvercinler gezinir, her dükkân kendi eşyalarını sergiler.\n\nACELE YOK\nSüre yok, can yok, ceza yok. İstediğin kadar düşün, istediğin kadar oyna. İnternet olmadan da çalışır.\n\n16 DÜKKÂN, YÜZLERCE BÖLÜM\nÇay Ocağı'ndan başla; Lokumcu, Nazarcı, Bakırcı, Kuyumcu, Saatçi, Sahaf, Çiçekçi, Fırın, Oyuncakçı ve Kervansaray'a kadar çarşıyı baştan sona gez. Her dükkânın kendi eşyaları var.\n\nYUKARIDAN SEPET SARKTI!\nBir müşteri iple sepet sarkıtır ve bir eşya ister. Sabrı bitmeden üçlersen bahşiş bırakır, rafına bir göz daha ekler.\n\nHER TEZGÂH BAŞKA BİR DÜĞÜM\nZincirli karolar, çuvallar, cam vitrinler, iple bağlı ikililer ve altın karolar... Plan yap, rafı doldurma!\n\nHAFTANIN DÜKKÂNI VE GÜNÜN BULMACASI\nHer hafta bir dükkân öne çıkar; onun eşyalarını eşleştirdikçe Akçe kazanırsın. Günün Bulmacası her gün değişir, üst üste oynadıkça ödülün büyür.\n\nUSTANIN YARDIMCILARI\nGeri Al, Karıştır, Mıknatıs ve Yan Tezgâh sıkıştığında yanında. Çırak bölüme senin yerine başlar.\n\n• 8 dil\n• Büyük yazı ve az hareket seçenekleri\n• iPhone ve iPad'de oynanır; iCloud ilerlemeni yedekler",
-  "yeni": "• Yeni: Pazarlık! Her gün yeni bir bohça, fiyatını sen indir\n• İlk takıldığın bölümde devam etmek bizden\n• Küçük düzeltmeler"
+  "yeni": "• Yeni: Pazarlık! Her gün yeni bir bohça, fiyatını sen indir\n• İlk takıldığın bölümde devam etmek bizden\n• Düzeltildi: çarşı ve ödüllü videolar internet geç gelse de açılıyor\n• Düzeltildi: oyunu yeniden kurunca kaydın geri geliyor"
  },
  "en-US": {
   "ad": "Triple Bazaar: Tile Match",
@@ -13,7 +13,7 @@
   "ank": "mahjong,goods,sort,offline,brain,zen,casual,teaser,turkish,shelf,shop,object,connect,pair,calm,logic",
   "tan": "New 2.0: the whole bazaar is now 3D! Carved tiles, painted wooden stalls and 16 shops. Find three alike and send them to the shelf. No timer, no lives.",
   "ack": "Welcome to the bazaar! The counters are piled high with tea glasses, Turkish delight, evil-eye beads, copper pots, rings, pocket watches, old books, toys and more.\n\nFIND THREE, SEND THEM TO THE SHELF\nTap three of the same item. When the three sit side by side on the shelf they disappear. The shelf holds seven items; clear the counter before it fills up.\n\nA BAZAAR OF PAINTED WOOD\nTiles, shelf and stalls are true 3D. The goods rise from the tiles like little carvings, while pigeons stroll the street and each shop displays its own wares.\n\nNO RUSH\nNo timer, no lives, no penalties. Think as long as you like. Works offline.\n\n16 SHOPS, HUNDREDS OF LEVELS\nStart at the Tea House and stroll through the whole bazaar: the Sweet Shop, the Coppersmiths, the Jeweller, the Clockmaker, the Bookseller, the Florist, the Bakery, the Toy Maker and all the way to the Caravanserai. Every shop has its own goods.\n\nA BASKET FROM ABOVE!\nA customer lowers a basket on a rope and asks for something. Match it before their patience runs out and they leave a tip and add an extra slot to your shelf.\n\nEVERY COUNTER IS A NEW KNOT\nChained tiles, sacks, glass display cases, pairs tied with rope and golden tiles. Plan ahead and don't fill the shelf!\n\nSHOP OF THE WEEK AND DAILY PUZZLE\nOne shop is in the spotlight every week; match its goods to earn Akçe. The Daily Puzzle changes every day, and your reward grows when you play in a row.\n\nTHE MASTER'S HELPERS\nUndo, Shuffle, Magnet and the Side Counter help when you are stuck. The Apprentice starts the level for you.\n\n• 8 languages\n• Larger text and reduced motion options\n• Plays on iPhone and iPad, with iCloud progress backup",
-  "yeni": "• New: Haggle! A fresh bundle every day, and you talk the price down\n• Stuck for the first time? That continue is on us\n• Small fixes"
+  "yeni": "• New: Haggle! A fresh bundle every day, and you talk the price down\n• Stuck for the first time? That continue is on us\n• Fixed: the shop and reward videos recover after a slow connection\n• Fixed: your progress comes back after you reinstall"
  },
  "en-GB": {
   "ad": "Triple Bazaar: Tile Match",
@@ -21,7 +21,7 @@
   "ank": "mahjong,goods,sort,offline,brain,zen,casual,teaser,turkish,shelf,shop,object,connect,pair,calm,logic",
   "tan": "New 2.0: the whole bazaar is now 3D! Carved tiles, painted wooden stalls and 16 shops. Find three alike and send them to the shelf. No timer, no lives.",
   "ack": "Welcome to the bazaar! The counters are piled high with tea glasses, Turkish delight, evil-eye beads, copper pots, rings, pocket watches, old books, toys and more.\n\nFIND THREE, SEND THEM TO THE SHELF\nTap three of the same item. When the three sit side by side on the shelf they disappear. The shelf holds seven items; clear the counter before it fills up.\n\nA BAZAAR OF PAINTED WOOD\nTiles, shelf and stalls are true 3D. The goods rise from the tiles like little carvings, while pigeons stroll the street and each shop displays its own wares.\n\nNO RUSH\nNo timer, no lives, no penalties. Think as long as you like. Works offline.\n\n16 SHOPS, HUNDREDS OF LEVELS\nStart at the Tea House and stroll through the whole bazaar: the Sweet Shop, the Coppersmiths, the Jeweller, the Clockmaker, the Bookseller, the Florist, the Bakery, the Toy Maker and all the way to the Caravanserai. Every shop has its own goods.\n\nA BASKET FROM ABOVE!\nA customer lowers a basket on a rope and asks for something. Match it before their patience runs out and they leave a tip and add an extra slot to your shelf.\n\nEVERY COUNTER IS A NEW KNOT\nChained tiles, sacks, glass display cases, pairs tied with rope and golden tiles. Plan ahead and don't fill the shelf!\n\nSHOP OF THE WEEK AND DAILY PUZZLE\nOne shop is in the spotlight every week; match its goods to earn Akçe. The Daily Puzzle changes every day, and your reward grows when you play in a row.\n\nTHE MASTER'S HELPERS\nUndo, Shuffle, Magnet and the Side Counter help when you are stuck. The Apprentice starts the level for you.\n\n• 8 languages\n• Larger text and reduced motion options\n• Plays on iPhone and iPad, with iCloud progress backup",
-  "yeni": "• New: Haggle! A fresh bundle every day, and you talk the price down\n• Stuck for the first time? That continue is on us\n• Small fixes"
+  "yeni": "• New: Haggle! A fresh bundle every day, and you talk the price down\n• Stuck for the first time? That continue is on us\n• Fixed: the shop and reward videos recover after a slow connection\n• Fixed: your progress comes back after you reinstall"
  },
  "de-DE": {
   "ad": "Triple Bazaar: Kachel-Puzzle",
@@ -29,7 +29,7 @@
   "ank": "mahjong,steine,kombinieren,match,tile,rätsel,denkspiel,offline,gehirn,logik,türkisch,ruhe,sortieren",
   "tan": "Neu in 2.0: der ganze Basar in 3D! Geschnitzte Kacheln, bemalte Holzstände, 16 Läden. Finde drei gleiche Dinge. Kein Timer, keine Leben.",
   "ack": "Willkommen im Basar! Auf den Theken stapeln sich Teegläser, Lokum, Glücksbringer, Kupferkannen, Ringe, Taschenuhren, alte Bücher, Spielzeug und mehr.\n\nFINDE DREI, STELL SIE INS REGAL\nTippe auf drei gleiche Dinge. Liegen die drei im Regal nebeneinander, verschwinden sie. Das Regal fasst sieben Dinge; räume die Theke, bevor es voll ist.\n\nEIN BASAR AUS BEMALTEM HOLZ\nKacheln, Regal und Stände sind echtes 3D. Die Waren heben sich wie kleine Schnitzereien von den Kacheln ab, auf der Straße spazieren Tauben, und jeder Laden zeigt seine eigenen Waren.\n\nKEINE EILE\nKein Timer, keine Leben, keine Strafen. Funktioniert auch offline.\n\n16 LÄDEN, HUNDERTE LEVEL\nBeginne in der Teestube und schlendere durch den ganzen Basar: vom Süßwarenladen über Juwelier, Uhrmacher, Buchhändler, Blumenladen und Bäckerei bis zur Karawanserei. Jeder Laden hat eigene Waren.\n\nEIN KORB VON OBEN!\nEin Kunde lässt einen Korb am Seil herab und wünscht sich etwas. Finde es, bevor seine Geduld endet: Er gibt Trinkgeld und dein Regal bekommt ein Fach mehr.\n\nJEDE THEKE EIN NEUER KNOTEN\nAngekettete Kacheln, Säcke, Glasvitrinen, mit Seil verbundene Paare und goldene Kacheln. Plane voraus!\n\nLADEN DER WOCHE UND TAGESRÄTSEL\nJede Woche steht ein Laden im Mittelpunkt; sammle seine Waren und verdiene Akçe. Das Tagesrätsel wechselt täglich, und deine Belohnung wächst mit jedem Tag in Folge.\n\nDIE HELFER DES MEISTERS\nRückgängig, Mischen, Magnet und Nebentheke helfen, wenn du feststeckst.\n\n• 8 Sprachen\n• Größere Schrift und weniger Bewegung einstellbar\n• Für iPhone und iPad, mit iCloud-Sicherung",
-  "yeni": "• Neu: Feilschen! Jeden Tag ein neues Bündel, du drückst den Preis\n• Zum ersten Mal festgefahren? Weiterspielen geht auf uns\n• Kleine Fehlerbehebungen"
+  "yeni": "• Neu: Feilschen! Jeden Tag ein neues Bündel, du drückst den Preis\n• Zum ersten Mal festgefahren? Weiterspielen geht auf uns\n• Behoben: Shop und Belohnungsvideos laden auch nach schwacher Verbindung\n• Behoben: Dein Fortschritt ist nach der Neuinstallation wieder da"
  },
  "es-ES": {
   "ad": "Triple Bazaar: Fichas iguales",
@@ -37,7 +37,7 @@
   "ank": "mahjong,tres,emparejar,losetas,tile,match,mente,lógica,sin internet,rompecabezas,objetos,tienda,paz",
   "tan": "Nuevo 2.0: ¡todo el bazar en 3D! Fichas talladas, puestos de madera pintada y 16 tiendas. Encuentra tres iguales. Sin tiempo ni vidas.",
   "ack": "¡Te damos la bienvenida al bazar! Los puestos están llenos de vasos de té, lokum, amuletos, cafeteras de cobre, anillos, relojes de bolsillo, libros antiguos, juguetes y mucho más.\n\nENCUENTRA TRES Y LLÉVALOS AL ESTANTE\nToca tres objetos iguales. Cuando los tres quedan juntos en el estante, desaparecen. En el estante caben siete objetos: despeja el puesto antes de que se llene.\n\nUN BAZAR DE MADERA PINTADA\nLas fichas, el estante y los puestos son 3D de verdad. Los objetos sobresalen como pequeñas tallas, las palomas pasean por la calle y cada tienda muestra sus propios productos.\n\nSIN PRISA\nSin tiempo, sin vidas, sin castigos. Piensa lo que quieras. Funciona sin internet.\n\n16 TIENDAS, CIENTOS DE NIVELES\nEmpieza en la Casa de té y recorre todo el bazar: la Dulcería, la Joyería, la Relojería, la Librería, la Floristería, la Panadería, la Juguetería y hasta el Caravasar. Cada tienda tiene sus propios objetos.\n\n¡UNA CESTA DESDE ARRIBA!\nUn cliente baja su cesta con una cuerda y pide algo. Consíguelo antes de que pierda la paciencia: te dejará propina y añadirá un hueco a tu estante.\n\nCADA PUESTO ES UN NUEVO NUDO\nFichas con cadenas, sacos, vitrinas de cristal, parejas atadas con cuerda y fichas doradas. ¡Planea bien!\n\nTIENDA DE LA SEMANA Y PUZLE DEL DÍA\nCada semana destaca una tienda: reúne sus objetos y gana Akçe. El Puzle del Día cambia a diario y tu premio crece si juegas seguido.\n\nLOS AYUDANTES DEL MAESTRO\nDeshacer, Mezclar, Imán y Puesto lateral te ayudan cuando te atascas.\n\n• 8 idiomas\n• Texto más grande y menos movimiento\n• Para iPhone y iPad, con copia del progreso en iCloud",
-  "yeni": "• ¡Nuevo: Regatea! Un hatillo nuevo cada día y tú bajas el precio\n• ¿Te atascas por primera vez? Seguir va por nuestra cuenta\n• Pequeños arreglos"
+  "yeni": "• ¡Nuevo: Regatea! Un hatillo nuevo cada día y tú bajas el precio\n• ¿Te atascas por primera vez? Seguir va por nuestra cuenta\n• Corregido: la tienda y los vídeos con premio cargan aunque la conexión tarde\n• Corregido: tu progreso vuelve al reinstalar el juego"
  },
  "es-MX": {
   "ad": "Triple Bazaar: Fichas iguales",
@@ -45,7 +45,7 @@
   "ank": "mahjong,tres,emparejar,losetas,tile,match,mente,lógica,sin internet,rompecabezas,objetos,tienda,paz",
   "tan": "Nuevo 2.0: ¡todo el bazar en 3D! Fichas talladas, puestos de madera pintada y 16 tiendas. Encuentra tres iguales. Sin tiempo ni vidas.",
   "ack": "¡Te damos la bienvenida al bazar! Los puestos están llenos de vasos de té, lokum, amuletos, cafeteras de cobre, anillos, relojes de bolsillo, libros antiguos, juguetes y mucho más.\n\nENCUENTRA TRES Y LLÉVALOS AL ESTANTE\nToca tres objetos iguales. Cuando los tres quedan juntos en el estante, desaparecen. En el estante caben siete objetos: despeja el puesto antes de que se llene.\n\nUN BAZAR DE MADERA PINTADA\nLas fichas, el estante y los puestos son 3D de verdad. Los objetos sobresalen como pequeñas tallas, las palomas pasean por la calle y cada tienda muestra sus propios productos.\n\nSIN PRISA\nSin tiempo, sin vidas, sin castigos. Piensa lo que quieras. Funciona sin internet.\n\n16 TIENDAS, CIENTOS DE NIVELES\nEmpieza en la Casa de té y recorre todo el bazar: la Dulcería, la Joyería, la Relojería, la Librería, la Floristería, la Panadería, la Juguetería y hasta el Caravasar. Cada tienda tiene sus propios objetos.\n\n¡UNA CESTA DESDE ARRIBA!\nUn cliente baja su cesta con una cuerda y pide algo. Consíguelo antes de que pierda la paciencia: te dejará propina y añadirá un hueco a tu estante.\n\nCADA PUESTO ES UN NUEVO NUDO\nFichas con cadenas, sacos, vitrinas de cristal, parejas atadas con cuerda y fichas doradas. ¡Planea bien!\n\nTIENDA DE LA SEMANA Y PUZLE DEL DÍA\nCada semana destaca una tienda: reúne sus objetos y gana Akçe. El Puzle del Día cambia a diario y tu premio crece si juegas seguido.\n\nLOS AYUDANTES DEL MAESTRO\nDeshacer, Mezclar, Imán y Puesto lateral te ayudan cuando te atascas.\n\n• 8 idiomas\n• Texto más grande y menos movimiento\n• Para iPhone y iPad, con copia del progreso en iCloud",
-  "yeni": "• ¡Nuevo: Regatea! Un hatillo nuevo cada día y tú bajas el precio\n• ¿Te atascas por primera vez? Seguir va por nuestra cuenta\n• Pequeños arreglos"
+  "yeni": "• ¡Nuevo: Regatea! Un hatillo nuevo cada día y tú bajas el precio\n• ¿Te atascas por primera vez? Seguir va por nuestra cuenta\n• Corregido: la tienda y los videos con premio cargan aunque la conexión tarde\n• Corregido: tu progreso regresa al reinstalar el juego"
  },
  "fr-FR": {
   "ad": "Triple Bazaar : Jeu de tuiles",
@@ -53,7 +53,7 @@
   "ank": "mahjong,trois,puzzle,casse-tête,match,tile,cerveau,logique,hors ligne,zen,marché,associer,boutique",
   "tan": "Nouveau 2.0 : tout le bazar en 3D ! Tuiles sculptées, étals en bois peint et 16 boutiques. Trouvez trois objets identiques. Sans chrono, sans vies.",
   "ack": "Bienvenue au bazar ! Les comptoirs débordent de verres à thé, de loukoums, de porte-bonheur, de cafetières en cuivre, de bagues, de montres à gousset, de vieux livres, de jouets...\n\nTROUVEZ-EN TROIS, POSEZ-LES SUR L’ÉTAGÈRE\nTouchez trois objets identiques. Dès que les trois sont côte à côte sur l’étagère, ils disparaissent. L’étagère contient sept objets : videz le comptoir avant qu’elle ne soit pleine.\n\nUN BAZAR EN BOIS PEINT\nLes tuiles, l’étagère et les étals sont en vraie 3D. Les objets ressortent comme de petites sculptures, les pigeons se promènent dans la rue et chaque boutique expose ses propres objets.\n\nSANS SE PRESSER\nPas de chrono, pas de vies, pas de pénalité. Fonctionne hors ligne.\n\n16 BOUTIQUES, DES CENTAINES DE NIVEAUX\nCommencez à la Maison de thé et parcourez tout le bazar : la Confiserie, la Bijouterie, l’Horloger, la Librairie, le Fleuriste, la Boulangerie, les Jouets et jusqu’au Caravansérail. Chaque boutique a ses propres objets.\n\nUN PANIER DESCEND !\nUn client descend son panier au bout d’une corde et demande un objet. Trouvez-le avant qu’il ne perde patience : il laisse un pourboire et ajoute une case à votre étagère.\n\nCHAQUE COMPTOIR EST UN NOUVEAU NŒUD\nTuiles enchaînées, sacs, vitrines, paires liées par une corde et tuiles dorées. Prévoyez vos coups !\n\nBOUTIQUE DE LA SEMAINE ET PUZZLE DU JOUR\nChaque semaine, une boutique est à l’honneur : réunissez ses objets et gagnez des Akçe. Le puzzle du jour change chaque jour et la récompense grandit.\n\nLES AIDES DU MAÎTRE\nAnnuler, Mélanger, Aimant et Comptoir annexe vous aident quand vous êtes coincé.\n\n• 8 langues\n• Texte plus grand et mouvements réduits\n• Sur iPhone et iPad, avec sauvegarde iCloud",
-  "yeni": "• Nouveau : marchande ! Un nouveau baluchon chaque jour, à toi de baisser le prix\n• Première partie perdue ? La suite est offerte\n• Petites corrections"
+  "yeni": "• Nouveau : marchande ! Un nouveau baluchon chaque jour, à toi de baisser le prix\n• Première partie perdue ? La suite est offerte\n• Corrigé : la boutique et les vidéos bonus reviennent après une connexion lente\n• Corrigé : ta progression revient après une réinstallation"
  },
  "it": {
   "ad": "Triple Bazaar: Abbina Tessere",
@@ -61,7 +61,7 @@
   "ank": "mahjong,tris,puzzle,rompicapo,match,tile,mente,logica,offline,rilassante,oggetti,negozio,zen,trio",
   "tan": "Novità 2.0: tutto il bazar in 3D! Tessere scolpite, banchi di legno dipinto e 16 botteghe. Trova tre oggetti uguali. Senza tempo, senza vite.",
   "ack": "Ti diamo il benvenuto al bazar! I banchi sono pieni di bicchieri da tè, lokum, amuleti, cezve di rame, anelli, orologi da tasca, libri antichi, giocattoli e molto altro.\n\nTROVANE TRE, METTILI SULLO SCAFFALE\nTocca tre oggetti uguali. Quando i tre sono vicini sullo scaffale, spariscono. Lo scaffale contiene sette oggetti: svuota il banco prima che si riempia.\n\nUN BAZAR DI LEGNO DIPINTO\nTessere, scaffale e banchi sono in vero 3D. Gli oggetti spiccano come piccole sculture, i piccioni passeggiano in strada e ogni bottega espone la sua merce.\n\nSENZA FRETTA\nNiente tempo, niente vite, niente penalità. Funziona anche offline.\n\n16 BOTTEGHE, CENTINAIA DI LIVELLI\nParti dalla Casa del tè e attraversa tutto il bazar: Dolciumi, Gioielliere, Orologiaio, Libreria, Fioraio, Panetteria, Giocattolaio, fino al Caravanserraglio. Ogni bottega ha i suoi oggetti.\n\nUN CESTO DALL’ALTO!\nUn cliente cala il suo cesto con una corda e chiede qualcosa. Trovalo prima che perda la pazienza: lascerà una mancia e aggiungerà un posto al tuo scaffale.\n\nOGNI BANCO È UN NUOVO NODO\nTessere incatenate, sacchi, vetrine, coppie legate con la corda e tessere d’oro. Pianifica le mosse!\n\nBOTTEGA DELLA SETTIMANA E PUZZLE DEL GIORNO\nOgni settimana una bottega è in primo piano: raccogli i suoi oggetti e guadagna Akçe. Il Puzzle del giorno cambia ogni giorno e il premio cresce.\n\nGLI AIUTI DEL MASTRO\nAnnulla, Mescola, Calamita e Banco laterale ti aiutano quando sei bloccato.\n\n• 8 lingue\n• Testo più grande e meno movimento\n• Per iPhone e iPad, con backup iCloud",
-  "yeni": "• Novità: contratta! Ogni giorno un nuovo fagotto, e il prezzo lo abbassi tu\n• Ti blocchi per la prima volta? Continuare lo offriamo noi\n• Piccole correzioni"
+  "yeni": "• Novità: contratta! Ogni giorno un nuovo fagotto, e il prezzo lo abbassi tu\n• Ti blocchi per la prima volta? Continuare lo offriamo noi\n• Corretto: il negozio e i video premio si caricano anche dopo una connessione lenta\n• Corretto: i tuoi progressi tornano dopo la reinstallazione"
  },
  "pt-BR": {
   "ad": "Triple Bazaar: Combinar Peças",
@@ -69,7 +69,7 @@
   "ank": "mahjong,trio,quebra-cabeça,puzzle,match,tile,cérebro,lógica,sem internet,relaxante,objetos,loja,zen",
   "tan": "Novidade 2.0: o bazar inteiro em 3D! Peças entalhadas, barracas de madeira pintada e 16 lojas. Ache três itens iguais. Sem tempo, sem vidas.",
   "ack": "Boas-vindas ao bazar! Os balcões estão cheios de copos de chá, lokum, amuletos, cafeteiras de cobre, anéis, relógios de bolso, livros antigos, brinquedos e muito mais.\n\nACHE TRÊS E LEVE PARA A PRATELEIRA\nToque em três itens iguais. Quando os três ficam lado a lado na prateleira, eles somem. A prateleira guarda sete itens: limpe o balcão antes que ela encha.\n\nUM BAZAR DE MADEIRA PINTADA\nAs peças, a prateleira e as barracas são 3D de verdade. Os itens saltam como pequenos entalhes, os pombos passeiam pela rua e cada loja exibe os seus produtos.\n\nSEM PRESSA\nSem tempo, sem vidas, sem punição. Funciona sem internet.\n\n16 LOJAS, CENTENAS DE NÍVEIS\nComece na Casa de chá e passeie pelo bazar inteiro: Doceria, Joalheria, Relojoaria, Livraria, Floricultura, Padaria, Brinquedos, até o Caravançarai. Cada loja tem seus próprios itens.\n\nUMA CESTA LÁ DE CIMA!\nUm cliente desce a cesta por uma corda e pede um item. Consiga antes que ele perca a paciência: ele deixa gorjeta e aumenta a sua prateleira.\n\nCADA BALCÃO É UM NOVO NÓ\nPeças com correntes, sacos, vitrines de vidro, pares amarrados com corda e peças douradas. Planeje bem!\n\nLOJA DA SEMANA E QUEBRA-CABEÇA DO DIA\nToda semana uma loja ganha destaque: junte os itens dela e ganhe Akçe. O quebra-cabeça do dia muda todo dia e o prêmio cresce.\n\nOS AJUDANTES DO MESTRE\nDesfazer, Embaralhar, Ímã e Balcão lateral ajudam quando você trava.\n\n• 8 idiomas\n• Texto maior e menos movimento\n• Para iPhone e iPad, com backup do progresso no iCloud",
-  "yeni": "• Novo: pechinche! Uma trouxa nova por dia, e você baixa o preço\n• Travou pela primeira vez? Continuar é por nossa conta\n• Pequenas correções"
+  "yeni": "• Novo: pechinche! Uma trouxa nova por dia, e você baixa o preço\n• Travou pela primeira vez? Continuar é por nossa conta\n• Corrigido: a loja e os vídeos com prêmio carregam mesmo com conexão lenta\n• Corrigido: seu progresso volta ao reinstalar o jogo"
  },
  "ru": {
   "ad": "Triple Bazaar: Три в ряд 3D",
@@ -77,7 +77,7 @@
   "ank": "плитки,маджонг,пары,предметы,базар,рынок,логика,мозг,офлайн,релакс,triple,items,tiles,onet,tidy",
   "tan": "Весь базар теперь в 3D! Найдите три одинаковых предмета и отправьте их на полку. Без таймера и жизней.",
   "ack": "Прогуляйтесь по турецкому базару и разберите прилавки! Найдите три одинаковых предмета и отправьте их на полку. Прилавок пуст, значит, уровень пройден.\n\n• Без таймера и без жизней: играйте в своём темпе\n• Сотни уровней и 16 лавок: ковры, медь, специи, фонари\n• Мешки, цепи, стекло и покупатели с корзинами\n• Подсказка, перемешивание, магнит и отмена хода\n• Новая лавка каждую неделю и прилавок дня\n• Игра без интернета\n\nЯзыки игры: английский, турецкий, немецкий, азербайджанский, испанский, французский, итальянский, португальский.",
-  "yeni": "• Новое: торгуйся! Каждый день новый узелок, а цену сбиваешь ты\n• Первое продолжение после неудачи — бесплатно\n• Мелкие исправления"
+  "yeni": "• Новое: торгуйся! Каждый день новый узелок, а цену сбиваешь ты\n• Первое продолжение после неудачи — бесплатно\n• Исправлено: магазин и видео с наградой загружаются и после слабого соединения\n• Исправлено: прогресс возвращается после переустановки"
  },
  "ko": {
   "ad": "Triple Bazaar: 3개 맞추기",
@@ -85,7 +85,7 @@
   "ank": "마작,타일,매치,짝맞추기,사천성,시장,두뇌,힐링,논리,오프라인,정리,물건,3d,어른,시간때우기,matching,find,pairs,board,stack,relaxing",
   "tan": "시장 전체가 3D로! 같은 물건 세 개를 찾아 선반으로 보내세요. 제한 시간도 하트도 없어요.",
   "ack": "튀르키예 시장을 거닐며 진열대를 비워 보세요! 같은 물건 세 개를 찾아 선반으로 보내면 사라집니다. 진열대가 비면 성공!\n\n• 제한 시간도 하트도 없이 내 속도대로\n• 카펫, 구리 그릇, 향신료, 등불까지 16개의 가게와 수백 개의 레벨\n• 자루, 사슬, 유리, 바구니를 내리는 손님들\n• 되돌리기, 섞기, 자석 도우미\n• 매주 새로운 가게와 오늘의 진열대\n• 오프라인 플레이\n\n게임 언어: 영어, 튀르키예어, 독일어, 아제르바이잔어, 스페인어, 프랑스어, 이탈리아어, 포르투갈어",
-  "yeni": "• 신규: 흥정하기! 매일 새로운 꾸러미, 가격은 직접 깎으세요\n• 처음 막혔을 때 이어하기는 무료예요\n• 작은 문제 수정"
+  "yeni": "• 신규: 흥정하기! 매일 새로운 꾸러미, 가격은 직접 깎으세요\n• 처음 막혔을 때 이어하기는 무료예요\n• 수정: 연결이 느려도 상점과 보상 영상이 열립니다\n• 수정: 다시 설치해도 진행 상황이 돌아옵니다"
  },
  "ja": {
   "ad": "Triple Bazaar: 3つそろえる",
@@ -93,7 +93,7 @@
   "ank": "麻雀,上海,タイル,マッチ,ペア,四川省,市場,脳トレ,リラックス,ロジック,オフライン,整理,暇つぶし,大人,トリプル,3d,物探し,棚",
   "tan": "バザールがまるごと3Dに！同じ品物を3つ見つけて棚へ。制限時間もライフもありません。",
   "ack": "トルコの市場を歩きながら、屋台をきれいに片付けましょう！同じ品物を3つ見つけて棚に送ると消えます。屋台が空になればクリア。\n\n・制限時間もライフもなし、自分のペースで\n・絨毯、銅器、香辛料、ランプなど16のお店と数百のレベル\n・袋、鎖、ガラス、かごを下ろすお客さん\n・取り消し、シャッフル、磁石のお助け\n・毎週変わるお店と今日の屋台\n・オフライン対応\n\nゲーム内の言語：英語、トルコ語、ドイツ語、アゼルバイジャン語、スペイン語、フランス語、イタリア語、ポルトガル語",
-  "yeni": "・新登場：値切り！毎日届く新しい包みを、あなたの交渉でお得に\n・初めて行き詰まったときのコンティニューは無料\n・細かな不具合を修正"
+  "yeni": "・新登場：値切り！毎日届く新しい包みを、あなたの交渉でお得に\n・初めて行き詰まったときのコンティニューは無料\n・修正：通信が遅くてもショップとごほうび動画が開きます\n・修正：再インストール後も進行状況が戻ります"
  },
  "vi": {
   "ad": "Triple Bazaar: Ghép 3 Ô",
@@ -101,7 +101,7 @@
   "ank": "mạt chược,xếp hình,nối,đồ vật,chợ,trí não,logic,không cần mạng,sắp xếp,giải đố,seniors,adults,clear",
   "tan": "Cả khu chợ nay đã là 3D! Tìm ba món giống nhau và gửi lên kệ. Không giới hạn thời gian, không mạng sống.",
   "ack": "Dạo quanh khu chợ Thổ Nhĩ Kỳ và dọn sạch các quầy hàng! Tìm ba món đồ giống nhau rồi gửi lên kệ. Quầy trống là qua màn.\n\n• Không đếm giờ, không mạng sống: chơi theo nhịp của bạn\n• Hàng trăm màn và 16 cửa tiệm: thảm, đồ đồng, gia vị, đèn lồng\n• Bao tải, dây xích, kính và khách hàng thả giỏ\n• Hoàn tác, xáo trộn, nam châm\n• Cửa tiệm mới mỗi tuần và quầy hàng của ngày\n• Chơi không cần mạng\n\nNgôn ngữ trong trò chơi: Anh, Thổ Nhĩ Kỳ, Đức, Azerbaijan, Tây Ban Nha, Pháp, Ý, Bồ Đào Nha.",
-  "yeni": "• Mới: Mặc cả! Mỗi ngày một gói hàng mới, bạn tự trả giá\n• Lần đầu bị thua, chơi tiếp miễn phí\n• Sửa lỗi nhỏ"
+  "yeni": "• Mới: Mặc cả! Mỗi ngày một gói hàng mới, bạn tự trả giá\n• Lần đầu bị thua, chơi tiếp miễn phí\n• Đã sửa: cửa hàng và video thưởng vẫn mở khi mạng chậm\n• Đã sửa: tiến trình trở lại sau khi cài lại trò chơi"
  },
  "zh-Hans": {
   "ad": "Triple Bazaar: 三消找物",
@@ -109,7 +109,7 @@
   "ank": "麻将,连连看,三连,消除,配对,方块,集市,找东西,整理,逻辑,烧脑,放松,离线,单机,休闲,老人,market,items,match3,sorting",
   "tan": "整个集市都变成3D了！找出三个相同的物品送上货架。没有计时，没有生命限制。",
   "ack": "逛逛土耳其集市，把摊位清空！找出三个相同的物品送上货架，它们就会消失。摊位空了就过关。\n\n• 没有计时，没有生命限制，按自己的节奏玩\n• 数百个关卡，16家店铺：地毯、铜器、香料、灯笼\n• 麻袋、锁链、玻璃，还有放下篮子的顾客\n• 撤销、洗牌、磁铁帮手\n• 每周新店铺，每日摊位\n• 无需联网\n\n游戏内语言：英语、土耳其语、德语、阿塞拜疆语、西班牙语、法语、意大利语、葡萄牙语。",
-  "yeni": "• 全新讨价还价：每天一个新包袱，价格由你来砍\n• 第一次失败时可免费继续\n• 修复了一些小问题"
+  "yeni": "• 全新讨价还价：每天一个新包袱，价格由你来砍\n• 第一次失败时可免费继续\n• 修复：网络较慢时，商店和奖励视频也能打开\n• 修复：重新安装后进度会恢复"
  },
  "zh-Hant": {
   "ad": "Triple Bazaar: 三消找物遊戲",
@@ -117,7 +117,7 @@
   "ank": "麻將,連連看,三連,消除,配對,方塊,市集,找東西,整理,邏輯,燒腦,放鬆,離線,單機,休閒,長輩,bazaar3d,collect,tilematch",
   "tan": "整個市集都變成3D了！找出三個相同的物品送上貨架。沒有計時，沒有生命限制。",
   "ack": "逛逛土耳其市集，把攤位清空！找出三個相同的物品送上貨架，它們就會消失。攤位空了就過關。\n\n• 沒有計時，沒有生命限制，依自己的步調玩\n• 數百個關卡，16家店鋪：地毯、銅器、香料、燈籠\n• 麻袋、鎖鏈、玻璃，還有放下籃子的顧客\n• 復原、洗牌、磁鐵幫手\n• 每週新店鋪，每日攤位\n• 不用連網\n\n遊戲內語言：英語、土耳其語、德語、亞塞拜然語、西班牙語、法語、義大利語、葡萄牙語。",
-  "yeni": "• 全新討價還價：每天一個新包袱，價格由你來砍\n• 第一次失敗時可免費繼續\n• 修正了一些小問題"
+  "yeni": "• 全新討價還價：每天一個新包袱，價格由你來砍\n• 第一次失敗時可免費繼續\n• 修正：網路較慢時，商店和獎勵影片也能開啟\n• 修正：重新安裝後進度會恢復"
  },
  "ar-SA": {
   "ad": "Triple Bazaar: طابق ثلاثة",
@@ -125,6 +125,6 @@
   "ank": "ماهجونغ,بلاط,أغراض,سوق,ترتيب,ذكاء,منطق,بدون نت,استرخاء,ألغاز,تركيز,أزواج,threes,tilepuzzle",
   "tan": "صار البازار كله ثلاثي الأبعاد! ابحث عن ثلاثة أغراض متشابهة وأرسلها إلى الرف. بلا وقت وبلا قلوب.",
   "ack": "تجوّل في البازار التركي وأفرغ البسطات! ابحث عن ثلاثة أغراض متشابهة وأرسلها إلى الرف فتختفي. إذا فرغت البسطة فزت بالمرحلة.\n\n• بلا مؤقت وبلا قلوب: العب على مهلك\n• مئات المراحل و16 متجراً: سجاد ونحاس وتوابل وفوانيس\n• أكياس وسلاسل وزجاج وزبائن يُنزلون سلالهم\n• تراجع وخلط ومغناطيس للمساعدة\n• متجر جديد كل أسبوع وبسطة اليوم\n• اللعب بدون إنترنت\n\nلغات اللعبة: الإنجليزية والتركية والألمانية والأذربيجانية والإسبانية والفرنسية والإيطالية والبرتغالية.",
-  "yeni": "• جديد: فاصِل! صرّة جديدة كل يوم وأنت تخفض السعر\n• أول متابعة بعد الخسارة مجانية\n• إصلاحات صغيرة"
+  "yeni": "• جديد: فاصِل! صرّة جديدة كل يوم وأنت تخفض السعر\n• أول متابعة بعد الخسارة مجانية\n• إصلاح: المتجر وفيديوهات المكافآت تعمل حتى مع اتصال بطيء\n• إصلاح: يعود تقدمك بعد إعادة التثبيت"
  }
 }
